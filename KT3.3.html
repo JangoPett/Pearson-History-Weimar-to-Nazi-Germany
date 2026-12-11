@@ -1,0 +1,1928 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controlling and Influencing Attitudes in Nazi Germany, 1933–1939: Propaganda, Culture &amp; the Churches</title>
+    <!-- Google Fonts: Playfair Display, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           1. ARCHIVAL 1920s BROADSHEET + BAUHAUS TOKENS & GOOGLE SITES SAFE FLOW
+           ========================================================================== */
+        :root {
+            --bg-parchment: #F4EFE6;
+            --bg-parchment-deep: #E8E0D2;
+            --bg-card: #FAF7F2;
+            --ink-black: #181715;
+            --ink-charcoal: #2D2A26;
+            --ink-muted: #57524A;
+            --ink-faint: #847B6F;
+            --rule-light: #CFC4B0;
+            --rule-heavy: #181715;
+
+            --accent-crimson: #9E2A2B;
+            --accent-crimson-soft: rgba(158, 42, 43, 0.11);
+            --accent-gold: #C88A2E;
+            --accent-gold-soft: rgba(200, 138, 46, 0.16);
+            --accent-blue: #1D4E6E;
+            --accent-blue-soft: rgba(29, 78, 110, 0.12);
+            --accent-forest: #2E5A44;
+            --accent-forest-soft: rgba(46, 90, 68, 0.12);
+
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+
+            --shadow-card: 0 4px 16px rgba(24, 23, 21, 0.06), 0 1px 3px rgba(24, 23, 21, 0.08);
+            --shadow-elevated: 0 12px 26px rgba(24, 23, 21, 0.14);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 14px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            height: auto;
+            min-height: 0;
+        }
+
+        body {
+            background-color: var(--bg-parchment);
+            color: var(--ink-black);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.62;
+            -webkit-font-smoothing: antialiased;
+            background-image: radial-gradient(rgba(24, 23, 21, 0.045) 1px, transparent 0);
+            background-size: 24px 24px;
+            display: flow-root;
+        }
+
+        /* Prevent Grid & Flex blowout inside constrained Google Sites iframes */
+        .hero-metrics-grid > *,
+        .media-tabs-grid > *,
+        .gallery-grid > *,
+        .culture-tabs-grid > *,
+        .church-compare-grid > *,
+        .church-steps-grid > *,
+        .dual-pill-row > *,
+        .hist-compare-grid > *,
+        .tl-nodes-grid > *,
+        .tl-detail-grid > * {
+            min-width: 0;
+        }
+
+        /* Top Tricolor & Bauhaus Accent Bar */
+        .masthead-ribbon {
+            display: flex;
+            width: 100%;
+            height: 9px;
+        }
+        .masthead-ribbon span:nth-child(1) { flex: 2; background: #181715; }
+        .masthead-ribbon span:nth-child(2) { flex: 2; background: #9E2A2B; }
+        .masthead-ribbon span:nth-child(3) { flex: 2; background: #C88A2E; }
+        .masthead-ribbon span:nth-child(4) { flex: 1; background: #1D4E6E; }
+
+        .container {
+            width: 100%;
+            max-width: 1150px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+            min-width: 0;
+        }
+
+        .section-block {
+            margin-top: 3.4rem;
+            position: relative;
+            clear: both;
+        }
+
+        .section-header {
+            border-top: 3px solid var(--ink-black);
+            border-bottom: 1.5px solid var(--rule-light);
+            padding: 1.2rem 0;
+            margin-bottom: 1.75rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 1rem;
+        }
+
+        .bauhaus-shapes {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 0.45rem;
+        }
+        .bauhaus-shapes .sq { width: 10px; height: 10px; background: var(--accent-crimson); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .ci { width: 10px; height: 10px; border-radius: 50%; background: var(--accent-blue); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .tr {
+            width: 0; height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-bottom: 10px solid var(--accent-gold);
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .kicker {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            margin-left: 4px;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(1.68rem, 3vw, 2.32rem);
+            font-weight: 900;
+            line-height: 1.13;
+            letter-spacing: -0.02em;
+            overflow-wrap: break-word;
+        }
+
+        .section-subtitle {
+            font-family: var(--font-serif);
+            font-style: italic;
+            color: var(--ink-muted);
+            font-size: 1.03rem;
+            margin-top: 0.35rem;
+            max-width: 78ch;
+        }
+
+        .panel-shell {
+            background: var(--bg-card);
+            border: 2px solid var(--ink-black);
+            border-radius: var(--radius-lg);
+            padding: 1.6rem;
+            box-shadow: var(--shadow-card);
+            height: auto;
+        }
+
+        .grade-badge {
+            display: inline-block;
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.22rem 0.55rem;
+            border-radius: 4px;
+            background: var(--accent-gold-soft);
+            color: #7D510E;
+            border: 1px solid rgba(200, 138, 46, 0.45);
+        }
+
+        .stretch-callout {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-gold);
+            border-radius: 0 8px 8px 0;
+            padding: 0.9rem 1.05rem;
+            font-size: 0.86rem;
+            color: var(--ink-charcoal);
+            line-height: 1.52;
+        }
+
+        .source-blockquote {
+            margin-top: 0.75rem;
+            background: var(--bg-parchment-deep);
+            border-left: 4px solid var(--accent-crimson);
+            padding: 0.75rem 0.95rem;
+            border-radius: 0 6px 6px 0;
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 0.9rem;
+            color: var(--ink-black);
+        }
+
+        .source-blockquote cite {
+            display: block;
+            font-family: var(--font-mono);
+            font-style: normal;
+            font-size: 0.67rem;
+            font-weight: 700;
+            color: var(--ink-muted);
+            margin-top: 0.35rem;
+        }
+
+        .bullet-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .bullet-list li {
+            font-size: 0.89rem;
+            color: var(--ink-charcoal);
+            padding-left: 1.15rem;
+            position: relative;
+            line-height: 1.5;
+        }
+
+        .bullet-list li::before {
+            content: "▪";
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: var(--accent-crimson);
+            font-weight: 900;
+        }
+
+        /* ==========================================================================
+           2. BROADSHEET MASTHEAD & KEY METRICS STRIP
+           ========================================================================== */
+        .hero-masthead {
+            background: var(--bg-card);
+            border-bottom: 3px solid var(--ink-black);
+            padding: 1.9rem 0 2.6rem;
+            margin-bottom: 2.3rem;
+            display: flow-root;
+        }
+
+        .archival-dateline {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.6rem 1.2rem;
+            padding-bottom: 0.8rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--rule-light);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--ink-muted);
+        }
+
+        .hero-headline {
+            font-family: var(--font-serif);
+            font-size: clamp(2.05rem, 4.1vw, 3.45rem);
+            font-weight: 900;
+            line-height: 1.07;
+            letter-spacing: -0.025em;
+            margin: 0.4rem 0 0.9rem;
+            overflow-wrap: break-word;
+        }
+
+        .hero-headline .hl-crimson { color: var(--accent-crimson); }
+        .hero-headline .hl-gold { color: var(--accent-gold); font-style: italic; }
+
+        .hero-lead {
+            font-size: 1.02rem;
+            color: var(--ink-charcoal);
+            max-width: 82ch;
+            margin-bottom: 1.65rem;
+        }
+
+        .hero-metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.65rem;
+        }
+
+        .metric-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            box-shadow: var(--shadow-card);
+        }
+
+        .metric-card.gold { border-top-color: var(--accent-gold); }
+        .metric-card.blue { border-top-color: var(--accent-blue); }
+        .metric-card.forest { border-top-color: var(--accent-forest); }
+
+        .metric-tag {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+            letter-spacing: 0.05em;
+        }
+
+        .metric-val {
+            font-family: var(--font-serif);
+            font-size: 1.46rem;
+            font-weight: 900;
+            color: var(--ink-black);
+            line-height: 1.15;
+            margin: 0.22rem 0;
+        }
+
+        .metric-desc {
+            font-size: 0.81rem;
+            color: var(--ink-muted);
+            line-height: 1.4;
+        }
+
+        .jump-pills-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .jump-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background: var(--bg-parchment-deep);
+            color: var(--ink-black);
+            border: 1.5px solid var(--ink-black);
+            border-radius: 999px;
+            padding: 0.45rem 0.9rem;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .jump-pill:hover {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            transform: translateY(-1px);
+        }
+
+        /* ==========================================================================
+           3. PART I: GOEBBELS, PROPAGANDA MINISTRY & CURATED PROPAGANDA GALLERY
+           ========================================================================== */
+        .media-tabs-grid {
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+            gap: 0.6rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .media-tab-btn {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 4px solid var(--accent-crimson);
+            border-radius: 8px;
+            padding: 0.75rem 0.65rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .media-tab-btn:nth-child(2) { border-top-color: var(--accent-blue); }
+        .media-tab-btn:nth-child(3) { border-top-color: var(--accent-gold); }
+        .media-tab-btn:nth-child(4) { border-top-color: var(--accent-forest); }
+        .media-tab-btn:nth-child(5) { border-top-color: var(--accent-crimson); }
+
+        .media-tab-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .media-tab-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+        }
+
+        .media-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.62rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .media-tab-btn.active .media-kicker {
+            color: var(--accent-gold);
+        }
+
+        .media-title {
+            font-family: var(--font-serif);
+            font-size: 0.96rem;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .detail-banner {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-left: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+            margin-bottom: 1.85rem;
+        }
+
+        /* Curated Archival Gallery Styling */
+        .gallery-wrapper {
+            border-top: 2px solid var(--ink-black);
+            padding-top: 1.5rem;
+        }
+
+        .gallery-header-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.6rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin: 0.75rem 0 1.25rem;
+        }
+
+        .filter-btn {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--rule-light);
+            border-radius: 999px;
+            padding: 0.44rem 0.9rem;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 700;
+            cursor: pointer;
+            color: var(--ink-black);
+            transition: all 0.2s ease;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--ink-black);
+        }
+
+        .filter-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            border-color: var(--ink-black);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.15rem;
+        }
+
+        .gallery-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: var(--shadow-card);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .gallery-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .gallery-art-frame {
+            background: var(--bg-parchment-deep);
+            border-bottom: 1.5px solid var(--ink-black);
+            padding: 0.65rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .gallery-art-frame svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            border: 1px solid var(--ink-black);
+            border-radius: 4px;
+        }
+
+        .gallery-body {
+            padding: 1rem 1.05rem 1.1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+            flex: 1;
+        }
+
+        .gallery-meta {
+            font-family: var(--font-mono);
+            font-size: 0.65rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+        }
+
+        .gallery-title {
+            font-family: var(--font-serif);
+            font-size: 1.06rem;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .gallery-desc {
+            font-size: 0.83rem;
+            color: var(--ink-charcoal);
+            line-height: 1.48;
+        }
+
+        .gallery-analysis-pill {
+            margin-top: auto;
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 3.5px solid var(--accent-blue);
+            border-radius: 0 5px 5px 0;
+            padding: 0.55rem 0.7rem;
+            font-size: 0.79rem;
+            color: var(--ink-charcoal);
+            line-height: 1.42;
+        }
+
+        /* ==========================================================================
+           4. PART II: NAZI CONTROL OF CULTURE & THE ARTS + CULTURAL GALLERY
+           ========================================================================== */
+        .culture-tabs-grid {
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+            gap: 0.6rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .cult-tab-btn {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 4px solid var(--accent-gold);
+            border-radius: 8px;
+            padding: 0.75rem 0.65rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .cult-tab-btn:nth-child(2) { border-top-color: var(--accent-crimson); }
+        .cult-tab-btn:nth-child(3) { border-top-color: var(--accent-blue); }
+        .cult-tab-btn:nth-child(4) { border-top-color: var(--accent-forest); }
+        .cult-tab-btn:nth-child(5) { border-top-color: var(--accent-gold); }
+
+        .cult-tab-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .cult-tab-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+        }
+
+        /* ==========================================================================
+           5. PART III: NAZI ATTEMPTS TO CONTROL CATHOLIC & PROTESTANT CHURCHES
+           ========================================================================== */
+        .church-compare-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.25rem;
+            margin-bottom: 1.65rem;
+        }
+
+        .church-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 6px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .church-card.protestant {
+            border-top-color: var(--accent-crimson);
+        }
+
+        .church-phase-box {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-gold);
+            border-radius: 0 6px 6px 0;
+            padding: 0.7rem 0.85rem;
+            font-size: 0.85rem;
+            line-height: 1.48;
+        }
+
+        .church-phase-box.crackdown {
+            border-left-color: var(--accent-crimson);
+        }
+
+        .church-phase-box.resistance {
+            border-left-color: var(--accent-forest);
+        }
+
+        .church-steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.85rem;
+            background: var(--bg-parchment-deep);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.15rem;
+        }
+
+        .church-step-item {
+            background: var(--bg-card);
+            border: 1.5px solid var(--ink-black);
+            border-top: 4px solid var(--accent-blue);
+            border-radius: 7px;
+            padding: 0.85rem;
+        }
+
+        .church-step-item:nth-child(2) { border-top-color: var(--accent-crimson); }
+        .church-step-item:nth-child(3) { border-top-color: var(--accent-gold); }
+        .church-step-item:nth-child(4) { border-top-color: var(--accent-forest); }
+
+        /* ==========================================================================
+           6. PART IV: CHRONOLOGY, HISTORIOGRAPHY & EXAM APPLICATION
+           ========================================================================== */
+        .tl-nodes-grid {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 0.6rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .tl-node-btn {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--rule-light);
+            border-radius: var(--radius-md);
+            padding: 0.72rem 0.55rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .tl-node-btn:hover {
+            border-color: var(--ink-black);
+        }
+
+        .tl-node-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            border-color: var(--ink-black);
+            box-shadow: 0 4px 12px rgba(24, 23, 21, 0.2);
+        }
+
+        .tl-yr {
+            font-family: var(--font-mono);
+            font-size: 0.79rem;
+            font-weight: 800;
+            color: var(--accent-crimson);
+            display: block;
+        }
+
+        .tl-node-btn.active .tl-yr {
+            color: var(--accent-gold);
+        }
+
+        .tl-lbl {
+            font-size: 0.74rem;
+            font-weight: 600;
+            line-height: 1.24;
+            margin-top: 0.22rem;
+            display: block;
+        }
+
+        .tl-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+            margin-bottom: 1.65rem;
+        }
+
+        .gcse-exam-box {
+            background: var(--bg-card);
+            border: 1.5px solid var(--accent-forest);
+            border-left: 6px solid var(--accent-forest);
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.15rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hist-compare-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.2rem;
+        }
+
+        .hist-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.2rem;
+        }
+
+        .hist-card.revisionist {
+            border-top-color: var(--accent-blue);
+        }
+
+        .hist-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.18rem;
+            font-weight: 900;
+            margin: 0.3rem 0 0.55rem;
+        }
+
+        /* ==========================================================================
+           7. FOOTER & RESPONSIVE BREAKPOINTS (<=1024px & <=640px)
+           ========================================================================== */
+        .editorial-footer {
+            background: var(--ink-black);
+            color: var(--bg-parchment-deep);
+            border-top: 5px solid var(--accent-crimson);
+            margin-top: 3.8rem;
+            padding: 2rem 0;
+        }
+
+        .footer-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-metrics-grid,
+            .church-steps-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .media-tabs-grid,
+            .culture-tabs-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+            .gallery-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .church-compare-grid,
+            .tl-detail-grid,
+            .hist-compare-grid {
+                grid-template-columns: 1fr;
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-metrics-grid,
+            .media-tabs-grid,
+            .culture-tabs-grid,
+            .gallery-grid,
+            .church-steps-grid {
+                grid-template-columns: 1fr;
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Weimar/Nazi Tricolor & Bauhaus Accent Bar -->
+    <div class="masthead-ribbon" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- ======================================================================
+         1. BROADSHEET MASTHEAD & KEY METRICS STRIP
+         ====================================================================== -->
+    <header class="hero-masthead" id="top">
+        <div class="container">
+            <div class="archival-dateline">
+                <span>ARCHIVAL DOSSIER // 1933–1939 &bull; KEY TOPIC 3.3: CONTROLLING &amp; INFLUENCING ATTITUDES</span>
+                <span>EDEXCEL GCSE HISTORY PAPER 31 &bull; WEIMAR &amp; NAZI GERMANY, 1918–39</span>
+                <span>GOEBBELS (RMVP) &bull; REICHSKULTURKAMMER &bull; REICHSKONKORDAT</span>
+            </div>
+
+            <div class="bauhaus-shapes" aria-hidden="true">
+                <span class="sq"></span>
+                <span class="ci"></span>
+                <span class="tr"></span>
+                <span class="kicker">Key Topic 3.3 &bull; Winning Hearts, Minds &amp; Consciences</span>
+            </div>
+
+            <h1 class="hero-headline">
+                Controlling &amp; Influencing <span class="hl-crimson">Attitudes</span> in Nazi Germany, 1933–1939: <span class="hl-gold">Propaganda, Culture &amp; the Churches</span>
+            </h1>
+
+            <p class="hero-lead">
+                Terror alone could not sustain a lasting dictatorship. Under Dr Joseph Goebbels' <strong>Ministry of Public Enlightenment and Propaganda (RMVP)</strong>, the Nazi regime combined ruthless censorship with saturation propaganda across newspapers, cheap <em>Volksempfänger</em> radios, colossal Nuremberg rallies, the <strong>1936 Berlin Olympics</strong>, and every branch of German art, literature, architecture, film, and music—while simultaneously seeking to tame or co-opt the <strong>Catholic and Protestant Churches</strong>.
+            </p>
+
+            <!-- Headline Key Metrics Strip -->
+            <div class="hero-metrics-grid" aria-label="Headline Nazi Propaganda, Culture and Church Metrics">
+                <div class="metric-card">
+                    <div class="metric-tag">13 March 1933 &bull; RMVP</div>
+                    <div class="metric-val">Goebbels' Ministry</div>
+                    <div class="metric-desc">Centralised censorship &amp; propaganda across press, radio, film, rallies, and culture.</div>
+                </div>
+                <div class="metric-card blue">
+                    <div class="metric-tag">By 1939 &bull; People's Receiver</div>
+                    <div class="metric-val">70% Households</div>
+                    <div class="metric-desc">Owned subsidised <em>Volksempfänger</em> radios—the highest radio ownership in the world.</div>
+                </div>
+                <div class="metric-card gold">
+                    <div class="metric-tag">August 1936 &bull; Berlin Games</div>
+                    <div class="metric-val">33 Gold Medals</div>
+                    <div class="metric-desc">Germany topped the Olympic medal table (89 total), showcasing Nazi power globally.</div>
+                </div>
+                <div class="metric-card forest">
+                    <div class="metric-tag">July 1933 &bull; Religion</div>
+                    <div class="metric-val">Concordat &amp; Reich Church</div>
+                    <div class="metric-desc">Vatican treaty soon broken; Protestant churches split between Reich Church &amp; Confessing Church.</div>
+                </div>
+            </div>
+
+            <!-- Quick-Jump Navigation Bar -->
+            <nav class="jump-pills-row" aria-label="Jump to Infographic Sections">
+                <a href="#part-1" class="jump-pill">Part I &bull; Goebbels, Media, Rallies, 1936 Olympics &amp; Poster Gallery</a>
+                <a href="#part-2" class="jump-pill">Part II &bull; Nazi Control of Culture &amp; Arts + Cultural Gallery</a>
+                <a href="#part-3" class="jump-pill">Part III &bull; Catholic &amp; Protestant Churches</a>
+                <a href="#part-4" class="jump-pill">Part IV &bull; 1933–39 Chronology &amp; Exam Check</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ==================================================================
+             2. PART I: GOEBBELS, PROPAGANDA MINISTRY, MEDIA, OLYMPICS & GALLERY
+             ================================================================== -->
+        <section id="part-1" class="section-block" aria-labelledby="part1-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part I &bull; Ministry of Public Enlightenment and Propaganda (RMVP)</span>
+                    </div>
+                    <h2 id="part1-heading" class="section-title">Part I: Goebbels, Censorship, Mass Media, Rallies &amp; the 1936 Olympics</h2>
+                    <p class="section-subtitle">Select each medium below to examine how Goebbels banned opposing ideas while saturating daily life with Nazi ideology—then explore our curated archival gallery of German propaganda.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- 5-Pillar Interactive Media Selector -->
+                <div class="media-tabs-grid" role="tablist" aria-label="Five Pillars of Nazi Propaganda and Censorship">
+                    <button class="media-tab-btn active" data-med="0" role="tab" aria-selected="true">
+                        <span class="media-kicker">Medium 01 &bull; Press</span>
+                        <span class="media-title">Newspapers &amp; Censorship</span>
+                    </button>
+                    <button class="media-tab-btn" data-med="1" role="tab" aria-selected="false">
+                        <span class="media-kicker">Medium 02 &bull; Broadcasts</span>
+                        <span class="media-title">Radio &amp; Volksempfänger</span>
+                    </button>
+                    <button class="media-tab-btn" data-med="2" role="tab" aria-selected="false">
+                        <span class="media-kicker">Medium 03 &bull; Spectacle</span>
+                        <span class="media-title">Nuremberg Rallies</span>
+                    </button>
+                    <button class="media-tab-btn" data-med="3" role="tab" aria-selected="false">
+                        <span class="media-kicker">Medium 04 &bull; Sport</span>
+                        <span class="media-title">1936 Berlin Olympics</span>
+                    </button>
+                    <button class="media-tab-btn" data-med="4" role="tab" aria-selected="false">
+                        <span class="media-kicker">Medium 05 &bull; Visuals</span>
+                        <span class="media-title">Posters &amp; Slogans</span>
+                    </button>
+                </div>
+
+                <!-- Dynamic Detail Banner -->
+                <div class="detail-banner" id="media-detail-banner">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Embedded Curated Gallery of German Propaganda Examples -->
+                <div class="gallery-wrapper">
+                    <div class="gallery-header-bar">
+                        <div>
+                            <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);">
+                                Embedded Archival Exhibition &bull; Visual &amp; Broadcast Propaganda
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.32rem;font-weight:900;">
+                                Gallery of German Propaganda Examples (1933–1939)
+                            </h3>
+                        </div>
+                        <span class="grade-badge">Source &amp; Utility Analysis</span>
+                    </div>
+
+                    <p style="font-size:0.89rem;color:var(--ink-charcoal);max-width:85ch;">
+                        Goebbels insisted that propaganda worked best when its slogans were simple, emotional, and repeated endlessly across every visual and broadcast medium. Filter the six curated examples below to examine their design techniques and political purpose:
+                    </p>
+
+                    <div class="filter-bar" role="group" aria-label="Filter Propaganda Gallery Examples">
+                        <button class="filter-btn active" data-pfil="all">All 6 Examples</button>
+                        <button class="filter-btn" data-pfil="leader">Führer Cult &amp; Radio</button>
+                        <button class="filter-btn" data-pfil="economy">Work, Bread &amp; Unity</button>
+                        <button class="filter-btn" data-pfil="sport">1936 Olympics &amp; Rallies</button>
+                        <button class="filter-btn" data-pfil="antisemitic">Anti-Semitic Propaganda</button>
+                    </div>
+
+                    <div class="gallery-grid" id="propaganda-gallery-grid">
+                        <!-- Card 1: Volksempfänger Poster -->
+                        <article class="gallery-card" data-ptype="leader">
+                            <div class="gallery-art-frame">
+                                <svg viewBox="0 0 280 185" width="100%" height="auto" role="img" aria-label="Archival poster illustration of the Volksempfänger VE301 radio broadcasting to a crowd">
+                                    <rect width="280" height="185" fill="#181715"/>
+                                    <circle cx="140" cy="82" r="76" fill="#9E2A2B" opacity="0.28"/>
+                                    <circle cx="140" cy="82" r="54" fill="#C88A2E" opacity="0.32"/>
+                                    <circle cx="140" cy="82" r="34" fill="#FAF7F2" opacity="0.18"/>
+                                    <!-- Volksempfänger VE301 Bakelite Cabinet -->
+                                    <rect x="108" y="42" width="64" height="82" rx="6" fill="#2D2A26" stroke="#C88A2E" stroke-width="2.5"/>
+                                    <circle cx="140" cy="72" r="21" fill="#E8E0D2" stroke="#181715" stroke-width="2"/>
+                                    <line x1="122" y1="72" x2="158" y2="72" stroke="#181715" stroke-width="1.5"/>
+                                    <line x1="140" y1="54" x2="140" y2="90" stroke="#181715" stroke-width="1.5"/>
+                                    <rect x="122" y="101" width="36" height="11" rx="2" fill="#FAF7F2"/>
+                                    <circle cx="127" cy="117" r="3.5" fill="#C88A2E"/>
+                                    <circle cx="153" cy="117" r="3.5" fill="#C88A2E"/>
+                                    <text x="140" y="24" text-anchor="middle" font-family="Playfair Display, serif" font-size="11.5" font-weight="900" fill="#FAF7F2">GANZ DEUTSCHLAND</text>
+                                    <text x="140" y="148" text-anchor="middle" font-family="Playfair Display, serif" font-size="11" font-weight="900" fill="#C88A2E">HÖRT DEN FÜHRER</text>
+                                    <text x="140" y="168" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="700" fill="#E8E0D2">VOLKSEMPFÄNGER VE 301 (35–76 RM)</text>
+                                </svg>
+                            </div>
+                            <div class="gallery-body">
+                                <div class="gallery-meta">Poster &bull; 1936 &bull; Radio Propaganda</div>
+                                <h4 class="gallery-title">"All Germany Hears the Führer with the People's Receiver"</h4>
+                                <p class="gallery-desc">Radiating soundwaves beam from a cheap Bakelite <em>Volksempfänger</em> radio toward millions of German listeners, linking every household directly to Hitler's voice.</p>
+                                <div class="gallery-analysis-pill">
+                                    <strong>Propaganda Purpose:</strong> Priced at just 35–76 RM and engineered with a short-range receiver so Germans could not pick up foreign stations like the BBC.
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Card 2: Arbeit und Brot Poster -->
+                        <article class="gallery-card" data-ptype="economy">
+                            <div class="gallery-art-frame">
+                                <svg viewBox="0 0 280 185" width="100%" height="auto" role="img" aria-label="Archival poster illustration for Arbeit und Brot showing an industrial worker and golden wheat">
+                                    <rect width="280" height="185" fill="#F4EFE6"/>
+                                    <polygon points="0,185 140,45 280,185" fill="#C88A2E" opacity="0.25"/>
+                                    <rect x="18" y="14" width="244" height="157" fill="none" stroke="#181715" stroke-width="2.5"/>
+                                    <!-- Industrial Gear & Wheat Motif -->
+                                    <circle cx="105" cy="92" r="32" fill="#1D4E6E" stroke="#181715" stroke-width="2"/>
+                                    <circle cx="105" cy="92" r="14" fill="#F4EFE6"/>
+                                    <rect x="165" y="58" width="10" height="66" rx="3" fill="#C88A2E" stroke="#181715" stroke-width="1.5"/>
+                                    <ellipse cx="158" cy="70" rx="8" ry="4" transform="rotate(-30 158 70)" fill="#C88A2E" stroke="#181715" stroke-width="1"/>
+                                    <ellipse cx="182" cy="70" rx="8" ry="4" transform="rotate(30 182 70)" fill="#C88A2E" stroke="#181715" stroke-width="1"/>
+                                    <ellipse cx="158" cy="88" rx="8" ry="4" transform="rotate(-30 158 88)" fill="#C88A2E" stroke="#181715" stroke-width="1"/>
+                                    <ellipse cx="182" cy="88" rx="8" ry="4" transform="rotate(30 182 88)" fill="#C88A2E" stroke="#181715" stroke-width="1"/>
+                                    <text x="140" y="38" text-anchor="middle" font-family="Playfair Display, serif" font-size="16" font-weight="900" fill="#9E2A2B">ARBEIT UND BROT</text>
+                                    <text x="140" y="156" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#181715">WORK &amp; BREAD &bull; VOLKSGEMEINSCHAFT</text>
+                                </svg>
+                            </div>
+                            <div class="gallery-body">
+                                <div class="gallery-meta">Poster &bull; 1933–36 &bull; Economic &amp; Social Unity</div>
+                                <h4 class="gallery-title">"Work and Bread" (Arbeit und Brot)</h4>
+                                <p class="gallery-desc">Boldly pairs industrial cogwheels and golden wheat sheaves to present Hitler as the saviour who ended the Great Depression's 6 million unemployed.</p>
+                                <div class="gallery-analysis-pill">
+                                    <strong>Propaganda Purpose:</strong> Built consent among workers and farmers by linking Nazi rule to job creation, <em>Strength Through Joy (KdF)</em>, and class harmony.
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Card 3: 1936 Berlin Olympics Poster -->
+                        <article class="gallery-card" data-ptype="sport">
+                            <div class="gallery-art-frame">
+                                <svg viewBox="0 0 280 185" width="100%" height="auto" role="img" aria-label="Archival poster illustration for the 1936 Berlin Olympic Games showing Brandenburg Gate, Olympic rings, and laurel crown">
+                                    <rect width="280" height="185" fill="#1D4E6E"/>
+                                    <circle cx="140" cy="85" r="64" fill="#FAF7F2" opacity="0.12"/>
+                                    <!-- Classical Athlete Laurel & Rings -->
+                                    <circle cx="108" cy="76" r="13" fill="none" stroke="#FAF7F2" stroke-width="2.5"/>
+                                    <circle cx="140" cy="76" r="13" fill="none" stroke="#C88A2E" stroke-width="2.5"/>
+                                    <circle cx="172" cy="76" r="13" fill="none" stroke="#9E2A2B" stroke-width="2.5"/>
+                                    <circle cx="124" cy="90" r="13" fill="none" stroke="#C88A2E" stroke-width="2.5"/>
+                                    <circle cx="156" cy="90" r="13" fill="none" stroke="#2E5A44" stroke-width="2.5"/>
+                                    <!-- Brandenburg Gate Columns -->
+                                    <rect x="75" y="116" width="130" height="8" fill="#FAF7F2"/>
+                                    <rect x="82" y="124" width="10" height="26" fill="#FAF7F2"/>
+                                    <rect x="108" y="124" width="10" height="26" fill="#FAF7F2"/>
+                                    <rect x="135" y="124" width="10" height="26" fill="#FAF7F2"/>
+                                    <rect x="162" y="124" width="10" height="26" fill="#FAF7F2"/>
+                                    <rect x="188" y="124" width="10" height="26" fill="#FAF7F2"/>
+                                    <text x="140" y="28" text-anchor="middle" font-family="Playfair Display, serif" font-size="14" font-weight="900" fill="#FAF7F2">BERLIN 1936</text>
+                                    <text x="140" y="44" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="700" fill="#C88A2E">XI. OLYMPIADE &bull; 1–16 AUGUST</text>
+                                    <text x="140" y="170" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="700" fill="#FAF7F2">CLASSICAL GRANDEUR &amp; ARYAN STRENGTH</text>
+                                </svg>
+                            </div>
+                            <div class="gallery-body">
+                                <div class="gallery-meta">Poster &bull; August 1936 &bull; International Image</div>
+                                <h4 class="gallery-title">1936 Berlin Olympic Games Official Poster</h4>
+                                <p class="gallery-desc">Combines classical Greco-Roman imagery, the Olympic rings, and Berlin's Brandenburg Gate to project a peaceful, modern, and cultured Germany to 49 visiting nations.</p>
+                                <div class="gallery-analysis-pill">
+                                    <strong>Propaganda Purpose:</strong> Anti-Semitic signs were temporarily removed in Berlin while Germany won 33 gold medals—reassuring foreign visitors and boosting domestic pride.
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Card 4: Nuremberg Rally Poster -->
+                        <article class="gallery-card" data-ptype="sport">
+                            <div class="gallery-art-frame">
+                                <svg viewBox="0 0 280 185" width="100%" height="auto" role="img" aria-label="Archival poster illustration of the Nuremberg Party Rally and Cathedral of Light searchlights">
+                                    <rect width="280" height="185" fill="#181715"/>
+                                    <!-- Searchlight Beams -->
+                                    <polygon points="55,155 40,10 70,10" fill="#FAF7F2" opacity="0.22"/>
+                                    <polygon points="105,155 95,10 115,10" fill="#C88A2E" opacity="0.26"/>
+                                    <polygon points="175,155 165,10 185,10" fill="#C88A2E" opacity="0.26"/>
+                                    <polygon points="225,155 210,10 240,10" fill="#FAF7F2" opacity="0.22"/>
+                                    <!-- Grandstand Tribune -->
+                                    <rect x="35" y="128" width="210" height="26" fill="#E8E0D2"/>
+                                    <rect x="115" y="104" width="50" height="24" fill="#9E2A2B"/>
+                                    <text x="140" y="34" text-anchor="middle" font-family="Playfair Display, serif" font-size="13.5" font-weight="900" fill="#FAF7F2">REICHSPARTEITAG</text>
+                                    <text x="140" y="50" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#C88A2E">NÜRNBERG &bull; TRIUMPH DES WILLENS</text>
+                                    <text x="140" y="171" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="700" fill="#E8E0D2">CATHEDRAL OF LIGHT &bull; MASS DISCIPLINE</text>
+                                </svg>
+                            </div>
+                            <div class="gallery-body">
+                                <div class="gallery-meta">Spectacle &amp; Film &bull; 1934–38 &bull; Mass Psychology</div>
+                                <h4 class="gallery-title">Nuremberg Party Rallies &amp; "Triumph of the Will"</h4>
+                                <p class="gallery-desc">Up to 700,000 uniformed participants marched beneath Albert Speer's 130 anti-aircraft searchlights, immortalised in Leni Riefenstahl's 1935 propaganda film.</p>
+                                <div class="gallery-analysis-pill">
+                                    <strong>Propaganda Purpose:</strong> Created an overwhelming sense of belonging, order, and invincibility—making individuals feel powerless to oppose the collective will.
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Card 5: Ein Volk, ein Reich, ein Führer -->
+                        <article class="gallery-card" data-ptype="leader">
+                            <div class="gallery-art-frame">
+                                <svg viewBox="0 0 280 185" width="100%" height="auto" role="img" aria-label="Archival poster illustration for Ein Volk, ein Reich, ein Führer">
+                                    <rect width="280" height="185" fill="#9E2A2B"/>
+                                    <rect x="14" y="14" width="252" height="157" fill="none" stroke="#FAF7F2" stroke-width="2.5"/>
+                                    <circle cx="140" cy="84" r="44" fill="#181715" stroke="#C88A2E" stroke-width="3"/>
+                                    <text x="140" y="80" text-anchor="middle" font-family="Playfair Display, serif" font-size="13" font-weight="900" fill="#FAF7F2">JA!</text>
+                                    <text x="140" y="96" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7" font-weight="700" fill="#C88A2E">10 APRIL 1938</text>
+                                    <text x="140" y="33" text-anchor="middle" font-family="Playfair Display, serif" font-size="12.5" font-weight="900" fill="#FAF7F2">EIN VOLK, EIN REICH</text>
+                                    <text x="140" y="154" text-anchor="middle" font-family="Playfair Display, serif" font-size="14" font-weight="900" fill="#FAF7F2">EIN FÜHRER</text>
+                                </svg>
+                            </div>
+                            <div class="gallery-body">
+                                <div class="gallery-meta">Plebiscite Poster &bull; 1938 &bull; Führer Cult</div>
+                                <h4 class="gallery-title">"One People, One Empire, One Leader"</h4>
+                                <p class="gallery-desc">Stark crimson-and-black typography equates loyalty to the German nation directly with personal devotion to Adolf Hitler during plebiscites and foreign policy triumphs.</p>
+                                <div class="gallery-analysis-pill">
+                                    <strong>Propaganda Purpose:</strong> Projected Hitler as an infallible, quasi-religious saviour above party politics—fuelling the "Hitler Myth" (Ian Kershaw).
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Card 6: Anti-Semitic Propaganda (Der Ewige Jude / Der Stürmer) -->
+                        <article class="gallery-card" data-ptype="antisemitic">
+                            <div class="gallery-art-frame">
+                                <svg viewBox="0 0 280 185" width="100%" height="auto" role="img" aria-label="Archival analysis card on Nazi anti-Semitic exhibitions and newspapers like Der Stürmer">
+                                    <rect width="280" height="185" fill="#E8E0D2"/>
+                                    <rect x="16" y="16" width="248" height="153" fill="#FAF7F2" stroke="#181715" stroke-width="2.5"/>
+                                    <rect x="16" y="16" width="248" height="32" fill="#181715"/>
+                                    <text x="140" y="36" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#C88A2E">ANTI-SEMITIC PROPAGANDA CAMPAIGNS</text>
+                                    <text x="140" y="74" text-anchor="middle" font-family="Playfair Display, serif" font-size="13" font-weight="900" fill="#9E2A2B">Der Stürmer &amp; Exhibitions</text>
+                                    <text x="140" y="96" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" font-weight="600" fill="#2D2A26">Public Display Cases (Stürmerkästen)</text>
+                                    <text x="140" y="114" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" font-weight="600" fill="#2D2A26">1937 Munich Exhibition: "Der ewige Jude"</text>
+                                    <text x="140" y="132" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" font-weight="600" fill="#2D2A26">Children's Book: "Der Giftpilz" (1938)</text>
+                                    <text x="140" y="156" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#1D4E6E">SCAPEGOATING &amp; RACIAL DEHUMANISATION</text>
+                                </svg>
+                            </div>
+                            <div class="gallery-body">
+                                <div class="gallery-meta">Press, Exhibitions &amp; Books &bull; 1933–39</div>
+                                <h4 class="gallery-title">Anti-Semitic Scapegoating (Der Stürmer &amp; Exhibitions)</h4>
+                                <p class="gallery-desc">Julius Streicher's newspaper <em>Der Stürmer</em> was posted in glass street boxes across towns, alongside the 1937 touring exhibition <em>Der ewige Jude</em> ("The Eternal Jew").</p>
+                                <div class="gallery-analysis-pill">
+                                    <strong>Propaganda Purpose:</strong> Normalised racial hatred, blamed Jews for Germany's 1918 defeat and Depression, and conditioned Germans to accept persecution like the 1935 Nuremberg Laws.
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             3. PART II: NAZI CONTROL OF CULTURE & THE ARTS + CULTURAL GALLERY
+             ================================================================== -->
+        <section id="part-2" class="section-block" aria-labelledby="part2-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="ci"></span>
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="kicker">Part II &bull; Reich Chamber of Culture (Reichskulturkammer, Sept 1933)</span>
+                    </div>
+                    <h2 id="part2-heading" class="section-title">Part II: Nazi Control of Culture &amp; the Arts — Literature, Art, Architecture, Film &amp; Music</h2>
+                    <p class="section-subtitle">Every writer, painter, architect, filmmaker, and musician had to join Goebbels' Reich Chamber of Culture or lose their livelihood. Explore each art form and inspect our cultural gallery below.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- 5-Branch Cultural Selector -->
+                <div class="culture-tabs-grid" role="tablist" aria-label="Five Branches of Nazi Cultural Control">
+                    <button class="cult-tab-btn active" data-cul="0" role="tab" aria-selected="true">
+                        <span class="media-kicker">Culture 01 &bull; Books</span>
+                        <span class="media-title">Literature &amp; Book Burnings</span>
+                    </button>
+                    <button class="cult-tab-btn" data-cul="1" role="tab" aria-selected="false">
+                        <span class="media-kicker">Culture 02 &bull; Painting</span>
+                        <span class="media-title">"Degenerate" vs. German Art</span>
+                    </button>
+                    <button class="cult-tab-btn" data-cul="2" role="tab" aria-selected="false">
+                        <span class="media-kicker">Culture 03 &bull; Buildings</span>
+                        <span class="media-title">Architecture &amp; Albert Speer</span>
+                    </button>
+                    <button class="cult-tab-btn" data-cul="3" role="tab" aria-selected="false">
+                        <span class="media-kicker">Culture 04 &bull; Cinema</span>
+                        <span class="media-title">Films &amp; Newsreels</span>
+                    </button>
+                    <button class="cult-tab-btn" data-cul="4" role="tab" aria-selected="false">
+                        <span class="media-kicker">Culture 05 &bull; Sound</span>
+                        <span class="media-title">Music: Wagner vs. Jazz Ban</span>
+                    </button>
+                </div>
+
+                <!-- Dynamic Cultural Detail Banner -->
+                <div class="detail-banner" id="culture-detail-banner" style="border-left-color:var(--accent-gold);">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Embedded Curated Gallery of Cultural Control -->
+                <div class="gallery-wrapper">
+                    <div class="gallery-header-bar">
+                        <div>
+                            <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);">
+                                Embedded Archival Exhibition &bull; Ideology Through Culture
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.32rem;font-weight:900;">
+                                Gallery: How Nazi Culture Promoted Ideology &amp; Suppressed Modernism
+                            </h3>
+                        </div>
+                        <span class="grade-badge">Reichskulturkammer Case Studies</span>
+                    </div>
+
+                    <div class="filter-bar" role="group" aria-label="Filter Cultural Control Gallery">
+                        <button class="filter-btn active" data-cfil="all">All 6 Cultural Examples</button>
+                        <button class="filter-btn" data-cfil="lit">Literature &amp; Censorship</button>
+                        <button class="filter-btn" data-cfil="art">Art &amp; Architecture</button>
+                        <button class="filter-btn" data-cfil="film">Film &amp; Music</button>
+                    </div>
+
+                    <div class="gallery-grid" id="culture-gallery-grid">
+                        <!-- Culture Card 1: 10 May 1933 Book Burnings -->
+                        <article class="gallery-card" data-ctype="lit">
+                            <div class="gallery-art-frame">
+                                <svg viewBox="0 0 280 185" width="100%" height="auto" role="img" aria-label="Illustration of the 10 May 1933 Berlin Opernplatz book burning">
+                                    <rect width="280" height="185" fill="#181715"/>
+                                    <!-- Flames & Books -->
+                                    <polygon points="140,28 112,92 168,92" fill="#9E2A2B"/>
+                                    <polygon points="140,44 120,96 160,96" fill="#C88A2E"/>
+                                    <polygon points="140,62 128,98 152,98" fill="#FAF7F2"/>
+                                    <rect x="92" y="98" width="96" height="14" rx="2" fill="#E8E0D2" stroke="#181715" stroke-width="1.5"/>
+                                    <rect x="82" y="112" width="116" height="14" rx="2" fill="#CFC4B0" stroke="#181715" stroke-width="1.5"/>
+                                    <text x="140" y="20" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#C88A2E">10 MAY 1933 &bull; OPERNPLATZ, BERLIN</text>
+                                    <text x="140" y="148" text-anchor="middle" font-family="Playfair Display, serif" font-size="12.5" font-weight="900" fill="#FAF7F2">Bücherverbrennung</text>
+                                    <text x="140" y="167" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" font-weight="700" fill="#E8E0D2">EINSTEIN &bull; FREUD &bull; MANN &bull; REMARQUE BURNED</text>
+                                </svg>
+                            </div>
+                            <div class="gallery-body">
+                                <div class="gallery-meta">Literature &bull; 10 May 1933 &bull; Censorship</div>
+                                <h4 class="gallery-title">Nationwide Burning of "Un-German" Books</h4>
+                                <p class="gallery-desc">Nazi students burned over 25,000 books in Berlin and 34 university towns—destroying works by Jewish, Marxist, and pacifist authors such as Albert Einstein, Sigmund Freud, Thomas Mann, and Erich Maria Remarque.</p>
+                                <div class="gallery-analysis-pill">
+                                    <strong>Ideological Role:</strong> Purged Weimar intellectual freedom; over 2,500 writers fled Germany while approved literature glorified war, sacrifice, and "Blood and Soil" (<em>Blut und Boden</em>).
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Culture Card 2: Degenerate Art vs. Great German Art (1937) -->
+                        <article class="gallery-card" data-ctype="art">
+                            <div class="gallery-art-frame">
+                                <svg viewBox="0 0 280 185" width="100%" height="auto" role="img" aria-label="Split comparison of 1937 Entartete Kunst exhibition vs Great German Art Exhibition">
+                                    <rect width="140" height="185" fill="#2D2A26"/>
+                                    <rect x="140" width="140" height="185" fill="#F4EFE6"/>
+                                    <line x1="140" y1="0" x2="140" y2="185" stroke="#181715" stroke-width="2.5"/>
+                                    <!-- Left: Entartete Kunst -->
+                                    <polygon points="35,62 95,48 80,115 28,102" fill="#9E2A2B" opacity="0.85"/>
+                                    <circle cx="72" cy="78" r="18" fill="#1D4E6E" opacity="0.85"/>
+                                    <text x="70" y="25" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" font-weight="800" fill="#C88A2E">BANNED MODERNISM</text>
+                                    <text x="70" y="142" text-anchor="middle" font-family="Playfair Display, serif" font-size="11" font-weight="900" fill="#FAF7F2">Entartete Kunst</text>
+                                    <text x="70" y="158" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="6.8" fill="#E8E0D2">Grosz, Dix, Klee</text>
+                                    <!-- Right: Heroic German Art -->
+                                    <rect x="172" y="46" width="76" height="72" rx="4" fill="#C88A2E" opacity="0.28" stroke="#181715" stroke-width="1.5"/>
+                                    <polygon points="210,56 190,108 230,108" fill="#2E5A44"/>
+                                    <text x="210" y="25" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" font-weight="800" fill="#9E2A2B">APPROVED REALISM</text>
+                                    <text x="210" y="142" text-anchor="middle" font-family="Playfair Display, serif" font-size="11" font-weight="900" fill="#181715">Deutsche Kunst</text>
+                                    <text x="210" y="158" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="6.8" fill="#57524A">Breker, Peasant Life</text>
+                                </svg>
+                            </div>
+                            <div class="gallery-body">
+                                <div class="gallery-meta">Visual Art &bull; July 1937 &bull; Munich Exhibitions</div>
+                                <h4 class="gallery-title">"Degenerate Art" vs. "Great German Art"</h4>
+                                <p class="gallery-desc">In Munich in 1937, Goebbels staged two rival exhibitions: <em>Entartete Kunst</em> mocked Weimar Expressionist artists (Dix, Grosz, Kandinsky), while the <em>Great German Art Exhibition</em> praised heroic Aryan nudes and peasant families.</p>
+                                <div class="gallery-analysis-pill">
+                                    <strong>Ideological Role:</strong> Rejected Weimar experimentation as "Jewish-Bolshevik decay" and enforced traditional realist paintings glorifying motherhood, soldiers, and rural purity.
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Culture Card 3: Albert Speer Architecture -->
+                        <article class="gallery-card" data-ctype="art">
+                            <div class="gallery-art-frame">
+                                <svg viewBox="0 0 280 185" width="100%" height="auto" role="img" aria-label="Monumental neo-classical architecture by Albert Speer">
+                                    <rect width="280" height="185" fill="#1D4E6E"/>
+                                    <!-- Monumental Colonnade -->
+                                    <rect x="28" y="48" width="224" height="16" fill="#FAF7F2" stroke="#181715" stroke-width="1.5"/>
+                                    <rect x="36" y="64" width="14" height="72" fill="#E8E0D2" stroke="#181715" stroke-width="1.2"/>
+                                    <rect x="66" y="64" width="14" height="72" fill="#E8E0D2" stroke="#181715" stroke-width="1.2"/>
+                                    <rect x="96" y="64" width="14" height="72" fill="#E8E0D2" stroke="#181715" stroke-width="1.2"/>
+                                    <rect x="170" y="64" width="14" height="72" fill="#E8E0D2" stroke="#181715" stroke-width="1.2"/>
+                                    <rect x="200" y="64" width="14" height="72" fill="#E8E0D2" stroke="#181715" stroke-width="1.2"/>
+                                    <rect x="230" y="64" width="14" height="72" fill="#E8E0D2" stroke="#181715" stroke-width="1.2"/>
+                                    <rect x="122" y="72" width="36" height="64" fill="#9E2A2B" stroke="#181715" stroke-width="1.5"/>
+                                    <rect x="20" y="136" width="240" height="12" fill="#FAF7F2" stroke="#181715" stroke-width="1.5"/>
+                                    <text x="140" y="28" text-anchor="middle" font-family="Playfair Display, serif" font-size="13" font-weight="900" fill="#FAF7F2">ALBERT SPEER ARCHITECTURE</text>
+                                    <text x="140" y="168" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.3" font-weight="800" fill="#C88A2E">NEO-CLASSICAL STONE &bull; "THEORY OF RUIN VALUE"</text>
+                                </svg>
+                            </div>
+                            <div class="gallery-body">
+                                <div class="gallery-meta">Architecture &bull; 1934–39 &bull; Monumental Power</div>
+                                <h4 class="gallery-title">Albert Speer's Neo-Classical Monumentalism</h4>
+                                <p class="gallery-desc">Hitler's chief architect <strong>Albert Speer</strong> designed the Nuremberg Zeppelinfeld tribune, the New Reich Chancellery (1939), and plans for "Germania" using vast granite colonnades inspired by Rome and Greece.</p>
+                                <div class="gallery-analysis-pill">
+                                    <strong>Ideological Role:</strong> Designed to dwarf the individual, project the "Thousand-Year Reich's" permanence, and replace flat-roofed Bauhaus modernism (closed in 1933).
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Culture Card 4: Film & Mandatory Newsreels -->
+                        <article class="gallery-card" data-ctype="film">
+                            <div class="gallery-art-frame">
+                                <svg viewBox="0 0 280 185" width="100%" height="auto" role="img" aria-label="Cinema reel and newsreel frame representing UFA and Die Deutsche Wochenschau">
+                                    <rect width="280" height="185" fill="#181715"/>
+                                    <!-- Film Strip -->
+                                    <rect x="24" y="36" width="232" height="106" rx="6" fill="#2D2A26" stroke="#C88A2E" stroke-width="2"/>
+                                    <rect x="44" y="52" width="192" height="74" fill="#FAF7F2"/>
+                                    <text x="140" y="76" text-anchor="middle" font-family="Playfair Display, serif" font-size="13" font-weight="900" fill="#181715">DIE DEUTSCHE</text>
+                                    <text x="140" y="95" text-anchor="middle" font-family="Playfair Display, serif" font-size="13" font-weight="900" fill="#9E2A2B">WOCHENSCHAU</text>
+                                    <text x="140" y="114" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" font-weight="800" fill="#1D4E6E">MANDATORY 45-MIN NEWSREEL</text>
+                                    <text x="140" y="23" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#C88A2E">REICH FILM CHAMBER &bull; UFA STUDIOS</text>
+                                    <text x="140" y="166" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" font-weight="700" fill="#E8E0D2">1 BILLION CINEMA TICKETS SOLD ANNUALLY</text>
+                                </svg>
+                            </div>
+                            <div class="gallery-body">
+                                <div class="gallery-meta">Cinema &bull; 1933–39 &bull; Mass Entertainment</div>
+                                <h4 class="gallery-title">UFA Cinema &amp; Mandatory Newsreels</h4>
+                                <p class="gallery-desc">Goebbels brought all film studios under the <em>Reichsfilmkammer</em>. Before every feature film—most of which were escapist comedies or historical dramas—cinemas had to screen a 45-minute Nazi newsreel.</p>
+                                <div class="gallery-analysis-pill">
+                                    <strong>Ideological Role:</strong> Goebbels realised audiences disliked heavy preaching; escapist films kept people entertained while newsreels subtly glorified German rearmament and Hitler.
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Culture Card 5: Music (Wagner vs. Jazz Ban) -->
+                        <article class="gallery-card" data-ctype="film">
+                            <div class="gallery-art-frame">
+                                <svg viewBox="0 0 280 185" width="100%" height="auto" role="img" aria-label="Musical stave contrasting Richard Wagner with the Nazi ban on Jazz music">
+                                    <rect width="280" height="185" fill="#F4EFE6"/>
+                                    <rect x="16" y="16" width="248" height="153" fill="none" stroke="#181715" stroke-width="2.5"/>
+                                    <!-- Musical Stave Lines -->
+                                    <line x1="34" y1="68" x2="246" y2="68" stroke="#181715" stroke-width="1.2"/>
+                                    <line x1="34" y1="78" x2="246" y2="78" stroke="#181715" stroke-width="1.2"/>
+                                    <line x1="34" y1="88" x2="246" y2="88" stroke="#181715" stroke-width="1.2"/>
+                                    <line x1="34" y1="98" x2="246" y2="98" stroke="#181715" stroke-width="1.2"/>
+                                    <circle cx="84" cy="88" r="6" fill="#2E5A44"/>
+                                    <line x1="90" y1="88" x2="90" y2="56" stroke="#2E5A44" stroke-width="2"/>
+                                    <circle cx="194" cy="78" r="6" fill="#9E2A2B"/>
+                                    <line x1="184" y1="68" x2="204" y2="88" stroke="#9E2A2B" stroke-width="2.5"/>
+                                    <line x1="204" y1="68" x2="184" y2="88" stroke="#9E2A2B" stroke-width="2.5"/>
+                                    <text x="140" y="38" text-anchor="middle" font-family="Playfair Display, serif" font-size="13" font-weight="900" fill="#181715">REICH MUSIC CHAMBER</text>
+                                    <text x="86" y="124" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#2E5A44">WAGNER &amp; FOLK</text>
+                                    <text x="194" y="124" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#9E2A2B">JAZZ &amp; MAHLER BANNED</text>
+                                    <text x="140" y="154" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" font-weight="700" fill="#57524A">BAYREUTH FESTIVAL &bull; GERMANIC MYTHOLOGY</text>
+                                </svg>
+                            </div>
+                            <div class="gallery-body">
+                                <div class="gallery-meta">Music &amp; Theatre &bull; 1933–39 &bull; Racial Purity</div>
+                                <h4 class="gallery-title">Wagner &amp; German Folk vs. Banning Jazz &amp; Jewish Composers</h4>
+                                <p class="gallery-desc">The <em>Reichsmusikkammer</em> banned works by Jewish composers (Mendelssohn, Mahler) and outlawed American jazz as racially inferior <em>"Negermusik"</em>, while funding Hitler's favourite composer, Richard Wagner.</p>
+                                <div class="gallery-analysis-pill">
+                                    <strong>Ideological Role:</strong> Used heroic Germanic operas and traditional folk songs to reinforce racial pride—though Swing Youth later defied the jazz ban in secret.
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Culture Card 6: Thingspiel & Nazi Theatre -->
+                        <article class="gallery-card" data-ctype="lit">
+                            <div class="gallery-art-frame">
+                                <svg viewBox="0 0 280 185" width="100%" height="auto" role="img" aria-label="Amphitheatre illustration representing Nazi Thingspiel outdoor theatre">
+                                    <rect width="280" height="185" fill="#2E5A44"/>
+                                    <path d="M 38 128 Q 140 68 242 128" fill="none" stroke="#FAF7F2" stroke-width="3"/>
+                                    <path d="M 58 136 Q 140 88 222 136" fill="none" stroke="#C88A2E" stroke-width="2.5"/>
+                                    <path d="M 78 144 Q 140 108 202 144" fill="none" stroke="#FAF7F2" stroke-width="2"/>
+                                    <text x="140" y="34" text-anchor="middle" font-family="Playfair Display, serif" font-size="13.5" font-weight="900" fill="#FAF7F2">THINGSPIEL &amp; THEATRE</text>
+                                    <text x="140" y="52" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#C88A2E">REICH THEATRE CHAMBER</text>
+                                    <text x="140" y="168" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" font-weight="700" fill="#FAF7F2">HEROIC GERMAN HISTORY &amp; VOLKSGEMEINSCHAFT</text>
+                                </svg>
+                            </div>
+                            <div class="gallery-body">
+                                <div class="gallery-meta">Theatre &bull; 1933–39 &bull; Mass Ritual</div>
+                                <h4 class="gallery-title">Nazi Theatre &amp; Outdoor "Thingspiel" Plays</h4>
+                                <p class="gallery-desc">Left-wing political theatre (such as Bertolt Brecht) was banned and replaced by nationalist dramas and massive open-air <em>Thingspiel</em> amphitheatre spectacles celebrating German history.</p>
+                                <div class="gallery-analysis-pill">
+                                    <strong>Ideological Role:</strong> Turned theatre from Weimar social criticism into ritualistic celebrations of obedience, martyrdom, and the national community.
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             4. PART III: NAZI ATTEMPTS TO CONTROL THE CHURCHES
+             ================================================================== -->
+        <section id="part-3" class="section-block" aria-labelledby="part3-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="tr"></span>
+                        <span class="sq"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part III &bull; Religion vs. Totalitarian Ideology (1933–1939)</span>
+                    </div>
+                    <h2 id="part3-heading" class="section-title">Part III: Nazi Attempts to Control the Catholic &amp; Protestant Churches</h2>
+                    <p class="section-subtitle">In 1933, almost all Germans belonged to either the Protestant (2/3) or Catholic (1/3) Church—posing a rival moral authority to Hitler's Führerprinzip.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- Side-by-Side Comparison: Catholic Church vs. Protestant Church -->
+                <div class="church-compare-grid">
+                    <!-- Catholic Church Card -->
+                    <article class="church-card">
+                        <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;">
+                            <span style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);">
+                                ~32% of Population &bull; International Authority
+                            </span>
+                            <span class="grade-badge">Concordat &rarr; Persecution</span>
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;">
+                            The Catholic Church: From the 1933 Concordat to Crackdown
+                        </h3>
+                        <p style="font-size:0.88rem;color:var(--ink-charcoal);line-height:1.52;">
+                            Hitler initially feared the Catholic Church because German Catholics owed spiritual loyalty to the <strong>Pope in Rome</strong> and had backed the Catholic Centre Party.
+                        </p>
+
+                        <div class="church-phase-box">
+                            <strong style="color:#8A5A00;display:block;font-size:0.74rem;text-transform:uppercase;margin-bottom:0.2rem;">1. The Reichskonkordat (20 July 1933)</strong>
+                            Hitler signed a treaty with <strong>Pope Pius XI</strong>: the Catholic Church agreed to stay out of German politics (and dissolve the Centre Party), while Hitler promised not to interfere with Catholic worship, schools, or youth groups.
+                        </div>
+
+                        <div class="church-phase-box crackdown">
+                            <strong style="color:var(--accent-crimson);display:block;font-size:0.74rem;text-transform:uppercase;margin-bottom:0.2rem;">2. Breaking the Concordat (1934–1939)</strong>
+                            Hitler rapidly broke his promises: Nazi officials censored the Catholic press, harassed and arrested hundreds of priests on fabricated charges, <strong>banned the Catholic Youth League</strong> (forcing children into the Hitler Youth), closed monasteries, and <strong>abolished Catholic denominational schools</strong> by 1939.
+                        </div>
+
+                        <div class="church-phase-box resistance">
+                            <strong style="color:var(--accent-forest);display:block;font-size:0.74rem;text-transform:uppercase;margin-bottom:0.2rem;">3. Papal Protest: "Mit brennender Sorge" (1937)</strong>
+                            In March 1937, Pope Pius XI issued the encyclical <em>"With Burning Anxiety"</em>—smuggled into Germany and read from pulpits—condemning Nazi racism and treaty violations. Around 400 Catholic priests were imprisoned in Dachau's Priest Barracks.
+                        </div>
+                    </article>
+
+                    <!-- Protestant Church Card -->
+                    <article class="church-card protestant">
+                        <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;">
+                            <span style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);">
+                                ~65% of Population &bull; Divided into 28 Regional Churches
+                            </span>
+                            <span class="grade-badge">Reich Church vs. Confessing Church</span>
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;">
+                            The Protestant Churches: The Nazi Reich Church &amp; Split
+                        </h3>
+                        <p style="font-size:0.88rem;color:var(--ink-charcoal);line-height:1.52;">
+                            Because German Protestantism was split into 28 regional churches with strong nationalist traditions, Hitler sought to merge and Nazify them from within.
+                        </p>
+
+                        <div class="church-phase-box">
+                            <strong style="color:#8A5A00;display:block;font-size:0.74rem;text-transform:uppercase;margin-bottom:0.2rem;">1. Forming the Reich Church (1933)</strong>
+                            Pro-Nazi Protestants—the <strong>"German Christians" (<em>Deutsche Christen</em>)</strong>—united regional churches into a single <strong>Reich Church (<em>Reichskirche</em>)</strong> under Hitler's appointee, <strong>Reich Bishop Ludwig Müller</strong>.
+                        </div>
+
+                        <div class="church-phase-box crackdown">
+                            <strong style="color:var(--accent-crimson);display:block;font-size:0.74rem;text-transform:uppercase;margin-bottom:0.2rem;">2. Nazifying Christian Symbols &amp; Doctrine</strong>
+                            The German Christians called themselves the "SA of Jesus Christ", displayed <strong>swastikas on church altars</strong>, banned Jewish converts from preaching, and demanded removing the Jewish Old Testament and replacing the Bible with <em>Mein Kampf</em>.
+                        </div>
+
+                        <div class="church-phase-box resistance">
+                            <strong style="color:var(--accent-forest);display:block;font-size:0.74rem;text-transform:uppercase;margin-bottom:0.2rem;">3. Resistance: The Confessing Church (1934)</strong>
+                            Alarmed by Nazi interference, Pastors <strong>Martin Niemöller</strong> and <strong>Dietrich Bonhoeffer</strong> founded the rival <strong>Confessing Church (<em>Bekennende Kirche</em>)</strong> in 1934. Over 800 Confessing Church pastors were arrested, and Niemöller was imprisoned in concentration camps from 1937 to 1945.
+                        </div>
+                    </article>
+                </div>
+
+                <!-- 4-Stage Summary Strip: Why Hitler's Church Policy Remained Cautious -->
+                <div class="church-steps-grid">
+                    <div class="church-step-item">
+                        <div style="font-family:var(--font-mono);font-size:0.66rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);margin-bottom:0.25rem;">
+                            Stage 1 &bull; 1933 Co-operation
+                        </div>
+                        <p style="font-size:0.83rem;color:var(--ink-charcoal);line-height:1.45;">
+                            Hitler posed as a defender of Christianity against "godless Communism", signing the <strong>Concordat</strong> and backing the <strong>Reich Church</strong>.
+                        </p>
+                    </div>
+                    <div class="church-step-item">
+                        <div style="font-family:var(--font-mono);font-size:0.66rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                            Stage 2 &bull; Youth &amp; Schools
+                        </div>
+                        <p style="font-size:0.83rem;color:var(--ink-charcoal);line-height:1.45;">
+                            Once secure in power, the Nazis dismantled religious youth clubs and church schools so children were indoctrinated solely by the Hitler Youth.
+                        </p>
+                    </div>
+                    <div class="church-step-item">
+                        <div style="font-family:var(--font-mono);font-size:0.66rem;font-weight:800;text-transform:uppercase;color:#8A5A00;margin-bottom:0.25rem;">
+                            Stage 3 &bull; German Faith Movement
+                        </div>
+                        <p style="font-size:0.83rem;color:var(--ink-charcoal);line-height:1.45;">
+                            Radicals like Himmler promoted a pagan <strong>German Faith Movement</strong> replacing Christian festivals with solstice and blood-and-soil rituals (attracting only ~5%).
+                        </p>
+                    </div>
+                    <div class="church-step-item">
+                        <div style="font-family:var(--font-mono);font-size:0.66rem;font-weight:800;text-transform:uppercase;color:var(--accent-forest);margin-bottom:0.25rem;">
+                            Grade 8/9 Evaluation
+                        </div>
+                        <p style="font-size:0.83rem;color:var(--ink-charcoal);line-height:1.45;">
+                            Unlike trade unions or political parties, Hitler never dared abolish the Churches outright before 1939 because millions of loyal Germans remained devout believers.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             5. PART IV: INTERACTIVE CHRONOLOGY (1933–1939) & HISTORIOGRAPHY
+             ================================================================== -->
+        <section id="part-4" class="section-block" aria-labelledby="part4-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part IV &bull; Chronological Synthesis, Historiography &amp; Exam Check</span>
+                    </div>
+                    <h2 id="part4-heading" class="section-title">Part IV: Chronology (1933–1939) &amp; Grade 8/9 Evaluation</h2>
+                    <p class="section-subtitle">Click each of the six milestones below to review exact dates, institutions, and top-band historiography on how effectively the Nazis controlled attitudes.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <div class="tl-nodes-grid" role="tablist" aria-label="Propaganda, Culture and Church Milestones 1933 to 1939">
+                    <button class="tl-node-btn active" data-tl="0" role="tab" aria-selected="true">
+                        <span class="tl-yr">Mar–May 33</span>
+                        <span class="tl-lbl">RMVP &amp; Book Burnings</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="1" role="tab" aria-selected="false">
+                        <span class="tl-yr">July 1933</span>
+                        <span class="tl-lbl">Concordat &amp; Reich Church</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="2" role="tab" aria-selected="false">
+                        <span class="tl-yr">Sep–Oct 33</span>
+                        <span class="tl-lbl">Culture Chamber &amp; Press</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="3" role="tab" aria-selected="false">
+                        <span class="tl-yr">1934–1935</span>
+                        <span class="tl-lbl">Confessing Church &amp; Rallies</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="4" role="tab" aria-selected="false">
+                        <span class="tl-yr">Aug 1936</span>
+                        <span class="tl-lbl">Berlin Olympic Games</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="5" role="tab" aria-selected="false">
+                        <span class="tl-yr">1937–1939</span>
+                        <span class="tl-lbl">Degenerate Art &amp; Encyclical</span>
+                    </button>
+                </div>
+
+                <div class="tl-detail-grid" id="tl-detail-grid">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Grade 8/9 Historiography Comparison -->
+                <div class="hist-compare-grid">
+                    <article class="hist-card">
+                        <span class="grade-badge">Interpretation 1 &bull; Success of Propaganda &amp; Culture</span>
+                        <h3>Building the "Hitler Myth" &amp; Popular Consensus</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Saturation &amp; Novelty:</strong> Goebbels combined cutting-edge technology (radio, sound film, searchlights) with traditional symbols to surround Germans with Nazi values 24 hours a day.</li>
+                            <li><strong>The "Hitler Myth" (Ian Kershaw):</strong> Propaganda successfully separated Hitler from unpopular local Nazi officials—leading millions of Germans to admire Hitler personally for restoring jobs, order, and national pride.</li>
+                            <li><strong>International Triumph:</strong> The 1936 Berlin Olympics and Nuremberg rallies dazzled both domestic crowds and foreign observers.</li>
+                        </ul>
+                    </article>
+
+                    <article class="hist-card revisionist">
+                        <span class="grade-badge">Interpretation 2 &bull; Limits of Nazi Control (Peukert / Welch)</span>
+                        <h3>Selective Acceptance, Boredom &amp; Persistent Subcultures</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Propaganda Fatigue:</strong> Sopade (exiled SPD) reports show many Germans switched off repetitive radio speeches, skipped heavy propaganda films, and mocked clumsy slogans privately.</li>
+                            <li><strong>Propaganda Needed Real Successes:</strong> Propaganda worked best when backed by genuine achievements (falling unemployment, rearmament); when policies clashed with deep traditions—such as closing church schools—people resisted.</li>
+                            <li><strong>Grade 8/9 Synthesis:</strong> Conclude that propaganda, culture, and church policies worked <em>alongside</em> police-state terror—reinforcing existing nationalist prejudices rather than completely brainwashing every citizen.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="editorial-footer">
+        <div class="container footer-flex">
+            <div>
+                <div style="font-family:var(--font-serif);font-weight:900;font-size:1.1rem;color:#FAF7F2;">
+                    Controlling &amp; Influencing Attitudes in Nazi Germany, 1933–1939 &bull; Interactive Broadsheet
+                </div>
+                <div style="font-size:0.8rem;color:#B8AFA0;margin-top:0.2rem;">
+                    Aligned with Edexcel GCSE History Paper 31 (Key Topic 3.3) &bull; Grade 8/9 Analytical Synthesis
+                </div>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.72rem;color:var(--accent-gold);">
+                GOEBBELS &bull; 1936 OLYMPICS &bull; REICHSKULTURKAMMER &bull; CHURCHES
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* ======================================================================
+           1. PART I: 5-PILLAR GOEBBELS & PROPAGANDA MEDIA SELECTOR
+           ====================================================================== */
+        const mediaPillars = [
+            {
+                eyebrow: "Medium 01 • Newspapers, Censorship & The Editors' Law (Oct 1933)",
+                title: "Silencing Anti-Nazi Newspapers & Controlling Every Headline",
+                bullets: [
+                    "<strong>Banning Opposition Press:</strong> By the end of 1933, all Communist (KPD) and Social Democrat (SPD) newspapers were shut down, and over 1,600 newspapers were closed or seized by the Nazi publishing house <em>Eher Verlag</em>.",
+                    "<strong>The Editors' Law (Schriftleitergesetz, October 1933):</strong> Made newspaper editors personally responsible for ensuring every article conformed to Nazi ideology; Jewish and anti-Nazi journalists were sacked.",
+                    "<strong>Daily Press Briefings:</strong> Every morning, Goebbels' Ministry issued strict directives telling editors exactly which stories to print, what angles to take, and which topics were forbidden."
+                ],
+                stretch: "<strong>Grade 8/9 Impact:</strong> By 1939, the Nazis directly owned over two-thirds of Germany's newspapers, turning the press from a forum for debate into a uniform echo chamber.",
+                quote: "“The press must be a piano on which the government can play.”",
+                cite: "— Dr Joseph Goebbels, Reich Minister of Public Enlightenment and Propaganda (1933)"
+            },
+            {
+                eyebrow: "Medium 02 • Radio Broadcasts & The Volksempfänger VE301",
+                title: "Bringing Hitler's Voice Into Every German Home & Factory",
+                bullets: [
+                    "<strong>Total State Takeover:</strong> Goebbels placed all German radio stations under the Reich Broadcasting Corporation (<em>Reichs-Rundfunk-Gesellschaft</em>) and purged Jewish and democratic broadcasters.",
+                    "<strong>The Volksempfänger ('People's Receiver'):</strong> Mass-produced from 1933 at subsidised prices (35–76 Reichsmarks), rising from 25% household ownership in 1932 to <strong>70% of German households by 1939</strong>.",
+                    "<strong>Public Loudspeakers & Short-Range Design:</strong> Over 6,000 pillar loudspeakers were erected in streets, cafés, and factories so workers stopped to hear Hitler's speeches—while radios were deliberately built with weak receivers so citizens could not tune into foreign stations."
+                ],
+                stretch: "<strong>Grade 8/9 Historiography:</strong> Goebbels called radio the 'eighth great power'—allowing Hitler's emotional voice to bypass written argument and reach millions simultaneously.",
+                quote: "“What the press was to the nineteenth century, radio will be to the twentieth.”",
+                cite: "— Joseph Goebbels at the Berlin Radio Exhibition (August 1933)"
+            },
+            {
+                eyebrow: "Medium 03 • Mass Rallies & Spectacle (Nuremberg)",
+                title: "Annual Nuremberg Rallies & Albert Speer's 'Cathedral of Light'",
+                bullets: [
+                    "<strong>Colossal Scale:</strong> Every September, up to <strong>700,000 Nazi supporters, SA, SS, and Hitler Youth</strong> gathered at Nuremberg's Zeppelinfeld for a week of marching, speeches, and ritual.",
+                    "<strong>The 'Cathedral of Light' (Lichtdom):</strong> Architect Albert Speer surrounded the night rallies with 130 anti-aircraft searchlights pointing miles into the sky, creating a quasi-religious temple of light.",
+                    "<strong>Global Cinema Amplification:</strong> Leni Riefenstahl's 1935 film <em>Triumph of the Will</em> broadcast the 1934 Nuremberg Rally across Germany, portraying Hitler as a messianic leader descending from the clouds."
+                ],
+                stretch: "<strong>Grade 8/9 Psychology:</strong> Rallies replaced rational political debate with hypnotic emotion, dazzling music, and collective solidarity—convincing doubters that Nazi rule was unstoppable.",
+                quote: "“In mass demonstrations, the individual feels swept away into a larger, invincible community.”",
+                cite: "— Historical Analysis of Nuremberg Rally Choreography"
+            },
+            {
+                eyebrow: "Medium 04 • Sport & The 1936 Berlin Olympic Games",
+                title: "Showcasing Nazi Efficiency & 'Aryan' Success on the World Stage",
+                bullets: [
+                    "<strong>Global Showcase (1–16 August 1936):</strong> Goebbels and Hitler invested heavily in a 100,000-seat stadium in Berlin, introducing the Olympic torch relay and using television cameras for the first time.",
+                    "<strong>Temporary Concealment of Persecution:</strong> To prevent an international boycott, anti-Semitic signs and copies of <em>Der Stürmer</em> were temporarily removed from Berlin streets, and one half-Jewish fencer (Helene Mayer) was included on the German team.",
+                    "<strong>German Sporting Triumph & Nuance:</strong> Germany topped the medal table with <strong>33 gold medals (89 total)</strong>—far ahead of the USA (24 golds)—though African-American sprinter <strong>Jesse Owens</strong> won four gold medals, undermining Nazi racial theories."
+                ],
+                stretch: "<strong>Grade 8/9 Evaluation:</strong> Most foreign visitors departed impressed by Germany's cleanliness, order, and hospitality—giving the regime vital international prestige just as Hitler began aggressive foreign expansion.",
+                quote: "“The 1936 Games presented a dazzling façade of peace and modernity that concealed the concentration camps and Nuremberg Laws.”",
+                cite: "— Historical Assessment of the XI Olympiad, Berlin"
+            },
+            {
+                eyebrow: "Medium 05 • Posters, Slogans & Visual Saturation",
+                title: "Simple, Bold & Emotional Imagery on Every Street Corner",
+                bullets: [
+                    "<strong>Visual Accessibility:</strong> Posters required no literacy or concentration—using stark black, white, and red Bauhaus-influenced typography and heroic imagery to hammer home slogans like <em>'Arbeit und Brot'</em> and <em>'Ein Volk, ein Reich, ein Führer'</em>.",
+                    "<strong>Targeted Appeals:</strong> Different posters targeted specific groups—workers (<em>Strength Through Joy</em>), mothers (<em>Mother's Cross</em>), youth (Hitler Youth), and voters during plebiscites.",
+                    "<strong>Persistent Visual Presence:</strong> Combined with swastika banners, <em>Hitler Youth</em> street collectors, and <em>Stürmerkästen</em> display boards, Nazi symbols saturated public space."
+                ],
+                stretch: "<strong>Grade 8/9 Exam Tip:</strong> When analysing Nazi posters in Paper 31, always distinguish between <em>positive integration</em> (work, unity, pride) and <em>negative scapegoating</em> (anti-Semitism, anti-Communism).",
+                quote: "“Propaganda must appeal to the emotions rather than the intellect, repeating a few simple points until the last member of the public understands.”",
+                cite: "— Adolf Hitler, Mein Kampf (1925)"
+            }
+        ];
+
+        function selectMediaPillar(idx) {
+            const item = mediaPillars[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.media-tab-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const banner = document.getElementById('media-detail-banner');
+            if (banner) {
+                const bulletsHtml = item.bullets.map(b => `<li>${b}</li>`).join('');
+                banner.innerHTML = `
+                    <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                        ${item.eyebrow}
+                    </div>
+                    <h3 style="font-family:var(--font-serif);font-size:1.3rem;font-weight:900;line-height:1.2;margin-bottom:0.6rem;">
+                        ${item.title}
+                    </h3>
+                    <ul class="bullet-list" style="margin-bottom:0.85rem;">${bulletsHtml}</ul>
+                    <div class="stretch-callout">${item.stretch}</div>
+                    <blockquote class="source-blockquote">
+                        ${item.quote}
+                        <cite>${item.cite}</cite>
+                    </blockquote>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.media-tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => selectMediaPillar(Number(btn.getAttribute('data-med'))));
+        });
+
+        /* Propaganda Gallery Filter */
+        document.querySelectorAll('.filter-btn[data-pfil]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn[data-pfil]').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-pfil');
+                document.querySelectorAll('#propaganda-gallery-grid .gallery-card').forEach(card => {
+                    const ptype = card.getAttribute('data-ptype');
+                    card.style.display = (filter === 'all' || filter === ptype) ? 'flex' : 'none';
+                });
+                notifyIframeHeight();
+            });
+        });
+
+        /* ======================================================================
+           2. PART II: NAZI CONTROL OF CULTURE & THE ARTS SELECTOR
+           ====================================================================== */
+        const cultureBranches = [
+            {
+                eyebrow: "Culture 01 • Literature, Censorship & The 10 May 1933 Book Burnings",
+                title: "Purging Weimar Writers & Promoting 'Blood and Soil' Literature",
+                bullets: [
+                    "<strong>The Reich Chamber of Literature:</strong> Established in September 1933 as one of seven chambers inside Goebbels' <em>Reichskulturkammer</em>; no book could be published without its approval.",
+                    "<strong>10 May 1933 Book Burnings:</strong> Nazi students publicly burned over 25,000 'un-German' books in Berlin's Opernplatz and across university cities—targeting Jewish, Communist, and pacifist authors (Einstein, Freud, Thomas Mann, Bertolt Brecht, and Remarque's <em>All Quiet on the Western Front</em>).",
+                    "<strong>Approved Themes:</strong> Over 2,500 writers emigrated, while approved books glorified World War I comradeship, German peasant life (<em>Blut und Boden</em>), and heroic historical leaders."
+                ],
+                stretch: "<strong>Grade 8/9 Connection:</strong> Quoted Heinrich Heine's famous 1821 warning: <em>'Where they burn books, they will ultimately burn people too.'</em>",
+                quote: "“Against class struggle and materialism, for national community and an idealistic outlook on life! I consign to the flames the writings of Karl Marx...”",
+                cite: "— Nazi Student Incantation at the Berlin Book Burning (10 May 1933)"
+            },
+            {
+                eyebrow: "Culture 02 • Visual Art & The 1937 Munich Exhibitions",
+                title: "Suppressing 'Degenerate Art' & Enforcing Heroic German Realism",
+                bullets: [
+                    "<strong>Reich Chamber of Visual Arts:</strong> Hitler—a failed Vienna art student—detested Weimar Expressionism, Dadaism, and Bauhaus modernism (Otto Dix, George Grosz, Paul Klee, Wassily Kandinsky), dismissing them as 'degenerate' (<em>entartet</em>).",
+                    "<strong>Entartete Kunst Exhibition (July 1937):</strong> Goebbels confiscated over 16,000 modernist artworks from German museums and displayed 650 of them in Munich mocked as 'madness'—attracting over 2 million visitors.",
+                    "<strong>Great German Art Exhibition (1937):</strong> Held simultaneously across the street, showcasing officially approved classical sculptures (Arno Breker) and realistic paintings of muscular Aryan workers, soldiers, and large peasant families."
+                ],
+                stretch: "<strong>Grade 8/9 Analytical Point:</strong> Nazi art rejected individuality and critical realism in favour of idealised, easily understood propaganda celebrating racial health and sacrifice.",
+                quote: "“Works of art which cannot be understood in themselves, but need swollen instruction books to justify their existence, will never again find their way to the German people.”",
+                cite: "— Adolf Hitler Opening the House of German Art, Munich (18 July 1937)"
+            },
+            {
+                eyebrow: "Culture 03 • Architecture & The Work of Albert Speer",
+                title: "Monumental Neo-Classical Stone & Plans for 'Germania'",
+                bullets: [
+                    "<strong>Closing the Bauhaus (1933):</strong> The Nazis shut down the famous modernist Bauhaus design school in Berlin, condemning flat-roofed glass-and-steel architecture as 'un-German'.",
+                    "<strong>Albert Speer's Monumentalism:</strong> Hitler's favourite architect, <strong>Albert Speer</strong>, designed colossal neo-classical stone buildings—including the Nuremberg rally grounds, the 1937 Paris World Fair pavilion, and the 1939 New Reich Chancellery.",
+                    "<strong>'Theory of Ruin Value' & Germania:</strong> Speer built in solid granite and marble so Nazi buildings would leave majestic ruins thousands of years later like Rome, and drew up plans to rebuild Berlin as a gigantic imperial capital named <em>Germania</em>."
+                ],
+                stretch: "<strong>Grade 8/9 Insight:</strong> Architecture was Hitler's 'word in stone'—designed to intimidate visitors and make individual citizens feel tiny and obedient before state power.",
+                quote: "“Architecture is the word in stone; our buildings must speak to future millennia of the greatness of our epoch.”",
+                cite: "— Adolf Hitler at the Nuremberg Culture Congress"
+            },
+            {
+                eyebrow: "Culture 04 • Film Production & Mandatory Newsreels",
+                title: "Entertainment Escapism Paired With Compulsory Newsreels",
+                bullets: [
+                    "<strong>Reich Film Chamber (Reichsfilmkammer):</strong> All scripts, actors, and directors were vetted by Goebbels' ministry; Jewish filmmakers (such as Fritz Lang) fled to Hollywood, and by 1942 the state nationalised all film companies under <strong>UFA</strong>.",
+                    "<strong>Subtle Propaganda vs. Overt Hatred:</strong> Goebbels ensured roughly 80% of Nazi films were light comedies, musicals, or historical dramas so audiences kept buying over 1 billion cinema tickets a year—while overt anti-Semitic films like <em>Jud Süss</em> and <em>Der ewige Jude</em> (1940) spread racial hatred.",
+                    "<strong>Compulsory Newsreels:</strong> Cinema doors were locked so latecomers could not skip the mandatory 45-minute newsreel (<em>Die Deutsche Wochenschau</em>) praising German economic recovery and military strength."
+                ],
+                stretch: "<strong>Grade 8/9 Historiography:</strong> Goebbels understood that successful propaganda had to entertain first—otherwise bored audiences would simply stay home.",
+                quote: "“Even entertainment can be politically of special value, because the moment a person is conscious of propaganda, propaganda becomes ineffective.”",
+                cite: "— Joseph Goebbels Addressing German Filmmakers (1937)"
+            },
+            {
+                eyebrow: "Culture 05 • Music & Theatre",
+                title: "Glorifying Wagner & Folk Music While Banning Jazz & Jewish Composers",
+                bullets: [
+                    "<strong>Reich Music Chamber (Reichsmusikkammer):</strong> Initially headed by composer Richard Strauss, it banned works by Jewish composers including Felix Mendelssohn and Gustav Mahler.",
+                    "<strong>Banning Jazz ('Negermusik'):</strong> American jazz and swing music were outlawed as racially 'degenerate' and undisciplined—though urban middle-class teenagers ('Swing Youth') continued listening in secret.",
+                    "<strong>Promoting Germanic Heritage:</strong> The regime heavily subsidised Beethoven, traditional German folk songs, marching music, and especially <strong>Richard Wagner</strong>—whose operas rooted in Germanic mythology were celebrated annually at the Bayreuth Festival."
+                ],
+                stretch: "<strong>Grade 8/9 Cultural Link:</strong> Just as in art and literature, Nazi music policy aimed to isolate Germany from international modernism and anchor identity in 19th-century German nationalism.",
+                quote: "“Whoever wants to understand National Socialist Germany must know Wagner.”",
+                cite: "— Adolf Hitler on Richard Wagner"
+            }
+        ];
+
+        function selectCultureBranch(idx) {
+            const item = cultureBranches[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.cult-tab-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const banner = document.getElementById('culture-detail-banner');
+            if (banner) {
+                const bulletsHtml = item.bullets.map(b => `<li>${b}</li>`).join('');
+                banner.innerHTML = `
+                    <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:#8A5A00;margin-bottom:0.25rem;">
+                        ${item.eyebrow}
+                    </div>
+                    <h3 style="font-family:var(--font-serif);font-size:1.3rem;font-weight:900;line-height:1.2;margin-bottom:0.6rem;">
+                        ${item.title}
+                    </h3>
+                    <ul class="bullet-list" style="margin-bottom:0.85rem;">${bulletsHtml}</ul>
+                    <div class="stretch-callout">${item.stretch}</div>
+                    <blockquote class="source-blockquote">
+                        ${item.quote}
+                        <cite>${item.cite}</cite>
+                    </blockquote>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.cult-tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => selectCultureBranch(Number(btn.getAttribute('data-cul'))));
+        });
+
+        /* Cultural Gallery Filter */
+        document.querySelectorAll('.filter-btn[data-cfil]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn[data-cfil]').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-cfil');
+                document.querySelectorAll('#culture-gallery-grid .gallery-card').forEach(card => {
+                    const ctype = card.getAttribute('data-ctype');
+                    card.style.display = (filter === 'all' || filter === ctype) ? 'flex' : 'none';
+                });
+                notifyIframeHeight();
+            });
+        });
+
+        /* ======================================================================
+           3. PART IV: INTERACTIVE 1933–1939 CHRONOLOGY & EXAM APPLICATION
+           ====================================================================== */
+        const attitudeTimeline = [
+            {
+                badge: "13 March & 10 May 1933 • Propaganda & Book Burnings",
+                title: "Mar–May 1933: Goebbels Appointed Minister; 25,000 Books Burned",
+                copy: "Hitler creates the Reich Ministry of Public Enlightenment and Propaganda (RMVP) under Joseph Goebbels on 13 March 1933. On 10 May 1933, Nazi students stage public book burnings across 34 university towns, destroying works by Jewish, Marxist, and pacifist authors.",
+                exam: "Illustrates Goebbels' dual strategy from spring 1933: destroying rival ideas (censorship) while constructing a monopoly over public communication."
+            },
+            {
+                badge: "July 1933 • Concordat & Protestant Reich Church",
+                title: "July 1933: Reichskonkordat Signed; Ludwig Müller Named Reich Bishop",
+                copy: "On 20 July 1933, Hitler signs the Concordat with Pope Pius XI—promising Catholic religious freedom in return for political non-interference—while pro-Nazi 'German Christians' unite Protestant churches into the Reich Church under Reich Bishop Ludwig Müller.",
+                exam: "Shows Hitler's initial pragmatism: neutralizing potential opposition from the Churches while consolidating his one-party dictatorship."
+            },
+            {
+                badge: "September – October 1933 • Reichskulturkammer & Press",
+                title: "Sep–Oct 1933: Reich Chamber of Culture & Editors' Law Enacted",
+                copy: "Goebbels establishes seven Chambers of Culture (covering literature, visual arts, music, theatre, film, press, and radio) alongside the October 1933 Editors' Law—making membership mandatory to work in any creative or journalistic profession.",
+                exam: "Key structural mechanism of Gleichschaltung: total institutional control over what could be written, painted, composed, filmed, or printed."
+            },
+            {
+                badge: "1934 – 1935 • Confessing Church & Triumph of the Will",
+                title: "1934–35: Niemöller Founds Confessing Church; Nuremberg Rally Filmed",
+                copy: "Pastors Martin Niemöller and Dietrich Bonhoeffer form the Confessing Church to resist Nazi distortion of Christianity, while Leni Riefenstahl films the 1934 Nuremberg Rally for 'Triumph of the Will' (1935), showcasing Speer's Cathedral of Light.",
+                exam: "Demonstrates both the power of Nazi mass spectacle and the emergence of principled religious dissent against Nazi ideological interference."
+            },
+            {
+                badge: "1–16 August 1936 • XI Olympic Games in Berlin",
+                title: "Aug 1936: Berlin Olympics Showcase Nazi Power (33 Gold Medals)",
+                copy: "With anti-Semitic signs temporarily removed, Germany hosts 49 nations in Berlin's new 100,000-seat stadium and tops the medal table with 33 gold medals—reassuring foreign visitors and boosting domestic pride despite Jesse Owens' four gold medals.",
+                exam: "Vital example of international propaganda: the Games gave Hitler's regime legitimacy and masked ongoing domestic terror and persecution."
+            },
+            {
+                badge: "March & July 1937 • Papal Protest & Degenerate Art",
+                title: "1937: Pope's 'Mit brennender Sorge' & Munich 'Degenerate Art' Show",
+                copy: "In March 1937, Pope Pius XI condemns Nazi breaches of the Concordat in 'Mit brennender Sorge' (triggering intensified closures of Catholic schools and youth groups), while Goebbels stages the 'Entartete Kunst' exhibition in Munich in July 1937.",
+                exam: "Strongest conclusion for any 1933–39 essay: by 1937–39, initial compromises with the Churches had collapsed into open suppression, while culture had been purged of modernism."
+            }
+        ];
+
+        function renderAttitudeTimeline(idx) {
+            const item = attitudeTimeline[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.tl-node-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const grid = document.getElementById('tl-detail-grid');
+            if (grid) {
+                grid.innerHTML = `
+                    <div>
+                        <span class="grade-badge" style="margin-bottom:0.45rem;">${item.badge}</span>
+                        <h3 style="font-family:var(--font-serif);font-size:1.36rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                            ${item.title}
+                        </h3>
+                        <p style="font-size:0.92rem;color:var(--ink-charcoal);line-height:1.58;">
+                            ${item.copy}
+                        </p>
+                    </div>
+                    <aside class="gcse-exam-box">
+                        <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-forest);margin-bottom:0.35rem;">
+                            Edexcel Paper 31 &bull; Grade 8/9 Exam Application
+                        </div>
+                        <p style="font-size:0.88rem;color:var(--ink-charcoal);line-height:1.52;">
+                            ${item.exam}
+                        </p>
+                    </aside>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.tl-node-btn').forEach(btn => {
+            btn.addEventListener('click', () => renderAttitudeTimeline(Number(btn.getAttribute('data-tl'))));
+        });
+
+        /* ======================================================================
+           4. GOOGLE SITES IFRAME HEIGHT SAFEGUARD (ResizeObserver + postMessage)
+           ====================================================================== */
+        function notifyIframeHeight() {
+            try {
+                if (window.parent && window.parent !== window) {
+                    const height = Math.ceil(document.documentElement.scrollHeight);
+                    window.parent.postMessage({ type: 'setHeight', height: height }, '*');
+                }
+            } catch (e) {
+                // Silently ignore cross-origin parent restrictions
+            }
+        }
+
+        if (typeof ResizeObserver !== 'undefined') {
+            const observer = new ResizeObserver(() => notifyIframeHeight());
+            if (document.body) {
+                observer.observe(document.body);
+            }
+        }
+        window.addEventListener('load', notifyIframeHeight);
+
+        // Initialize Default Interactive States
+        selectMediaPillar(0);
+        selectCultureBranch(0);
+        renderAttitudeTimeline(0);
+    </script>
+</body>
+</html>

@@ -1,0 +1,1714 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nazi Policies Towards Women, 1933–1939: Kinder, Küche, Kirche &amp; The Aryan Family</title>
+    <!-- Google Fonts: Playfair Display, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           1. ARCHIVAL 1920s BROADSHEET + BAUHAUS TOKENS & GOOGLE SITES SAFE FLOW
+           ========================================================================== */
+        :root {
+            --bg-paper: #F4EFE6;
+            --bg-parchment-deep: #E8E0D2;
+            --bg-card: #FAF7F2;
+            --ink: #181715;
+            --ink-charcoal: #2D2A26;
+            --ink-muted: #57524A;
+            --ink-faint: #847B6F;
+            --rule-light: #CFC4B0;
+            --rule-heavy: #181715;
+
+            --accent-crimson: #9E2A2B;
+            --accent-crimson-soft: rgba(158, 42, 43, 0.11);
+            --accent-gold: #C88A2E;
+            --accent-gold-soft: rgba(200, 138, 46, 0.16);
+            --accent-blue: #1D4E6E;
+            --accent-blue-soft: rgba(29, 78, 110, 0.12);
+            --accent-green: #2E5A44;
+            --accent-green-soft: rgba(46, 90, 68, 0.12);
+
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+
+            --shadow-card: 0 4px 16px rgba(24, 23, 21, 0.06), 0 1px 3px rgba(24, 23, 21, 0.08);
+            --shadow-elevated: 0 12px 26px rgba(24, 23, 21, 0.14);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 14px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            height: auto;
+            min-height: 0;
+        }
+
+        body {
+            background-color: var(--bg-paper);
+            color: var(--ink);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.62;
+            -webkit-font-smoothing: antialiased;
+            background-image: radial-gradient(rgba(24, 23, 21, 0.045) 1px, transparent 0);
+            background-size: 24px 24px;
+            display: flow-root;
+        }
+
+        /* Prevent Grid & Flex blowout inside constrained Google Sites iframes */
+        .hero-metrics-grid > *,
+        .ideology-tabs-grid > *,
+        .ideology-detail-grid > *,
+        .contrast-compare-grid > *,
+        .dual-pill-row > *,
+        .policy-tabs-grid > *,
+        .policy-detail-grid > *,
+        .medal-trio-grid > *,
+        .chart-split-grid > *,
+        .hist-compare-grid > *,
+        .tl-nodes-grid > *,
+        .tl-detail-grid > * {
+            min-width: 0;
+        }
+
+        /* Top Weimar/Nazi Tricolor & Bauhaus Accent Bar */
+        .masthead-ribbon {
+            display: flex;
+            width: 100%;
+            height: 9px;
+        }
+        .masthead-ribbon span:nth-child(1) { flex: 2; background: #181715; }
+        .masthead-ribbon span:nth-child(2) { flex: 2; background: #9E2A2B; }
+        .masthead-ribbon span:nth-child(3) { flex: 2; background: #C88A2E; }
+        .masthead-ribbon span:nth-child(4) { flex: 1; background: #1D4E6E; }
+
+        .container {
+            width: 100%;
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+            min-width: 0;
+        }
+
+        .section-block {
+            margin-top: 3.4rem;
+            position: relative;
+            clear: both;
+        }
+
+        .section-header {
+            border-top: 3px solid var(--ink);
+            border-bottom: 1.5px solid var(--rule-light);
+            padding: 1.2rem 0;
+            margin-bottom: 1.75rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 1rem;
+        }
+
+        .bauhaus-shapes {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 0.45rem;
+        }
+        .bauhaus-shapes .sq { width: 10px; height: 10px; background: var(--accent-crimson); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .ci { width: 10px; height: 10px; border-radius: 50%; background: var(--accent-blue); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .tr {
+            width: 0; height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-bottom: 10px solid var(--accent-gold);
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .kicker {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            margin-left: 4px;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(1.68rem, 3vw, 2.32rem);
+            font-weight: 900;
+            line-height: 1.13;
+            letter-spacing: -0.02em;
+            overflow-wrap: break-word;
+        }
+
+        .section-subtitle {
+            font-family: var(--font-serif);
+            font-style: italic;
+            color: var(--ink-muted);
+            font-size: 1.03rem;
+            margin-top: 0.35rem;
+            max-width: 78ch;
+        }
+
+        .panel-shell {
+            background: var(--bg-card);
+            border: 2px solid var(--ink);
+            border-radius: var(--radius-lg);
+            padding: 1.6rem;
+            box-shadow: var(--shadow-card);
+            height: auto;
+        }
+
+        .grade-badge {
+            display: inline-block;
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.22rem 0.55rem;
+            border-radius: 4px;
+            background: var(--accent-gold-soft);
+            color: #7D510E;
+            border: 1px solid rgba(200, 138, 46, 0.45);
+        }
+
+        .stretch-callout {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-gold);
+            border-radius: 0 8px 8px 0;
+            padding: 0.9rem 1.05rem;
+            font-size: 0.86rem;
+            color: var(--ink-charcoal);
+            line-height: 1.52;
+        }
+
+        .source-blockquote {
+            margin-top: 0.75rem;
+            background: var(--bg-parchment-deep);
+            border-left: 4px solid var(--accent-crimson);
+            padding: 0.75rem 0.95rem;
+            border-radius: 0 6px 6px 0;
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 0.9rem;
+            color: var(--ink);
+        }
+
+        .source-blockquote cite {
+            display: block;
+            font-family: var(--font-mono);
+            font-style: normal;
+            font-size: 0.67rem;
+            font-weight: 700;
+            color: var(--ink-muted);
+            margin-top: 0.35rem;
+        }
+
+        .bullet-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .bullet-list li {
+            font-size: 0.89rem;
+            color: var(--ink-charcoal);
+            padding-left: 1.15rem;
+            position: relative;
+            line-height: 1.5;
+        }
+
+        .bullet-list li::before {
+            content: "▪";
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: var(--accent-crimson);
+            font-weight: 900;
+        }
+
+        /* ==========================================================================
+           2. BROADSHEET MASTHEAD & KEY METRICS STRIP
+           ========================================================================== */
+        .hero-masthead {
+            background: var(--bg-card);
+            border-bottom: 3px solid var(--ink);
+            padding: 1.9rem 0 2.6rem;
+            margin-bottom: 2.3rem;
+            display: flow-root;
+        }
+
+        .archival-dateline {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.6rem 1.2rem;
+            padding-bottom: 0.8rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--rule-light);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--ink-muted);
+        }
+
+        .hero-headline {
+            font-family: var(--font-serif);
+            font-size: clamp(2.05rem, 4.1vw, 3.45rem);
+            font-weight: 900;
+            line-height: 1.07;
+            letter-spacing: -0.025em;
+            margin: 0.4rem 0 0.9rem;
+            overflow-wrap: break-word;
+        }
+
+        .hero-headline .hl-crimson { color: var(--accent-crimson); }
+        .hero-headline .hl-gold { color: var(--accent-gold); font-style: italic; }
+
+        .hero-lead {
+            font-size: 1.02rem;
+            color: var(--ink-charcoal);
+            max-width: 82ch;
+            margin-bottom: 1.65rem;
+        }
+
+        .hero-metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .metric-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            box-shadow: var(--shadow-card);
+        }
+
+        .metric-card.gold { border-top-color: var(--accent-gold); }
+        .metric-card.blue { border-top-color: var(--accent-blue); }
+        .metric-card.green { border-top-color: var(--accent-green); }
+
+        .metric-tag {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+            letter-spacing: 0.05em;
+        }
+
+        .metric-val {
+            font-family: var(--font-serif);
+            font-size: 1.44rem;
+            font-weight: 900;
+            color: var(--ink);
+            line-height: 1.15;
+            margin: 0.22rem 0;
+        }
+
+        .metric-desc {
+            font-size: 0.81rem;
+            color: var(--ink-muted);
+            line-height: 1.4;
+        }
+
+        .jump-pills-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .jump-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background: var(--bg-parchment-deep);
+            color: var(--ink);
+            border: 1.5px solid var(--ink);
+            border-radius: 999px;
+            padding: 0.45rem 0.9rem;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .jump-pill:hover {
+            background: var(--ink);
+            color: var(--bg-card);
+            transform: translateY(-1px);
+        }
+
+        /* ==========================================================================
+           3. PART I: NAZI VIEWS ON WOMEN & THE FAMILY + WEIMAR VS. NAZI CONTRAST
+           ========================================================================== */
+        .ideology-tabs-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.7rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .ideo-tab-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: 8px;
+            padding: 0.85rem 0.75rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .ideo-tab-btn:nth-child(2) { border-top-color: var(--accent-gold); }
+        .ideo-tab-btn:nth-child(3) { border-top-color: var(--accent-blue); }
+        .ideo-tab-btn:nth-child(4) { border-top-color: var(--accent-green); }
+
+        .ideo-tab-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .ideo-tab-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+        }
+
+        .ideo-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.64rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .ideo-tab-btn.active .ideo-kicker {
+            color: var(--accent-gold);
+        }
+
+        .ideo-title {
+            font-family: var(--font-serif);
+            font-size: 1rem;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .ideology-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+            margin-bottom: 1.8rem;
+            align-items: start;
+        }
+
+        /* Weimar Neue Frau vs. Nazi Ideal Woman Visual & Conceptual Contrast */
+        .contrast-wrapper {
+            border-top: 2px solid var(--ink);
+            padding-top: 1.45rem;
+        }
+
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin: 0.85rem 0 1.25rem;
+        }
+
+        .filter-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--rule-light);
+            border-radius: 999px;
+            padding: 0.44rem 0.9rem;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 700;
+            cursor: pointer;
+            color: var(--ink);
+            transition: all 0.2s ease;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--ink);
+        }
+
+        .filter-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+            border-color: var(--ink);
+        }
+
+        .contrast-compare-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1rem;
+        }
+
+        .contrast-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-md);
+            padding: 1.05rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+        .dual-pill-row {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.6rem;
+        }
+
+        .weimar-box {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-blue);
+            border-radius: 0 6px 6px 0;
+            padding: 0.65rem 0.75rem;
+            font-size: 0.83rem;
+        }
+
+        .nazi-box {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-crimson);
+            border-radius: 0 6px 6px 0;
+            padding: 0.65rem 0.75rem;
+            font-size: 0.83rem;
+        }
+
+        /* ==========================================================================
+           4. PART II: NAZI POLICIES — MARRIAGE, EMPLOYMENT & APPEARANCE
+           ========================================================================== */
+        .policy-tabs-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0.95rem;
+            margin-bottom: 1.35rem;
+        }
+
+        .pol-tab-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            cursor: pointer;
+            text-align: left;
+            transition: all 0.2s ease;
+        }
+
+        .pol-tab-btn:nth-child(2) { border-top-color: var(--accent-blue); }
+        .pol-tab-btn:nth-child(3) { border-top-color: var(--accent-gold); }
+
+        .pol-tab-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .pol-tab-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+        }
+
+        .pol-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        .pol-tab-btn.active .pol-kicker {
+            color: var(--accent-gold);
+        }
+
+        .pol-title {
+            font-family: var(--font-serif);
+            font-size: 1.12rem;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .policy-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-gold);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+            margin-bottom: 1.75rem;
+            align-items: start;
+        }
+
+        /* Ehrenkreuz der Deutschen Mutter (Mother's Cross) Trio Strip */
+        .medal-wrapper {
+            background: var(--bg-parchment-deep);
+            border: 2px solid var(--ink);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+        }
+
+        .medal-trio-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0.95rem;
+            margin-top: 1rem;
+        }
+
+        .medal-card {
+            background: var(--bg-card);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid #9C6644;
+            border-radius: 8px;
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+
+        .medal-card.silver { border-top-color: #6C757D; }
+        .medal-card.gold { border-top-color: var(--accent-gold); }
+
+        .medal-header-row {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        /* ==========================================================================
+           5. PART III: INTERACTIVE DATA CHART & GRADE 8/9 HISTORIOGRAPHY
+           ========================================================================== */
+        .chart-split-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.95fr);
+            gap: 1.4rem;
+            align-items: start;
+            margin-bottom: 1.75rem;
+        }
+
+        .svg-diagram-box {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-md);
+            padding: 1.1rem;
+        }
+
+        .chart-header-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.4rem;
+            margin-bottom: 0.6rem;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+        }
+
+        .svg-frame {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-radius: 8px;
+            padding: 0.45rem;
+            width: 100%;
+        }
+
+        .svg-frame svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .yr-pt-trigger {
+            cursor: pointer;
+        }
+
+        .year-inspector-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+        }
+
+        .hist-compare-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.2rem;
+            border-top: 2px solid var(--ink);
+            padding-top: 1.45rem;
+        }
+
+        .hist-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 6px solid var(--accent-green);
+            border-radius: var(--radius-md);
+            padding: 1.2rem;
+        }
+
+        .hist-card.limits {
+            border-top-color: var(--accent-crimson);
+        }
+
+        .hist-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.18rem;
+            font-weight: 900;
+            margin: 0.3rem 0 0.55rem;
+        }
+
+        /* ==========================================================================
+           6. PART IV: INTERACTIVE 1933–1939 CHRONOLOGY & EXAM APPLICATION
+           ========================================================================== */
+        .tl-nodes-grid {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 0.6rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .tl-node-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--rule-light);
+            border-radius: var(--radius-md);
+            padding: 0.72rem 0.55rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .tl-node-btn:hover {
+            border-color: var(--ink);
+        }
+
+        .tl-node-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+            border-color: var(--ink);
+            box-shadow: 0 4px 12px rgba(24, 23, 21, 0.2);
+        }
+
+        .tl-yr {
+            font-family: var(--font-mono);
+            font-size: 0.79rem;
+            font-weight: 800;
+            color: var(--accent-crimson);
+            display: block;
+        }
+
+        .tl-node-btn.active .tl-yr {
+            color: var(--accent-gold);
+        }
+
+        .tl-lbl {
+            font-size: 0.74rem;
+            font-weight: 600;
+            line-height: 1.24;
+            margin-top: 0.22rem;
+            display: block;
+        }
+
+        .tl-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+        }
+
+        .gcse-exam-box {
+            background: var(--bg-card);
+            border: 1.5px solid var(--accent-green);
+            border-left: 6px solid var(--accent-green);
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.15rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* ==========================================================================
+           7. FOOTER & RESPONSIVE BREAKPOINTS (<=1024px & <=640px)
+           ========================================================================== */
+        .editorial-footer {
+            background: var(--ink);
+            color: var(--bg-parchment-deep);
+            border-top: 5px solid var(--accent-crimson);
+            margin-top: 3.8rem;
+            padding: 2rem 0;
+        }
+
+        .footer-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-metrics-grid,
+            .ideology-tabs-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .ideology-detail-grid,
+            .contrast-compare-grid,
+            .policy-detail-grid,
+            .chart-split-grid,
+            .hist-compare-grid,
+            .tl-detail-grid {
+                grid-template-columns: 1fr;
+            }
+            .policy-tabs-grid,
+            .medal-trio-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-metrics-grid,
+            .ideology-tabs-grid,
+            .dual-pill-row,
+            .policy-tabs-grid,
+            .medal-trio-grid {
+                grid-template-columns: 1fr;
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Weimar/Nazi Tricolor & Bauhaus Accent Bar -->
+    <div class="masthead-ribbon" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- ======================================================================
+         1. BROADSHEET MASTHEAD & KEY METRICS STRIP
+         ====================================================================== -->
+    <header class="hero-masthead" id="top">
+        <div class="container">
+            <div class="archival-dateline">
+                <span>ARCHIVAL DOSSIER // 1933–1939 &bull; KEY TOPIC 4.1: LIFE IN NAZI GERMANY</span>
+                <span>EDEXCEL GCSE HISTORY PAPER 31 &bull; WEIMAR &amp; NAZI GERMANY, 1918–39</span>
+                <span>KINDER, KÜCHE, KIRCHE &bull; MARRIAGE LOANS &bull; MOTHER'S CROSS</span>
+            </div>
+
+            <div class="bauhaus-shapes" aria-hidden="true">
+                <span class="sq"></span>
+                <span class="ci"></span>
+                <span class="tr"></span>
+                <span class="kicker">Key Topic 4.1 &bull; Gender Ideology, Pronatalism &amp; Economic Reality</span>
+            </div>
+
+            <h1 class="hero-headline">
+                Nazi Policies Towards <span class="hl-crimson">Women</span>, 1933–1939: <span class="hl-gold">Kinder, Küche, Kirche</span> &amp; The Aryan Family
+            </h1>
+
+            <p class="hero-lead">
+                Adolf Hitler and the Nazi Party sought to overturn the freedoms gained by women during the Weimar Republic, returning them to a strictly domestic sphere summarised by the traditional slogan <strong>Kinder, Küche, Kirche</strong> ("Children, Kitchen, Church"). Through financial incentives such as <strong>Marriage Loans</strong>, symbolic honours like the <strong>Mother's Cross</strong>, strict rules on female <strong>appearance</strong>, and early dismissals from professional careers, the regime aimed to raise Germany's falling birth rate and build a racially pure <em>Volksgemeinschaft</em>—though rearmament labour shortages forced a dramatic U-turn after 1937.
+            </p>
+
+            <!-- Headline Key Metrics Strip -->
+            <div class="hero-metrics-grid" aria-label="Headline Nazi Women and Family Metrics">
+                <div class="metric-card">
+                    <div class="metric-tag">June 1933 &bull; Pronatalism</div>
+                    <div class="metric-val">600–1,000 RM</div>
+                    <div class="metric-desc">Interest-free Marriage Loans if wives left work; 25% of the loan cancelled per child born.</div>
+                </div>
+                <div class="metric-card gold">
+                    <div class="metric-tag">12 August &bull; Motherhood Honour</div>
+                    <div class="metric-val">Mother's Cross</div>
+                    <div class="metric-desc">Bronze (4–5 children), Silver (6–7), and Gold (8+) awarded on Hitler's mother's birthday.</div>
+                </div>
+                <div class="metric-card green">
+                    <div class="metric-tag">Demographic Shift &bull; 1933–39</div>
+                    <div class="metric-val">1.48m &rarr; 2.03m</div>
+                    <div class="metric-desc">Annual German births rose by over 550,000, though average family size remained below four.</div>
+                </div>
+                <div class="metric-card blue">
+                    <div class="metric-tag">1937–39 &bull; Rearmament U-Turn</div>
+                    <div class="metric-val">37% Workforce</div>
+                    <div class="metric-desc">14.6 million women employed by 1939—more than in 1933—due to labour shortages.</div>
+                </div>
+            </div>
+
+            <!-- Quick-Jump Navigation Bar -->
+            <nav class="jump-pills-row" aria-label="Jump to Infographic Sections">
+                <a href="#part-1" class="jump-pill">Part I &bull; Nazi Views on Women &amp; Family (Weimar vs. Nazi)</a>
+                <a href="#part-2" class="jump-pill">Part II &bull; Policies: Marriage, Employment &amp; Appearance</a>
+                <a href="#part-3" class="jump-pill">Part III &bull; Births &amp; Female Employment Chart + Historiography</a>
+                <a href="#part-4" class="jump-pill">Part IV &bull; 1933–39 Chronology &amp; Exam Check</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ==================================================================
+             2. PART I: NAZI VIEWS ON WOMEN AND THE FAMILY
+             ================================================================== -->
+        <section id="part-1" class="section-block" aria-labelledby="part1-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part I &bull; Separate Spheres, Racial Duty &amp; Women's Organisations</span>
+                    </div>
+                    <h2 id="part1-heading" class="section-title">Part I: Nazi Views on Women &amp; the Family</h2>
+                    <p class="section-subtitle">Explore the four ideological pillars of Nazi gender policy below, and compare Weimar's liberated "New Woman" with the Nazi ideal wife and mother.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- 4-Pillar Ideological Selector -->
+                <div class="ideology-tabs-grid" role="tablist" aria-label="Four Pillars of Nazi Views on Women">
+                    <button class="ideo-tab-btn active" data-ideo="0" role="tab" aria-selected="true">
+                        <span class="ideo-kicker">Pillar 01 &bull; Domestic Sphere</span>
+                        <span class="ideo-title">Kinder, Küche, Kirche &amp; Separate Worlds</span>
+                    </button>
+                    <button class="ideo-tab-btn" data-ideo="1" role="tab" aria-selected="false">
+                        <span class="ideo-kicker">Pillar 02 &bull; Future of the Reich</span>
+                        <span class="ideo-title">Reversing Falling Births &amp; Racial Duty</span>
+                    </button>
+                    <button class="ideo-tab-btn" data-ideo="2" role="tab" aria-selected="false">
+                        <span class="ideo-kicker">Pillar 03 &bull; Leadership</span>
+                        <span class="ideo-title">Gertrude Scholtz-Klink &amp; DFW / NSF</span>
+                    </button>
+                    <button class="ideo-tab-btn" data-ideo="3" role="tab" aria-selected="false">
+                        <span class="ideo-kicker">Pillar 04 &bull; Eugenics</span>
+                        <span class="ideo-title">Nuremberg Laws, Sterilisation &amp; Lebensborn</span>
+                    </button>
+                </div>
+
+                <!-- Dynamic Ideology Detail Panel -->
+                <div class="ideology-detail-grid" id="ideology-detail-panel">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Filterable Contrast: Weimar "Neue Frau" vs. Nazi Ideal Woman -->
+                <div class="contrast-wrapper">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;">
+                        <div>
+                            <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);">
+                                Continuity &amp; Change (1919–1939) &bull; Edexcel Paper 31
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;">
+                                Weimar's "New Woman" (Neue Frau) vs. The Nazi Ideal Mother
+                            </h3>
+                        </div>
+                        <span class="grade-badge">Grade 8/9 Contrast</span>
+                    </div>
+
+                    <div class="filter-bar" role="group" aria-label="Filter Weimar vs Nazi Women Comparison">
+                        <button class="filter-btn active" data-wfil="all">All 4 Dimensions</button>
+                        <button class="filter-btn" data-wfil="politics">Politics &amp; Legal Rights</button>
+                        <button class="filter-btn" data-wfil="work">Careers &amp; Education</button>
+                        <button class="filter-btn" data-wfil="family">Marriage &amp; Motherhood</button>
+                        <button class="filter-btn" data-wfil="fashion">Appearance &amp; Lifestyle</button>
+                    </div>
+
+                    <div class="contrast-compare-grid">
+                        <!-- Dimension 1 -->
+                        <article class="contrast-card" data-wtype="politics">
+                            <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);">
+                                Dimension 01 &bull; Political Participation
+                            </div>
+                            <h4 style="font-family:var(--font-serif);font-size:1.06rem;font-weight:900;">Voting, Parliament &amp; Public Leadership</h4>
+                            <div class="dual-pill-row">
+                                <div class="weimar-box">
+                                    <strong style="color:var(--accent-blue);display:block;font-size:0.73rem;text-transform:uppercase;">Weimar Republic (1919–33)</strong>
+                                    Women gained equal voting rights in 1918; 112 women were elected to the Reichstag between 1919 and 1932—one of the highest proportions in Europe.
+                                </div>
+                                <div class="nazi-box">
+                                    <strong style="color:var(--accent-crimson);display:block;font-size:0.73rem;text-transform:uppercase;">Nazi Germany (1933–39)</strong>
+                                    Hitler banned women from standing as Reichstag candidates or holding senior government/party leadership posts—not a single female Reichstag deputy sat after 1933.
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Dimension 2 -->
+                        <article class="contrast-card" data-wtype="work">
+                            <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-gold);">
+                                Dimension 02 &bull; Professions &amp; Universities
+                            </div>
+                            <h4 style="font-family:var(--font-serif);font-size:1.06rem;font-weight:900;">Careers, Civil Service &amp; Higher Education</h4>
+                            <div class="dual-pill-row">
+                                <div class="weimar-box">
+                                    <strong style="color:var(--accent-blue);display:block;font-size:0.73rem;text-transform:uppercase;">Weimar Republic (1919–33)</strong>
+                                    Over 100,000 women worked as teachers, 3,000 as doctors, and over 17,000 studied at university by 1932.
+                                </div>
+                                <div class="nazi-box">
+                                    <strong style="color:var(--accent-crimson);display:block;font-size:0.73rem;text-transform:uppercase;">Nazi Germany (1933–39)</strong>
+                                    Married female doctors and civil servants were sacked (1933), women were barred from becoming judges/lawyers (1936), and university entry was capped at 10%.
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Dimension 3 -->
+                        <article class="contrast-card" data-wtype="family">
+                            <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-green);">
+                                Dimension 03 &bull; Family &amp; Demography
+                            </div>
+                            <h4 style="font-family:var(--font-serif);font-size:1.06rem;font-weight:900;">Birth Rates, Marriage &amp; State Intervention</h4>
+                            <div class="dual-pill-row">
+                                <div class="weimar-box">
+                                    <strong style="color:var(--accent-blue);display:block;font-size:0.73rem;text-transform:uppercase;">Weimar Republic (1919–33)</strong>
+                                    Births fell from 2 million (1900) to under 1.5 million (1933) as urban families chose smaller households and used birth control.
+                                </div>
+                                <div class="nazi-box">
+                                    <strong style="color:var(--accent-crimson);display:block;font-size:0.73rem;text-transform:uppercase;">Nazi Germany (1933–39)</strong>
+                                    Childbearing became a national duty: Marriage Loans, Mother's Cross medals, bans on contraception/abortion, and easier divorce for childless couples (1938).
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Dimension 4 -->
+                        <article class="contrast-card" data-wtype="fashion">
+                            <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);">
+                                Dimension 04 &bull; Image &amp; Lifestyle
+                            </div>
+                            <h4 style="font-family:var(--font-serif);font-size:1.06rem;font-weight:900;">Clothing, Hair, Make-Up &amp; Public Habits</h4>
+                            <div class="dual-pill-row">
+                                <div class="weimar-box">
+                                    <strong style="color:var(--accent-blue);display:block;font-size:0.73rem;text-transform:uppercase;">Weimar Republic (1919–33)</strong>
+                                    The fashionable <em>Neue Frau</em> wore short bobbed hair, trousers, and cosmetics, smoked in public, and enjoyed Berlin nightlife.
+                                </div>
+                                <div class="nazi-box">
+                                    <strong style="color:var(--accent-crimson);display:block;font-size:0.73rem;text-transform:uppercase;">Nazi Germany (1933–39)</strong>
+                                    Make-up, hair dye, trousers, slimming diets, and smoking were condemned as "un-German"; women were urged to wear flat shoes, dirndls, and braided or bun hair.
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             3. PART II: NAZI POLICIES — MARRIAGE, EMPLOYMENT & APPEARANCE
+             ================================================================== -->
+        <section id="part-2" class="section-block" aria-labelledby="part2-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="ci"></span>
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="kicker">Part II &bull; Laws, Financial Incentives &amp; Social Conditioning</span>
+                    </div>
+                    <h2 id="part2-heading" class="section-title">Part II: Nazi Policies Towards Women — Marriage, Employment &amp; Appearance</h2>
+                    <p class="section-subtitle">Select each of the three policy areas below to inspect exact Nazi laws, incentives, contradictions, and primary historical details.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- 3-Area Policy Navigation Tabs -->
+                <div class="policy-tabs-grid" role="tablist" aria-label="Three Areas of Nazi Policy Towards Women">
+                    <button class="pol-tab-btn active" data-pol="0" role="tab" aria-selected="true">
+                        <span class="pol-kicker">Policy Area 01 &bull; Pronatalism</span>
+                        <span class="pol-title">Marriage, Family &amp; Childbirth Incentives</span>
+                    </button>
+
+                    <button class="pol-tab-btn" data-pol="1" role="tab" aria-selected="false">
+                        <span class="pol-kicker">Policy Area 02 &bull; 1933 Exclusion &rarr; 1937 U-Turn</span>
+                        <span class="pol-title">Employment, Professions &amp; Labour Shortages</span>
+                    </button>
+
+                    <button class="pol-tab-btn" data-pol="2" role="tab" aria-selected="false">
+                        <span class="pol-kicker">Policy Area 03 &bull; Cultural Ideals</span>
+                        <span class="pol-title">Clothing, Hair, Make-Up &amp; Healthy Living</span>
+                    </button>
+                </div>
+
+                <!-- Dynamic Policy Detail Grid -->
+                <div class="policy-detail-grid" id="policy-detail-panel">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Ehrenkreuz der Deutschen Mutter (Mother's Cross) Visual Breakdown -->
+                <div class="medal-wrapper">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;">
+                        <div>
+                            <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);">
+                                Introduced December 1938 &bull; First Awarded 21 May 1939 (Mother's Day)
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;">
+                                The Cross of Honour of the German Mother (Ehrenkreuz der Deutschen Mutter)
+                            </h3>
+                        </div>
+                        <span class="grade-badge">Hitler Youth Required to Salute Wearers</span>
+                    </div>
+
+                    <p style="font-size:0.88rem;color:var(--ink-charcoal);margin-top:0.4rem;">
+                        Awarded annually on <strong>12 August</strong> (the birthday of Hitler's mother, Klara Hitler) to racially "Aryan", hereditarily healthy mothers who demonstrated exemplary devotion to home and family:
+                    </p>
+
+                    <div class="medal-trio-grid">
+                        <article class="medal-card">
+                            <div class="medal-header-row">
+                                <svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true">
+                                    <polygon points="15,2 21,2 21,15 34,15 34,21 21,21 21,34 15,34 15,21 2,21 2,15 15,15" fill="#9C6644" stroke="#181715" stroke-width="1.5"/>
+                                    <circle cx="18" cy="18" r="6" fill="#FAF7F2" stroke="#181715" stroke-width="1.2"/>
+                                </svg>
+                                <div>
+                                    <div style="font-family:var(--font-mono);font-size:0.65rem;font-weight:800;color:#7F4F24;">THIRD CLASS &bull; BRONZE</div>
+                                    <h4 style="font-family:var(--font-serif);font-size:1.05rem;font-weight:900;">4 or 5 Children</h4>
+                                </div>
+                            </div>
+                            <p style="font-size:0.82rem;color:var(--ink-charcoal);line-height:1.45;">
+                                Recognised mothers who raised four or five healthy children, elevating domestic child-rearing to a public patriotic honour.
+                            </p>
+                        </article>
+
+                        <article class="medal-card silver">
+                            <div class="medal-header-row">
+                                <svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true">
+                                    <polygon points="15,2 21,2 21,15 34,15 34,21 21,21 21,34 15,34 15,21 2,21 2,15 15,15" fill="#ADB5BD" stroke="#181715" stroke-width="1.5"/>
+                                    <circle cx="18" cy="18" r="6" fill="#FAF7F2" stroke="#181715" stroke-width="1.2"/>
+                                </svg>
+                                <div>
+                                    <div style="font-family:var(--font-mono);font-size:0.65rem;font-weight:800;color:#495057;">SECOND CLASS &bull; SILVER</div>
+                                    <h4 style="font-family:var(--font-serif);font-size:1.05rem;font-weight:900;">6 or 7 Children</h4>
+                                </div>
+                            </div>
+                            <p style="font-size:0.82rem;color:var(--ink-charcoal);line-height:1.45;">
+                                Granted priority seating on public transport, preferential medical care, and official praise in local Nazi newspapers.
+                            </p>
+                        </article>
+
+                        <article class="medal-card gold">
+                            <div class="medal-header-row">
+                                <svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true">
+                                    <polygon points="15,2 21,2 21,15 34,15 34,21 21,21 21,34 15,34 15,21 2,21 2,15 15,15" fill="#C88A2E" stroke="#181715" stroke-width="1.5"/>
+                                    <circle cx="18" cy="18" r="6" fill="#FAF7F2" stroke="#181715" stroke-width="1.2"/>
+                                </svg>
+                                <div>
+                                    <div style="font-family:var(--font-mono);font-size:0.65rem;font-weight:800;color:#8A5A00;">FIRST CLASS &bull; GOLD</div>
+                                    <h4 style="font-family:var(--font-serif);font-size:1.05rem;font-weight:900;">8 or More Children</h4>
+                                </div>
+                            </div>
+                            <p style="font-size:0.82rem;color:var(--ink-charcoal);line-height:1.45;">
+                                The highest maternal award—equating a mother's sacrifice in childbirth to a soldier's courage on the battlefield. Over 3 million crosses were awarded in 1939.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             4. PART III: INTERACTIVE DATA CHART & GRADE 8/9 HISTORIOGRAPHY
+             ================================================================== -->
+        <section id="part-3" class="section-block" aria-labelledby="part3-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="tr"></span>
+                        <span class="sq"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part III &bull; Demographic Evidence &amp; The Rearmament Contradiction</span>
+                    </div>
+                    <h2 id="part3-heading" class="section-title">Part III: German Births &amp; Female Employment (1933–1939) — Did Nazi Policies Succeed?</h2>
+                    <p class="section-subtitle">Click any year on the archival dual-metric chart below to inspect how birth rates rose while female employment unexpectedly climbed back above Weimar levels.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <div class="chart-split-grid">
+                    <!-- Left: Interactive Dual-Series SVG Chart -->
+                    <div class="svg-diagram-box">
+                        <div class="chart-header-bar">
+                            <span>German Births (Millions) vs. Women in Paid Work (Millions)</span>
+                            <span style="color:var(--accent-crimson);">Click any year</span>
+                        </div>
+
+                        <div class="svg-frame">
+                            <svg id="women-stats-svg" viewBox="0 0 520 330" width="100%" height="auto" role="img" aria-label="Dual bar and line chart showing German annual births rising from 1.48 million in 1933 to 2.03 million in 1939, alongside female employment rising from 11.6 million in 1933 to 14.6 million in 1939">
+                                <rect width="520" height="330" fill="#FAF7F2"/>
+
+                                <!-- Gridlines -->
+                                <line x1="56" y1="48" x2="495" y2="48" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                <line x1="56" y1="104" x2="495" y2="104" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                <line x1="56" y1="160" x2="495" y2="160" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                <line x1="56" y1="216" x2="495" y2="216" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                <line x1="56" y1="268" x2="495" y2="268" stroke="#181715" stroke-width="2"/>
+                                <line x1="56" y1="36" x2="56" y2="268" stroke="#181715" stroke-width="2"/>
+
+                                <!-- Y-Axis Labels -->
+                                <text x="48" y="52" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">15m</text>
+                                <text x="48" y="108" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">12m</text>
+                                <text x="48" y="164" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">8m</text>
+                                <text x="48" y="220" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">2.0m</text>
+                                <text x="48" y="271" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">0</text>
+
+                                <!-- Legend -->
+                                <rect x="68" y="14" width="12" height="12" rx="2" fill="#1D4E6E"/>
+                                <text x="86" y="23" font-family="JetBrains Mono, monospace" font-size="8" font-weight="700" fill="#181715">Women Employed (m)</text>
+
+                                <rect x="235" y="14" width="12" height="12" rx="2" fill="#9E2A2B"/>
+                                <text x="253" y="23" font-family="JetBrains Mono, monospace" font-size="8" font-weight="700" fill="#181715">Annual Births (m)</text>
+
+                                <!-- 1933 -->
+                                <g class="yr-pt-trigger" data-yr="0" tabindex="0" role="button" aria-label="1933 Data: 11.6m women employed, 1.48m births">
+                                    <rect x="74" y="114" width="22" height="154" rx="2" fill="#1D4E6E"/>
+                                    <rect x="98" y="231" width="22" height="37" rx="2" fill="#9E2A2B"/>
+                                    <text x="85" y="109" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#1D4E6E">11.6</text>
+                                    <text x="109" y="226" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#9E2A2B">1.48</text>
+                                    <text x="97" y="286" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800" fill="#181715">1933</text>
+                                </g>
+
+                                <!-- 1935 -->
+                                <g class="yr-pt-trigger" data-yr="1" tabindex="0" role="button" aria-label="1935 Data: 12.1m women employed, 1.81m births">
+                                    <rect x="176" y="107" width="22" height="161" rx="2" fill="#1D4E6E"/>
+                                    <rect x="200" y="222" width="22" height="46" rx="2" fill="#9E2A2B"/>
+                                    <text x="187" y="102" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#1D4E6E">12.1</text>
+                                    <text x="211" y="217" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#9E2A2B">1.81</text>
+                                    <text x="199" y="286" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800" fill="#181715">1935</text>
+                                </g>
+
+                                <!-- 1937 -->
+                                <g class="yr-pt-trigger" data-yr="2" tabindex="0" role="button" aria-label="1937 Data: 13.2m women employed, 1.83m births">
+                                    <rect x="278" y="92" width="22" height="176" rx="2" fill="#1D4E6E"/>
+                                    <rect x="302" y="221" width="22" height="47" rx="2" fill="#9E2A2B"/>
+                                    <text x="289" y="87" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#1D4E6E">13.2</text>
+                                    <text x="313" y="216" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#9E2A2B">1.83</text>
+                                    <text x="301" y="286" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800" fill="#181715">1937</text>
+                                </g>
+
+                                <!-- 1939 -->
+                                <g class="yr-pt-trigger" data-yr="3" tabindex="0" role="button" aria-label="1939 Data: 14.6m women employed, 2.03m births">
+                                    <rect x="380" y="72" width="22" height="196" rx="2" fill="#1D4E6E"/>
+                                    <rect x="404" y="215" width="22" height="53" rx="2" fill="#9E2A2B"/>
+                                    <text x="391" y="67" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#1D4E6E">14.6</text>
+                                    <text x="415" y="210" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#9E2A2B">2.03</text>
+                                    <text x="403" y="286" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800" fill="#181715">1939</text>
+                                </g>
+
+                                <!-- Bottom Caption -->
+                                <text x="260" y="314" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="700" fill="#57524A">
+                                    SOURCE: GERMAN STATISTICAL YEARBOOKS (1933–1939) &bull; CLICK BARS FOR ANALYSIS
+                                </text>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Right: Selected Year Inspector -->
+                    <div class="year-inspector-card" id="year-inspector-panel">
+                        <!-- Populated via JS -->
+                    </div>
+                </div>
+
+                <!-- Grade 8/9 Historiography Comparison: Success vs. Failure -->
+                <div class="hist-compare-grid">
+                    <article class="hist-card">
+                        <span class="grade-badge">Evidence of Success &bull; Pronatalism &amp; Professional Purges</span>
+                        <h3>Where Nazi Policies Succeeded (1933–1939)</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Rising Marriages &amp; Births:</strong> Over 1.1 million Marriage Loans were issued by 1939; annual births rose from <strong>1.48 million (1933) to 2.03 million (1939)</strong>, and marriages surged by over 20% in 1933–34.</li>
+                            <li><strong>Driving Women Out of High-Status Professions:</strong> Women were swiftly removed from politics, university chairs, judgeships, and senior civil service posts—achieving the Nazi goal of male political monopoly.</li>
+                            <li><strong>Mass Ideological Reach:</strong> Millions of women participated in the <em>NS-Frauenschaft</em> (2.3m) and <em>Deutsches Frauenwerk</em> (6m), absorbing Nazi domestic values.</li>
+                        </ul>
+                    </article>
+
+                    <article class="hist-card limits">
+                        <span class="grade-badge">Evidence of Failure &bull; Economic &amp; Cultural Limits</span>
+                        <h3>Where Nazi Policies Failed or Reversed (1933–1939)</h3>
+                        <ul class="bullet-list">
+                            <li><strong>The Female Employment Paradox:</strong> Economic recovery and rearmament created severe labour shortages—forcing the Nazis in 1937 to drop the Marriage Loan work ban and introduce the 1938 <strong>Duty Year (<em>Pflichtjahr</em>)</strong>. Female employment rose from <strong>11.6m (1933) to 14.6m (1939)</strong>.</li>
+                            <li><strong>Small Families Persisted:</strong> Despite Mother's Cross medals, most German couples still chose 1–2 children (average family size fell from 3.6 in 1933 to 3.3 in 1939)—showing economic recovery rather than Nazi propaganda explained the birth-rate rebound.</li>
+                            <li><strong>Fashion &amp; Cosmetics Resisted:</strong> Urban women continued buying imported cosmetics, perming hair, and wearing fashionable clothes, forcing Goebbels to quietly relax beauty bans.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             5. PART IV: INTERACTIVE 1933–1939 CHRONOLOGY & EXAM APPLICATION
+             ================================================================== -->
+        <section id="part-4" class="section-block" aria-labelledby="part4-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part IV &bull; Chronological Synthesis &amp; Edexcel Paper 31 Revision</span>
+                    </div>
+                    <h2 id="part4-heading" class="section-title">Part IV: Chronology (1933–1939) &amp; Grade 8/9 Exam Application</h2>
+                    <p class="section-subtitle">Click each of the six milestones below to review exact dates, laws, and top-band exam advice.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <div class="tl-nodes-grid" role="tablist" aria-label="Nazi Policies Towards Women Milestones 1933 to 1939">
+                    <button class="tl-node-btn active" data-tl="0" role="tab" aria-selected="true">
+                        <span class="tl-yr">June 1933</span>
+                        <span class="tl-lbl">Marriage Loans Introduced</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="1" role="tab" aria-selected="false">
+                        <span class="tl-yr">July 1933</span>
+                        <span class="tl-lbl">Sterilisation Law Passed</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="2" role="tab" aria-selected="false">
+                        <span class="tl-yr">1934–1935</span>
+                        <span class="tl-lbl">Scholtz-Klink &amp; Lebensborn</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="3" role="tab" aria-selected="false">
+                        <span class="tl-yr">1936–1937</span>
+                        <span class="tl-lbl">Professions Ban &amp; U-Turn</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="4" role="tab" aria-selected="false">
+                        <span class="tl-yr">1938</span>
+                        <span class="tl-lbl">Duty Year &amp; Divorce Law</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="5" role="tab" aria-selected="false">
+                        <span class="tl-yr">May 1939</span>
+                        <span class="tl-lbl">3m Mother's Crosses</span>
+                    </button>
+                </div>
+
+                <div class="tl-detail-grid" id="tl-detail-grid">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="editorial-footer">
+        <div class="container footer-flex">
+            <div>
+                <div style="font-family:var(--font-serif);font-weight:900;font-size:1.1rem;color:#FAF7F2;">
+                    Nazi Policies Towards Women, 1933–1939 &bull; Interactive Broadsheet
+                </div>
+                <div style="font-size:0.8rem;color:#B8AFA0;margin-top:0.2rem;">
+                    Aligned with Edexcel GCSE History Paper 31 (Key Topic 4.1) &bull; Grade 8/9 Analytical Synthesis
+                </div>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.72rem;color:var(--accent-gold);">
+                KINDER, KÜCHE, KIRCHE &bull; MARRIAGE LOANS &bull; MOTHER'S CROSS &bull; DUTY YEAR
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* ======================================================================
+           1. PART I: 4-PILLAR NAZI VIEWS ON WOMEN & THE FAMILY EXPLORER
+           ====================================================================== */
+        const ideologyPillars = [
+            {
+                eyebrow: "Pillar 01 • Domestic Sphere & Separate Worlds",
+                title: "Kinder, Küche, Kirche: Men as Warriors, Women as Homemakers",
+                bullets: [
+                    "<strong>Distinct Biological Spheres:</strong> Hitler and Goebbels argued that men and women inhabited fundamentally different worlds—men belonged in politics, industry, and the battlefield, whereas women's highest calling was the home and family (<em>Kinder, Küche, Kirche</em> — 'Children, Kitchen, Church').",
+                    "<strong>Rejection of Weimar Feminism:</strong> Nazis denounced female emancipation and political equality as a 'Jewish-intellectual' invention that weakened the German nation and distracted women from motherhood.",
+                    "<strong>Total Exclusion from Power:</strong> Women were barred from standing for the Reichstag, holding senior Nazi Party offices, or serving as judges and prosecutors."
+                ],
+                stretch: "<strong>Grade 8/9 Nuance:</strong> Crucially, Nazis did not claim women were 'inferior' within their own sphere—instead, propaganda flattered mothers as heroic guardians of the race whose domestic sacrifice equalled a soldier's courage.",
+                quote: "“In the Germanic nations there has never been anything else than equality of rights for women. Both sexes have their rights, their tasks, and these tasks were in the case of each equal in dignity and value.”",
+                cite: "— Adolf Hitler Addressing the National Socialist Women's Organisation (8 September 1934)"
+            },
+            {
+                eyebrow: "Pillar 02 • Reversing Falling Births & Future of the Nazi State",
+                title: "Demography as National Survival: Producing Healthy 'Aryan' Children",
+                bullets: [
+                    "<strong>The Birth-Rate Crisis:</strong> Germany's annual births had fallen from over 2 million in 1900 to under 1.5 million in 1933—alarming Nazi leaders who needed future soldiers for military expansion (<em>Lebensraum</em>) and settlers for Eastern Europe.",
+                    "<strong>Childbearing as Racial Duty:</strong> Having children was no longer viewed as a private family decision, but a patriotic obligation to secure the future of the thousand-year Third Reich.",
+                    "<strong>Social Conditioning from Childhood:</strong> Girls in the <em>Bund Deutscher Mädel</em> (League of German Maidens) were trained in gymnastics, cooking, sewing, and infant care to prepare them for healthy motherhood."
+                ],
+                stretch: "<strong>Grade 8/9 Analytical Point:</strong> Nazi pronatalism was strictly selective—only 'racially pure' and hereditarily healthy couples were encouraged to reproduce.",
+                quote: "“The mission of women is to be beautiful and to bring children into the world. The female bird pretties herself for her mate and hatches eggs for him.”",
+                cite: "— Dr Joseph Goebbels, Speech in Munich (1933)"
+            },
+            {
+                eyebrow: "Pillar 03 • Nazi Women's Organisations & Leadership",
+                title: "Gertrude Scholtz-Klink, the NS-Frauenschaft & German Women's Enterprise",
+                bullets: [
+                    "<strong>Reich Women's Leader (Reichsfrauenführerin):</strong> In February 1934, Hitler appointed <strong>Gertrude Scholtz-Klink</strong> (a mother of four—later more—with pure Nazi credentials) to lead all women's organisations, though she had zero influence over actual cabinet policy.",
+                    "<strong>NS-Frauenschaft (NSF) & Deutsches Frauenwerk (DFW):</strong> Independent Weimar feminist and church women's groups were banned or absorbed into the elite NSF (2.3 million members) and mass DFW (6 million members).",
+                    "<strong>Domestic Training Programmes:</strong> By 1939, over 1.7 million women had attended Nazi 'Reich Mothers' Service' courses teaching cooking, budgeting, childcare, and racial hygiene."
+                ],
+                stretch: "<strong>Grade 8/9 Synthesis:</strong> Even the leadership of Nazi women's organisations proved male dominance—Scholtz-Klink answered directly to male Party officials and never met Hitler privately to discuss policy.",
+                quote: "“Even if the German woman's weapon is only the wooden spoon, its impact is no less decisive than that of the man's rifle.”",
+                cite: "— Gertrude Scholtz-Klink, Reich Women's Leader (1936)"
+            },
+            {
+                eyebrow: "Pillar 04 • Eugenics, Racial Purity & Lebensborn",
+                title: "Nuremberg Laws (1935), Compulsory Sterilisation & SS Maternity Homes",
+                bullets: [
+                    "<strong>Law for the Prevention of Hereditarily Diseased Offspring (July 1933):</strong> Allowed forced sterilisation of women and men deemed to have hereditary illnesses (epilepsy, schizophrenia, physical disabilities)—over 350,000 Germans were sterilised by 1939.",
+                    "<strong>Nuremberg Laws (September 1935):</strong> The <em>Law for the Protection of German Blood and Honour</em> forbade marriage or sexual relations between 'Aryans' and Jews, protecting 'Aryan' mothers for the Nazi state.",
+                    "<strong>Lebensborn ('Fount of Life', 1935):</strong> Run by Heinrich Himmler's SS, it established state maternity homes where unmarried 'Aryan' women pregnant by SS men could give birth in secret and have their babies raised as future Nazi elites."
+                ],
+                stretch: "<strong>Grade 8/9 Connection:</strong> Shows how Nazi policies toward women fused pronatalism with ruthless racial eugenics—rewarding 'desirable' mothers while violently preventing 'undesirable' women from having children.",
+                quote: "“A healthy German woman must marry only a healthy Aryan man, passing pure German blood to future generations.”",
+                cite: "— Nazi Racial Hygiene Guidelines for Marriage Loan Applicants (1934)"
+            }
+        ];
+
+        function selectIdeologyPillar(idx) {
+            const item = ideologyPillars[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.ideo-tab-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const panel = document.getElementById('ideology-detail-panel');
+            if (panel) {
+                const bulletsHtml = item.bullets.map(b => `<li>${b}</li>`).join('');
+                panel.innerHTML = `
+                    <div>
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                            ${item.eyebrow}
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;line-height:1.2;margin-bottom:0.6rem;">
+                            ${item.title}
+                        </h3>
+                        <ul class="bullet-list">${bulletsHtml}</ul>
+                    </div>
+                    <div>
+                        <div class="stretch-callout">${item.stretch}</div>
+                        <blockquote class="source-blockquote">
+                            ${item.quote}
+                            <cite>${item.cite}</cite>
+                        </blockquote>
+                    </div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.ideo-tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => selectIdeologyPillar(Number(btn.getAttribute('data-ideo'))));
+        });
+
+        /* Weimar vs. Nazi Contrast Filter */
+        document.querySelectorAll('.filter-btn[data-wfil]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn[data-wfil]').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-wfil');
+                document.querySelectorAll('.contrast-card').forEach(card => {
+                    const wtype = card.getAttribute('data-wtype');
+                    card.style.display = (filter === 'all' || filter === wtype) ? 'flex' : 'none';
+                });
+                notifyIframeHeight();
+            });
+        });
+
+        /* ======================================================================
+           2. PART II: NAZI POLICIES (MARRIAGE, EMPLOYMENT & APPEARANCE)
+           ====================================================================== */
+        const policyAreas = [
+            {
+                eyebrow: "Policy Area 01 • Marriage, Family & Childbirth Incentives",
+                title: "Marriage Loans, Family Allowances, Divorce Reform & Contraception Bans",
+                bullets: [
+                    "<strong>Law for the Encouragement of Marriage (June 1933):</strong> Newly married couples received interest-free <strong>Marriage Loans of 600 to 1,000 Reichsmarks</strong> (equivalent to ~9 months' average wages) in vouchers for furniture and household goods—provided the wife gave up paid employment and both partners passed racial/health checks.",
+                    "<strong>25% Loan Cancellation Per Child:</strong> For each child born, <strong>25% of the loan was written off</strong>—meaning a family with four children owed nothing at all.",
+                    "<strong>Tax Breaks, Allowances & Divorce Law (1938):</strong> Families with children received income-tax reductions and monthly child allowances; contraception was restricted, abortion clinics were closed (with severe penalties for doctors), and the <strong>1938 Marriage Law</strong> made refusal or inability to have children legal grounds for divorce."
+                ],
+                stretch: "<strong>Grade 8/9 Impact:</strong> Between 1933 and 1939, over 1.1 million Marriage Loans were granted—stimulating both marriage rates and consumer demand for household goods.",
+                quote: "“With every child she brings into the world, the German mother fights her battle for the nation.”",
+                cite: "— Nazi Family Policy Pamphlet (1935)"
+            },
+            {
+                eyebrow: "Policy Area 02 • Employment: From 1933 Exclusion to the 1937–39 U-Turn",
+                title: "Sacking Professional Women (1933–36) vs. The 'Duty Year' Labour U-Turn (1937–39)",
+                bullets: [
+                    "<strong>Phase 1 — Driving Women Out of Work (1933–36):</strong> Under the <em>Law for the Reduction of Unemployment (1933)</em>, married female civil servants and doctors were dismissed to free jobs for unemployed men; from 1936 women could not become judges or public prosecutors, and university places for women were capped at 10%.",
+                    "<strong>Phase 2 — Rearmament Labour Shortages (1937–39):</strong> As conscription and Göring's Four-Year Plan absorbed millions of men into the army and armaments factories, Germany faced an acute worker shortage.",
+                    "<strong>The 1937–39 Policy U-Turn:</strong> In late 1937, the Nazis abolished the rule banning Marriage Loan recipients from working, and in 1938 introduced the compulsory <strong>Duty Year (<em>Pflichtjahr</em>)</strong> requiring unmarried women under 25 to work on farms or in domestic service before taking factory/office jobs."
+                ],
+                stretch: "<strong>Grade 8/9 Key Contradiction:</strong> Practical economic and military needs overrode Nazi ideology—the number of women in paid work actually rose from 11.6 million (1933) to 14.6 million (1939).",
+                quote: "“Without the mobilisation of female labour reserves, the rearmament targets of the Four-Year Plan cannot be fulfilled.”",
+                cite: "— Confidential Ministry of Labour Memorandum (1938)"
+            },
+            {
+                eyebrow: "Policy Area 03 • Appearance, Clothing, Hair & Lifestyle",
+                title: "Rejecting 'Un-German' Fashion in Favour of Natural Peasant Simplicity",
+                bullets: [
+                    "<strong>Clothing & Footwear:</strong> Women were discouraged from wearing trousers, tight skirts, or high heels; instead, Nazi propaganda promoted traditional German peasant dresses (<em>Tracht</em> / <em>dirndl</em>), modest ankle-length skirts, and flat sensible shoes.",
+                    "<strong>Hair & Cosmetics:</strong> Make-up, lipstick, nail varnish, hair-perming, and hair-dyeing were attacked as 'decadent Jewish/French' vanity; the ideal German woman wore her hair naturally in braids (plaits) or a neat bun.",
+                    "<strong>Health, Weight & Smoking:</strong> Slimming diets were frowned upon because Nazis believed fuller figures aided healthy childbirth; smoking and drinking in public were condemned as 'un-German' and harmful to fertility (posters declared: <em>'Die deutsche Frau raucht nicht!'</em> — 'The German woman does not smoke!')."
+                ],
+                stretch: "<strong>Grade 8/9 Reality Check:</strong> Although never enforced by formal statute, posters and BDM leaders policed appearance—yet many urban women quietly ignored the rules and continued buying cosmetics.",
+                quote: "“The German woman does not smoke, does not paint her face, and does not follow Paris fashion.”",
+                cite: "— Nazi Women's League (NSF) Etiquette Guideline (1935)"
+            }
+        ];
+
+        function selectPolicyArea(idx) {
+            const item = policyAreas[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.pol-tab-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const panel = document.getElementById('policy-detail-panel');
+            if (panel) {
+                const bulletsHtml = item.bullets.map(b => `<li>${b}</li>`).join('');
+                panel.innerHTML = `
+                    <div>
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:#8A5A00;margin-bottom:0.25rem;">
+                            ${item.eyebrow}
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;line-height:1.2;margin-bottom:0.6rem;">
+                            ${item.title}
+                        </h3>
+                        <ul class="bullet-list">${bulletsHtml}</ul>
+                    </div>
+                    <div>
+                        <div class="stretch-callout">${item.stretch}</div>
+                        <blockquote class="source-blockquote">
+                            ${item.quote}
+                            <cite>${item.cite}</cite>
+                        </blockquote>
+                    </div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.pol-tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => selectPolicyArea(Number(btn.getAttribute('data-pol'))));
+        });
+
+        /* ======================================================================
+           3. PART III: INTERACTIVE DATA CHART YEAR INSPECTOR
+           ====================================================================== */
+        const yearInsights = [
+            {
+                badge: "1933 • Baseline Year",
+                title: "1933: Depression Low — 1.48m Births & 11.6m Women Employed",
+                copy: "In 1933, German births stood at a historic low of <strong>1.48 million</strong> (14.7 per 1,000 population) due to Great Depression poverty. Hitler launched the June 1933 Marriage Loan scheme and dismissed married female doctors and civil servants to push women back into the home.",
+                takeaway: "<strong>Grade 8/9 Point:</strong> Even in 1933, 11.6 million German women (around one-third of the workforce) worked in agriculture, textiles, shops, and domestic service—the regime mainly targeted well-paid professional women."
+            },
+            {
+                badge: "1935 • Early Pronatalist Surge",
+                title: "1935: Births Jump to 1.81m; Nuremberg Laws Enacted",
+                copy: "Driven by falling male unemployment and over 360,000 Marriage Loans issued in 1933–34, annual births rose sharply to <strong>1.81 million</strong>. Meanwhile, the September 1935 Nuremberg Laws banned marriage between 'Aryans' and Jews, and Himmler founded <em>Lebensborn</em>.",
+                takeaway: "<strong>Grade 8/9 Point:</strong> Historians note that the 1934–35 baby boom largely reflected delayed Depression marriages finally taking place once men found jobs."
+            },
+            {
+                badge: "1937 • Rearmament Turning Point",
+                title: "1937: Labour Shortages Force Marriage Loan U-Turn (13.2m Working)",
+                copy: "With birth rates plateauing at <strong>1.83 million</strong> and Göring's Four-Year Plan demanding rapid rearmament, employers ran short of workers. In late 1937, the government scrapped the rule requiring Marriage Loan recipients to quit their jobs—pushing female employment up to <strong>13.2 million</strong>.",
+                takeaway: "<strong>Grade 8/9 Point:</strong> Proves that military rearmament took priority over pure <em>Kinder, Küche, Kirche</em> ideology."
+            },
+            {
+                badge: "1939 • Peak Pre-War Paradox",
+                title: "1939: 2.03m Births & Record 14.6m Women in Paid Work (37%)",
+                copy: "By 1939, annual births reached <strong>2.03 million</strong> and over 3 million Mother's Crosses were awarded—yet simultaneously <strong>14.6 million women</strong> (37% of Germany's total workforce, higher than in Weimar Germany!) were in paid employment following the 1938 Duty Year.",
+                takeaway: "<strong>Grade 8/9 Conclusion:</strong> Nazi policies created a double burden—expecting women both to bear more children and to fill factory and farm shortages."
+            }
+        ];
+
+        function selectYearStat(idx) {
+            const item = yearInsights[idx];
+            if (!item) return;
+
+            const panel = document.getElementById('year-inspector-panel');
+            if (panel) {
+                panel.innerHTML = `
+                    <span class="grade-badge" style="margin-bottom:0.45rem;">${item.badge}</span>
+                    <h3 style="font-family:var(--font-serif);font-size:1.25rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                        ${item.title}
+                    </h3>
+                    <p style="font-size:0.9rem;color:var(--ink-charcoal);line-height:1.56;margin-bottom:0.75rem;">
+                        ${item.copy}
+                    </p>
+                    <div class="stretch-callout">${item.takeaway}</div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.yr-pt-trigger').forEach(node => {
+            const idx = Number(node.getAttribute('data-yr'));
+            node.addEventListener('click', () => selectYearStat(idx));
+            node.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    selectYearStat(idx);
+                }
+            });
+        });
+
+        /* ======================================================================
+           4. PART IV: INTERACTIVE 1933–1939 CHRONOLOGY & EXAM APPLICATION
+           ====================================================================== */
+        const womenTimeline = [
+            {
+                badge: "1 June 1933 • Financial Incentive",
+                title: "June 1933: Law for the Encouragement of Marriage (Marriage Loans)",
+                copy: "Couples receive interest-free loans of 600–1,000 RM if the bride leaves paid employment and passes racial/health checks; 25% of the loan is cancelled for each child born.",
+                exam: "Core policy evidence: shows how the Nazis used financial carrots rather than force alone to boost marriage and birth rates while reducing male unemployment figures."
+            },
+            {
+                badge: "14 July 1933 • Eugenics & Racial Hygiene",
+                title: "July 1933: Law for the Prevention of Hereditarily Diseased Offspring",
+                copy: "Introduces compulsory sterilisation for women and men judged to carry hereditary physical or mental conditions—leading to over 350,000 forced sterilisations by 1939.",
+                exam: "Essential Grade 8/9 contrast: proves Nazi pronatalism applied strictly to 'Aryan' healthy families while denying motherhood to 'undesirable' groups."
+            },
+            {
+                badge: "1934 – 1935 • Leadership & Racial Laws",
+                title: "1934–35: Scholtz-Klink Appointed; Nuremberg Laws & Lebensborn",
+                copy: "Gertrude Scholtz-Klink becomes Reich Women's Leader (Feb 1934); the Nuremberg Laws (Sept 1935) ban Aryan-Jewish marriages; and Himmler launches Lebensborn maternity homes for unmarried 'Aryan' mothers.",
+                exam: "Illustrates how women's organisations and racial laws subordinated female autonomy to Nazi demographic goals."
+            },
+            {
+                badge: "1936 – Late 1937 • Professions Ban & U-Turn",
+                title: "1936–37: Women Barred as Judges; Marriage Loan Work Ban Scrapped",
+                copy: "In 1936 women are barred from becoming judges and prosecutors; however, by late 1937 severe rearmament labour shortages force the Nazis to allow Marriage Loan wives back into paid work.",
+                exam: "Crucial turning point: demonstrates the clash between Nazi gender ideology and practical economic demands."
+            },
+            {
+                badge: "1938 • Compulsion & Divorce Reform",
+                title: "1938: Compulsory 'Duty Year' (Pflichtjahr) & Childless Divorce Law",
+                copy: "Unmarried women under 25 are required to complete a 'Duty Year' in agriculture or domestic service, while the July 1938 Marriage Law permits divorce if a spouse refuses or cannot have children.",
+                exam: "Shows increasing state intrusion into both women's labour and private marital life by 1938."
+            },
+            {
+                badge: "21 May 1939 • Peak Symbolic Honour",
+                title: "May 1939: First Mother's Crosses Awarded; 14.6m Women Working",
+                copy: "Over 3 million German mothers receive the Bronze, Silver, or Gold Mother's Cross on Mother's Day 1939—even as female employment reaches a record 14.6 million (37% of the workforce).",
+                exam: "Best conclusion for any Paper 31 essay: Nazi policies raised births to 2.03 million and honoured motherhood, yet economic necessity prevented the regime from keeping women confined to the home."
+            }
+        ];
+
+        function renderWomenTimeline(idx) {
+            const item = womenTimeline[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.tl-node-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const grid = document.getElementById('tl-detail-grid');
+            if (grid) {
+                grid.innerHTML = `
+                    <div>
+                        <span class="grade-badge" style="margin-bottom:0.45rem;">${item.badge}</span>
+                        <h3 style="font-family:var(--font-serif);font-size:1.36rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                            ${item.title}
+                        </h3>
+                        <p style="font-size:0.92rem;color:var(--ink-charcoal);line-height:1.58;">
+                            ${item.copy}
+                        </p>
+                    </div>
+                    <aside class="gcse-exam-box">
+                        <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-green);margin-bottom:0.35rem;">
+                            Edexcel Paper 31 &bull; Grade 8/9 Exam Application
+                        </div>
+                        <p style="font-size:0.88rem;color:var(--ink-charcoal);line-height:1.52;">
+                            ${item.exam}
+                        </p>
+                    </aside>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.tl-node-btn').forEach(btn => {
+            btn.addEventListener('click', () => renderWomenTimeline(Number(btn.getAttribute('data-tl'))));
+        });
+
+        /* ======================================================================
+           5. GOOGLE SITES IFRAME HEIGHT SAFEGUARD (ResizeObserver + postMessage)
+           ====================================================================== */
+        function notifyIframeHeight() {
+            try {
+                if (window.parent && window.parent !== window) {
+                    const height = Math.ceil(document.documentElement.scrollHeight);
+                    window.parent.postMessage({ type: 'setHeight', height: height }, '*');
+                }
+            } catch (e) {
+                // Silently ignore cross-origin parent restrictions
+            }
+        }
+
+        if (typeof ResizeObserver !== 'undefined') {
+            const observer = new ResizeObserver(() => notifyIframeHeight());
+            if (document.body) {
+                observer.observe(document.body);
+            }
+        }
+        window.addEventListener('load', notifyIframeHeight);
+
+        // Initialize Default Interactive States
+        selectIdeologyPillar(0);
+        selectPolicyArea(0);
+        selectYearStat(0);
+        renderWomenTimeline(0);
+    </script>
+</body>
+</html>

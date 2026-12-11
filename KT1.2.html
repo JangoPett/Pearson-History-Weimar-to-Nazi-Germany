@@ -1,0 +1,1910 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Key Topic 1.2: The Early Challenges to the Weimar Republic, 1919–1923 — Edexcel GCSE Paper 31</title>
+    <!-- Google Fonts: Playfair Display, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           1. ARCHIVAL 1920s BROADSHEET + BAUHAUS TOKENS & GOOGLE SITES SAFE FLOW
+           ========================================================================== */
+        :root {
+            --bg-paper: #F4EFE6;
+            --bg-paper-dark: #E8E0D2;
+            --bg-card: #FAF7F2;
+            --ink: #181715;
+            --ink-charcoal: #2D2A26;
+            --ink-muted: #57524A;
+            --ink-faint: #847B6F;
+            --rule-light: #CFC4B0;
+            --rule-heavy: #181715;
+
+            --accent-crimson: #9E2A2B;
+            --accent-crimson-soft: rgba(158, 42, 43, 0.11);
+            --accent-gold: #C88A2E;
+            --accent-gold-soft: rgba(200, 138, 46, 0.16);
+            --accent-blue: #1D4E6E;
+            --accent-blue-soft: rgba(29, 78, 110, 0.12);
+            --accent-green: #2E5A44;
+            --accent-green-soft: rgba(46, 90, 68, 0.12);
+
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+
+            --shadow-card: 0 4px 16px rgba(24, 23, 21, 0.06), 0 1px 3px rgba(24, 23, 21, 0.08);
+            --shadow-elevated: 0 12px 26px rgba(24, 23, 21, 0.14);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 14px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            height: auto;
+            min-height: 0;
+        }
+
+        body {
+            background-color: var(--bg-paper);
+            color: var(--ink);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.62;
+            -webkit-font-smoothing: antialiased;
+            background-image: radial-gradient(rgba(24, 23, 21, 0.045) 1px, transparent 0);
+            background-size: 24px 24px;
+            display: flow-root;
+        }
+
+        /* Prevent Grid & Flex blowout inside constrained Google Sites iframes */
+        .hero-metrics-grid > *,
+        .versailles-tabs-grid > *,
+        .versailles-detail-grid > *,
+        .lamb-split-grid > *,
+        .uprisings-grid > *,
+        .double-standard-grid > *,
+        .ruhr-stepper-grid > *,
+        .ruhr-detail-grid > *,
+        .social-chart-grid > *,
+        .social-cards-grid > *,
+        .hist-compare-grid > *,
+        .tl-nodes-grid > *,
+        .tl-detail-grid > * {
+            min-width: 0;
+        }
+
+        /* Top Weimar Tricolor & Bauhaus Accent Bar */
+        .masthead-ribbon {
+            display: flex;
+            width: 100%;
+            height: 9px;
+        }
+        .masthead-ribbon span:nth-child(1) { flex: 2; background: #181715; }
+        .masthead-ribbon span:nth-child(2) { flex: 2; background: #9E2A2B; }
+        .masthead-ribbon span:nth-child(3) { flex: 2; background: #C88A2E; }
+        .masthead-ribbon span:nth-child(4) { flex: 1; background: #1D4E6E; }
+
+        .container {
+            width: 100%;
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+            min-width: 0;
+        }
+
+        .section-block {
+            margin-top: 3.4rem;
+            position: relative;
+            clear: both;
+        }
+
+        .section-header {
+            border-top: 3px solid var(--ink);
+            border-bottom: 1.5px solid var(--rule-light);
+            padding: 1.2rem 0;
+            margin-bottom: 1.75rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 1rem;
+        }
+
+        .bauhaus-shapes {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 0.45rem;
+        }
+        .bauhaus-shapes .sq { width: 10px; height: 10px; background: var(--accent-crimson); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .ci { width: 10px; height: 10px; border-radius: 50%; background: var(--accent-blue); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .tr {
+            width: 0; height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-bottom: 10px solid var(--accent-gold);
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .kicker {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            margin-left: 4px;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(1.68rem, 3vw, 2.32rem);
+            font-weight: 900;
+            line-height: 1.13;
+            letter-spacing: -0.02em;
+            overflow-wrap: break-word;
+        }
+
+        .section-subtitle {
+            font-family: var(--font-serif);
+            font-style: italic;
+            color: var(--ink-muted);
+            font-size: 1.03rem;
+            margin-top: 0.35rem;
+            max-width: 78ch;
+        }
+
+        .panel-shell {
+            background: var(--bg-card);
+            border: 2px solid var(--ink);
+            border-radius: var(--radius-lg);
+            padding: 1.6rem;
+            box-shadow: var(--shadow-card);
+            height: auto;
+        }
+
+        .grade-badge {
+            display: inline-block;
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.22rem 0.55rem;
+            border-radius: 4px;
+            background: var(--accent-gold-soft);
+            color: #7D510E;
+            border: 1px solid rgba(200, 138, 46, 0.45);
+        }
+
+        .grade-badge.green {
+            background: var(--accent-green-soft);
+            color: var(--accent-green);
+            border-color: rgba(46, 90, 68, 0.4);
+        }
+
+        .grade-badge.crimson {
+            background: var(--accent-crimson-soft);
+            color: var(--accent-crimson);
+            border-color: rgba(158, 42, 43, 0.4);
+        }
+
+        .grade-badge.blue {
+            background: var(--accent-blue-soft);
+            color: var(--accent-blue);
+            border-color: rgba(29, 78, 110, 0.4);
+        }
+
+        .stretch-callout {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-gold);
+            border-radius: 0 8px 8px 0;
+            padding: 0.9rem 1.05rem;
+            font-size: 0.86rem;
+            color: var(--ink-charcoal);
+            line-height: 1.52;
+        }
+
+        .source-blockquote {
+            margin-top: 0.75rem;
+            background: var(--bg-paper-dark);
+            border-left: 4px solid var(--accent-crimson);
+            padding: 0.75rem 0.95rem;
+            border-radius: 0 6px 6px 0;
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 0.9rem;
+            color: var(--ink);
+        }
+
+        .source-blockquote cite {
+            display: block;
+            font-family: var(--font-mono);
+            font-style: normal;
+            font-size: 0.67rem;
+            font-weight: 700;
+            color: var(--ink-muted);
+            margin-top: 0.35rem;
+        }
+
+        .bullet-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .bullet-list li {
+            font-size: 0.89rem;
+            color: var(--ink-charcoal);
+            padding-left: 1.15rem;
+            position: relative;
+            line-height: 1.5;
+        }
+
+        .bullet-list li::before {
+            content: "▪";
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: var(--accent-crimson);
+            font-weight: 900;
+        }
+
+        /* ==========================================================================
+           2. BROADSHEET MASTHEAD & HEADLINE METRICS STRIP
+           ========================================================================== */
+        .hero-masthead {
+            background: var(--bg-card);
+            border-bottom: 3px solid var(--ink);
+            padding: 1.9rem 0 2.6rem;
+            margin-bottom: 2.3rem;
+            display: flow-root;
+        }
+
+        .archival-dateline {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.6rem 1.2rem;
+            padding-bottom: 0.8rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--rule-light);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--ink-muted);
+        }
+
+        .hero-headline {
+            font-family: var(--font-serif);
+            font-size: clamp(2.05rem, 4.1vw, 3.45rem);
+            font-weight: 900;
+            line-height: 1.07;
+            letter-spacing: -0.025em;
+            margin: 0.4rem 0 0.9rem;
+            overflow-wrap: break-word;
+        }
+
+        .hero-headline .hl-crimson { color: var(--accent-crimson); }
+        .hero-headline .hl-gold { color: var(--accent-gold); font-style: italic; }
+
+        .hero-lead {
+            font-size: 1.02rem;
+            color: var(--ink-charcoal);
+            max-width: 82ch;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .metric-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            box-shadow: var(--shadow-card);
+        }
+
+        .metric-card.blue { border-top-color: var(--accent-blue); }
+        .metric-card.gold { border-top-color: var(--accent-gold); }
+        .metric-card.green { border-top-color: var(--accent-green); }
+
+        .metric-tag {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+            letter-spacing: 0.05em;
+        }
+
+        .metric-val {
+            font-family: var(--font-serif);
+            font-size: 1.44rem;
+            font-weight: 900;
+            color: var(--ink);
+            line-height: 1.15;
+            margin: 0.22rem 0;
+        }
+
+        .metric-desc {
+            font-size: 0.81rem;
+            color: var(--ink-muted);
+            line-height: 1.4;
+        }
+
+        .jump-pills-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .jump-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background: var(--bg-paper-dark);
+            color: var(--ink);
+            border: 1.5px solid var(--ink);
+            border-radius: 999px;
+            padding: 0.45rem 0.9rem;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .jump-pill:hover {
+            background: var(--ink);
+            color: var(--bg-card);
+            transform: translateY(-1px);
+        }
+
+        /* ==========================================================================
+           3. PART I: VERSAILLES & 'STAB IN THE BACK' EXPLORER + LAMB SCHEMATIC
+           ========================================================================== */
+        .versailles-tabs-grid {
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+            gap: 0.6rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .ver-tab-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: 8px;
+            padding: 0.8rem 0.68rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .ver-tab-btn:nth-child(2) { border-top-color: var(--accent-blue); }
+        .ver-tab-btn:nth-child(3) { border-top-color: var(--accent-green); }
+        .ver-tab-btn:nth-child(4) { border-top-color: var(--accent-gold); }
+        .ver-tab-btn:nth-child(5) { border-top-color: #181715; }
+
+        .ver-tab-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .ver-tab-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+        }
+
+        .ver-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.62rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .ver-tab-btn.active .ver-kicker {
+            color: var(--accent-gold);
+        }
+
+        .ver-title {
+            font-family: var(--font-serif);
+            font-size: 0.96rem;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .versailles-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+            margin-bottom: 1.75rem;
+            align-items: start;
+        }
+
+        .lamb-wrapper {
+            border-top: 2px solid var(--ink);
+            padding-top: 1.45rem;
+        }
+
+        .lamb-split-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            margin-top: 0.9rem;
+            align-items: start;
+        }
+
+        .svg-diagram-box {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-md);
+            padding: 1.05rem;
+        }
+
+        .chart-header-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.4rem;
+            margin-bottom: 0.6rem;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+        }
+
+        .svg-frame {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-radius: 8px;
+            padding: 0.45rem;
+            width: 100%;
+        }
+
+        .svg-frame svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .lamb-trigger,
+        .bread-trigger {
+            cursor: pointer;
+        }
+
+        .inspector-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+        }
+
+        /* ==========================================================================
+           4. PART II: POLITICAL CHALLENGES FROM LEFT & RIGHT (1919–1923)
+           ========================================================================== */
+        .wing-filter-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .wing-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: 999px;
+            padding: 0.46rem 0.95rem;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 800;
+            color: var(--ink);
+            cursor: pointer;
+            transition: all 0.18s ease;
+        }
+
+        .wing-btn:hover {
+            background: var(--bg-paper-dark);
+        }
+
+        .wing-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+        }
+
+        .uprisings-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.15rem;
+            margin-bottom: 1.65rem;
+        }
+
+        .uprising-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+            box-shadow: var(--shadow-card);
+        }
+
+        .uprising-card.right-wing {
+            border-top-color: var(--accent-blue);
+        }
+
+        .uprising-card.munich-note {
+            border-top-color: var(--accent-gold);
+        }
+
+        .uprising-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.2rem;
+            font-weight: 900;
+            margin: 0.35rem 0 0.55rem;
+            line-height: 1.2;
+        }
+
+        .double-standard-box {
+            border-top: 2px solid var(--ink);
+            padding-top: 1.35rem;
+        }
+
+        .double-standard-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.15rem;
+            margin-top: 0.85rem;
+        }
+
+        .ds-col {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.1rem 1.2rem;
+        }
+
+        .ds-col.right {
+            border-left-color: var(--accent-blue);
+        }
+
+        /* ==========================================================================
+           5. PART III: THE CRISES OF 1923 (RUHR OCCUPATION & HYPERINFLATION)
+           ========================================================================== */
+        .ruhr-stepper-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.7rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .ruhr-step-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-blue);
+            border-radius: 8px;
+            padding: 0.85rem 0.75rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .ruhr-step-btn:nth-child(2) { border-top-color: var(--accent-gold); }
+        .ruhr-step-btn:nth-child(3) { border-top-color: var(--accent-crimson); }
+        .ruhr-step-btn:nth-child(4) { border-top-color: var(--accent-green); }
+
+        .ruhr-step-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .ruhr-step-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+        }
+
+        .ruhr-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.64rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .ruhr-step-btn.active .ruhr-kicker {
+            color: var(--accent-gold);
+        }
+
+        .ruhr-title {
+            font-family: var(--font-serif);
+            font-size: 1rem;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .ruhr-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+            margin-bottom: 1.75rem;
+            align-items: start;
+        }
+
+        .social-wrapper {
+            border-top: 2px solid var(--ink);
+            padding-top: 1.45rem;
+        }
+
+        .social-chart-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.28fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            margin-top: 0.9rem;
+            margin-bottom: 1.45rem;
+            align-items: start;
+        }
+
+        .social-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.9rem;
+        }
+
+        .social-impact-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1rem;
+        }
+
+        .social-impact-card.mixed { border-top-color: var(--accent-gold); }
+        .social-impact-card.winner { border-top-color: var(--accent-green); }
+
+        .social-impact-card h4 {
+            font-family: var(--font-serif);
+            font-size: 1.05rem;
+            font-weight: 900;
+            margin: 0.3rem 0 0.45rem;
+        }
+
+        .social-impact-card p {
+            font-size: 0.84rem;
+            color: var(--ink-charcoal);
+            line-height: 1.48;
+        }
+
+        /* ==========================================================================
+           6. PART IV: GRADE 8/9 HISTORIOGRAPHY & INTERACTIVE CHRONOLOGY
+           ========================================================================== */
+        .hist-compare-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.2rem;
+            margin-bottom: 1.75rem;
+        }
+
+        .hist-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.2rem;
+        }
+
+        .hist-card.resilient {
+            border-top-color: var(--accent-green);
+        }
+
+        .hist-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.18rem;
+            font-weight: 900;
+            margin: 0.35rem 0 0.55rem;
+        }
+
+        .timeline-wrapper {
+            border-top: 2px solid var(--ink);
+            padding-top: 1.45rem;
+        }
+
+        .tl-nodes-grid {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 0.6rem;
+            margin: 0.9rem 0 1.3rem;
+        }
+
+        .tl-node-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--rule-light);
+            border-radius: var(--radius-md);
+            padding: 0.72rem 0.55rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .tl-node-btn:hover {
+            border-color: var(--ink);
+        }
+
+        .tl-node-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+            border-color: var(--ink);
+            box-shadow: 0 4px 12px rgba(24, 23, 21, 0.2);
+        }
+
+        .tl-yr {
+            font-family: var(--font-mono);
+            font-size: 0.79rem;
+            font-weight: 800;
+            color: var(--accent-crimson);
+            display: block;
+        }
+
+        .tl-node-btn.active .tl-yr {
+            color: var(--accent-gold);
+        }
+
+        .tl-lbl {
+            font-size: 0.74rem;
+            font-weight: 600;
+            line-height: 1.24;
+            margin-top: 0.22rem;
+            display: block;
+        }
+
+        .tl-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+        }
+
+        .gcse-exam-box {
+            background: var(--bg-card);
+            border: 1.5px solid var(--accent-green);
+            border-left: 6px solid var(--accent-green);
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.15rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* ==========================================================================
+           7. FOOTER & RESPONSIVE BREAKPOINTS (<=1024px & <=640px)
+           ========================================================================== */
+        .editorial-footer {
+            background: var(--ink);
+            color: var(--bg-paper-dark);
+            border-top: 5px solid var(--accent-crimson);
+            margin-top: 3.8rem;
+            padding: 2rem 0;
+        }
+
+        .footer-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-metrics-grid,
+            .ruhr-stepper-grid,
+            .social-cards-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .versailles-tabs-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+            .versailles-detail-grid,
+            .lamb-split-grid,
+            .uprisings-grid,
+            .double-standard-grid,
+            .ruhr-detail-grid,
+            .social-chart-grid,
+            .hist-compare-grid,
+            .tl-detail-grid {
+                grid-template-columns: 1fr;
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-metrics-grid,
+            .versailles-tabs-grid,
+            .ruhr-stepper-grid,
+            .social-cards-grid {
+                grid-template-columns: 1fr;
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Weimar Tricolor & Bauhaus Accent Bar -->
+    <div class="masthead-ribbon" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- ======================================================================
+         1. BROADSHEET MASTHEAD & KEY METRICS STRIP
+         ====================================================================== -->
+    <header class="hero-masthead" id="top">
+        <div class="container">
+            <div class="archival-dateline">
+                <span>ARCHIVAL DOSSIER // 1919–1923 &bull; KEY TOPIC 1.2: EARLY CHALLENGES TO THE REPUBLIC</span>
+                <span>PEARSON EDEXCEL GCSE HISTORY PAPER 31 &bull; WEIMAR &amp; NAZI GERMANY, 1918–39</span>
+                <span>VERSAILLES &bull; DOLCHSTOSS &bull; SPARTACISTS &bull; KAPP PUTSCH &bull; RUHR &amp; HYPERINFLATION</span>
+            </div>
+
+            <div class="bauhaus-shapes" aria-hidden="true">
+                <span class="sq"></span>
+                <span class="ci"></span>
+                <span class="tr"></span>
+                <span class="kicker">Key Topic 1.2 &bull; Diktat Resentment, Armed Uprisings &amp; Currency Collapse</span>
+            </div>
+
+            <h1 class="hero-headline">
+                The Early Challenges to the <span class="hl-crimson">Weimar Republic</span>, 1919–1923: <span class="hl-gold">Versailles, Uprisings</span> &amp; Hyperinflation
+            </h1>
+
+            <p class="hero-lead">
+                Between 1919 and 1923, Germany's fragile new democracy fought for its survival on three fronts: deep public hatred of the <strong>Treaty of Versailles</strong> and the <strong>'stab in the back'</strong> myth; violent putsches from both the extreme Left (<strong>Spartacists</strong>) and extreme Right (<strong>Kapp Putsch</strong>, <strong>Freikorps</strong>, and Hitler's 1923 <strong>Munich Putsch</strong>); and the catastrophic <strong>1923 French occupation of the Ruhr and hyperinflation</strong>.
+            </p>
+
+            <!-- Headline Key Metrics Strip -->
+            <div class="hero-metrics-grid" aria-label="Headline Early Challenges Metrics 1919 to 1923">
+                <div class="metric-card">
+                    <div class="metric-tag">28 June 1919 &bull; Treaty Diktat</div>
+                    <div class="metric-val">£6.6 Billion</div>
+                    <div class="metric-desc">Reparations bill alongside Article 231 War Guilt, 13% land loss, and an army cut to 100,000 men.</div>
+                </div>
+                <div class="metric-card blue">
+                    <div class="metric-tag">1919 &amp; 1920 &bull; Armed Revolts</div>
+                    <div class="metric-val">Left &amp; Right</div>
+                    <div class="metric-desc">Spartacist communist rising (Jan 1919) crushed by Freikorps; Kapp Putsch (Mar 1920) halted by strike.</div>
+                </div>
+                <div class="metric-card gold">
+                    <div class="metric-tag">Jan 1923 &bull; Industrial Heartland</div>
+                    <div class="metric-val">Ruhr Occupied</div>
+                    <div class="metric-desc">60,000 French &amp; Belgian troops seized the Ruhr after reparations default, triggering passive resistance.</div>
+                </div>
+                <div class="metric-card green">
+                    <div class="metric-tag">Nov 1923 &bull; Currency Collapse</div>
+                    <div class="metric-val">4.2 Trillion = $1</div>
+                    <div class="metric-desc">A loaf of bread hit 201 billion marks, wiping out middle-class savings before Stresemann's Rentenmark.</div>
+                </div>
+            </div>
+
+            <!-- Quick-Jump Navigation Pills -->
+            <nav class="jump-pills-row" aria-label="Jump to Infographic Sections">
+                <a href="#part-1" class="jump-pill">Part I &bull; Early Unpopularity: 'Stab in the Back' &amp; Treaty of Versailles</a>
+                <a href="#part-2" class="jump-pill">Part II &bull; Left &amp; Right Challenges: Spartacists, Freikorps, Kapp &amp; Munich Putsches</a>
+                <a href="#part-3" class="jump-pill">Part III &bull; The Crises of 1923: Occupation of the Ruhr &amp; Hyperinflation</a>
+                <a href="#part-4" class="jump-pill">Part IV &bull; Grade 8/9 Historiography &amp; 1919–1923 Chronology</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ==================================================================
+             2. PART I: EARLY UNPOPULARITY — 'STAB IN THE BACK' & VERSAILLES
+             ================================================================== -->
+        <section id="part-1" class="section-block" aria-labelledby="part1-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part I &bull; Dolchstoss Myth &amp; The 1919 Diktat</span>
+                    </div>
+                    <h2 id="part1-heading" class="section-title">Part I: Reasons for the Early Unpopularity of the Republic (1919)</h2>
+                    <p class="section-subtitle">Click each of the five tabs below to examine the 'stab in the back' myth and the key terms of the Treaty of Versailles, then explore the interactive LAMB impact diagram.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- 5-Tab Versailles & Stab in the Back Explorer -->
+                <div class="versailles-tabs-grid" role="tablist" aria-label="Reasons for Early Unpopularity of the Weimar Republic">
+                    <button class="ver-tab-btn active" data-ver="0" role="tab" aria-selected="true">
+                        <span class="ver-kicker">Myth 01 &bull; Dolchstoss</span>
+                        <span class="ver-title">'Stab in the Back' Theory</span>
+                    </button>
+                    <button class="ver-tab-btn" data-ver="1" role="tab" aria-selected="false">
+                        <span class="ver-kicker">Term 02 &bull; Land</span>
+                        <span class="ver-title">Territorial &amp; Resource Losses</span>
+                    </button>
+                    <button class="ver-tab-btn" data-ver="2" role="tab" aria-selected="false">
+                        <span class="ver-kicker">Term 03 &bull; Army</span>
+                        <span class="ver-title">Military Disarmament</span>
+                    </button>
+                    <button class="ver-tab-btn" data-ver="3" role="tab" aria-selected="false">
+                        <span class="ver-kicker">Term 04 &bull; Money &amp; Blame</span>
+                        <span class="ver-title">War Guilt &amp; £6.6bn Reparations</span>
+                    </button>
+                    <button class="ver-tab-btn" data-ver="4" role="tab" aria-selected="false">
+                        <span class="ver-kicker">Impact 05 &bull; Politics</span>
+                        <span class="ver-title">Diktat &amp; Weimar Hatred</span>
+                    </button>
+                </div>
+
+                <!-- Dynamic Versailles Detail Grid -->
+                <div class="versailles-detail-grid" id="versailles-detail-panel">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Interactive SVG LAMB / Treaty Impact Diagram -->
+                <div class="lamb-wrapper">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;">
+                        <div>
+                            <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);">
+                                Interactive Treaty Breakdown &bull; Land, Army, Money &amp; Blame
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;">
+                                How the Treaty of Versailles Weakened Weimar Germany (28 June 1919)
+                            </h3>
+                        </div>
+                        <span class="grade-badge">Click Any Pillar</span>
+                    </div>
+
+                    <div class="lamb-split-grid">
+                        <!-- Left: Interactive SVG Diagram -->
+                        <div class="svg-diagram-box">
+                            <div class="chart-header-bar">
+                                <span>Four Pillars of the Versailles Diktat (L-A-M-B)</span>
+                                <span style="color:var(--accent-blue);">Interactive SVG</span>
+                            </div>
+
+                            <div class="svg-frame">
+                                <svg viewBox="0 0 500 300" width="100%" height="auto" role="img" aria-label="Interactive diagram of the four key terms of the Treaty of Versailles: Land losses of 13 percent, Army reductions to 100,000 men, Money reparations of 6.6 billion pounds, and Blame under Article 231 War Guilt">
+                                    <rect width="500" height="300" fill="#FAF7F2"/>
+
+                                    <!-- Top Banner -->
+                                    <rect x="24" y="14" width="452" height="36" rx="5" fill="#181715"/>
+                                    <text x="250" y="36" text-anchor="middle" font-family="Playfair Display, serif" font-size="12" font-weight="900" fill="#C88A2E">
+                                        TREATY OF VERSAILLES (28 JUNE 1919) &mdash; 'THE DIKTAT'
+                                    </text>
+
+                                    <!-- Pillar 0: LAND -->
+                                    <g class="lamb-trigger" data-lb="0" tabindex="0" role="button" aria-label="Land: 13 percent territory lost">
+                                        <rect x="24" y="62" width="218" height="104" rx="6" fill="#1D4E6E" stroke="#181715" stroke-width="2"/>
+                                        <text x="38" y="83" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#C88A2E">L &bull; TERRITORIAL LOSSES</text>
+                                        <text x="38" y="103" font-family="Playfair Display, serif" font-size="15" font-weight="900" fill="#FAF7F2">13% Land &amp; 10% People</text>
+                                        <text x="38" y="121" font-family="Inter, sans-serif" font-size="8" fill="#E8E0D2">&bull; Alsace-Lorraine to France</text>
+                                        <text x="38" y="135" font-family="Inter, sans-serif" font-size="8" fill="#E8E0D2">&bull; Polish Corridor splits East Prussia</text>
+                                        <text x="38" y="149" font-family="Inter, sans-serif" font-size="8" fill="#E8E0D2">&bull; 48% iron &amp; 15% coal output lost</text>
+                                    </g>
+
+                                    <!-- Pillar 1: ARMY -->
+                                    <g class="lamb-trigger" data-lb="1" tabindex="0" role="button" aria-label="Army: Reduced to 100,000 volunteers">
+                                        <rect x="258" y="62" width="218" height="104" rx="6" fill="#2E5A44" stroke="#181715" stroke-width="2"/>
+                                        <text x="272" y="83" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#C88A2E">A &bull; MILITARY REDUCTIONS</text>
+                                        <text x="272" y="103" font-family="Playfair Display, serif" font-size="15" font-weight="900" fill="#FAF7F2">100,000 Army Cap</text>
+                                        <text x="272" y="121" font-family="Inter, sans-serif" font-size="8" fill="#E8E0D2">&bull; No conscription, tanks or air force</text>
+                                        <text x="272" y="135" font-family="Inter, sans-serif" font-size="8" fill="#E8E0D2">&bull; Navy cut to 6 battleships, 0 U-boats</text>
+                                        <text x="272" y="149" font-family="Inter, sans-serif" font-size="8" fill="#E8E0D2">&bull; Rhineland permanently demilitarised</text>
+                                    </g>
+
+                                    <!-- Pillar 2: MONEY -->
+                                    <g class="lamb-trigger" data-lb="2" tabindex="0" role="button" aria-label="Money: 6.6 billion pounds reparations">
+                                        <rect x="24" y="178" width="218" height="104" rx="6" fill="#C88A2E" stroke="#181715" stroke-width="2"/>
+                                        <text x="38" y="199" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#181715">M &bull; REPARATIONS BILL</text>
+                                        <text x="38" y="219" font-family="Playfair Display, serif" font-size="15" font-weight="900" fill="#181715">£6.6 Billion (132bn Marks)</text>
+                                        <text x="38" y="237" font-family="Inter, sans-serif" font-size="8" fill="#181715">&bull; Paid to France, Belgium &amp; Britain</text>
+                                        <text x="38" y="251" font-family="Inter, sans-serif" font-size="8" fill="#181715">&bull; Saar coalfields given to France 15 yrs</text>
+                                        <text x="38" y="265" font-family="Inter, sans-serif" font-size="8" fill="#181715">&bull; Triggered 1923 default &amp; Ruhr crisis</text>
+                                    </g>
+
+                                    <!-- Pillar 3: BLAME -->
+                                    <g class="lamb-trigger" data-lb="3" tabindex="0" role="button" aria-label="Blame: Article 231 War Guilt Clause">
+                                        <rect x="258" y="178" width="218" height="104" rx="6" fill="#9E2A2B" stroke="#181715" stroke-width="2"/>
+                                        <text x="272" y="199" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#E8E0D2">B &bull; ARTICLE 231 WAR GUILT</text>
+                                        <text x="272" y="219" font-family="Playfair Display, serif" font-size="15" font-weight="900" fill="#FAF7F2">Sole Guilt for WWI</text>
+                                        <text x="272" y="237" font-family="Inter, sans-serif" font-size="8" fill="#FAF7F2">&bull; Most hated clause across all parties</text>
+                                        <text x="272" y="251" font-family="Inter, sans-serif" font-size="8" fill="#FAF7F2">&bull; Legal basis for £6.6bn reparations</text>
+                                        <text x="272" y="265" font-family="Inter, sans-serif" font-size="8" fill="#FAF7F2">&bull; Fuelled 'November Criminals' smear</text>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Right: LAMB Inspector Box -->
+                        <div class="inspector-card" id="lamb-inspector-panel">
+                            <!-- Populated via JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             3. PART II: CHALLENGES FROM LEFT AND RIGHT (1919–1923)
+             ================================================================== -->
+        <section id="part-2" class="section-block" aria-labelledby="part2-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="ci"></span>
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="kicker">Part II &bull; Armed Extremism &amp; Paramilitary Violence</span>
+                    </div>
+                    <h2 id="part2-heading" class="section-title">Part II: Political Challenges from Left and Right (1919–1923)</h2>
+                    <p class="section-subtitle">Filter the armed uprisings and political violence below—comparing the left-wing Spartacists with the right-wing Freikorps, Kapp Putsch, and 1923 Munich Putsch.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- Filter Buttons for Left vs Right Challenges -->
+                <div class="wing-filter-row" role="group" aria-label="Filter Political Challenges by Wing">
+                    <button type="button" class="wing-btn active" data-wing="all">All Challenges (Left &amp; Right)</button>
+                    <button type="button" class="wing-btn" data-wing="left">Left-Wing Challenges (Communists)</button>
+                    <button type="button" class="wing-btn" data-wing="right">Right-Wing Challenges (Nationalists &amp; Freikorps)</button>
+                </div>
+
+                <!-- Uprising Cards Grid -->
+                <div class="uprisings-grid" id="uprisings-grid">
+                    <!-- Left-Wing Card 1: Spartacist Uprising -->
+                    <article class="uprising-card" data-wing="left">
+                        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.4rem;">
+                            <span class="grade-badge crimson">Left-Wing Challenge &bull; 5–12 Jan 1919</span>
+                            <span style="font-family:var(--font-mono);font-size:0.7rem;font-weight:700;color:var(--ink-muted);">Berlin</span>
+                        </div>
+                        <h3>The Spartacist Uprising (Rosa Luxemburg &amp; Karl Liebknecht)</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Aims:</strong> Led by revolutionary communists (<em>Spartacus League</em> / KPD) who wanted to overthrow Ebert's moderate republic and create a Soviet-style workers' state rather than a parliamentary democracy.</li>
+                            <li><strong>Events:</strong> On 5 January 1919, 100,000 workers went on strike and armed Spartacists seized the government's newspaper offices and telegraph bureau in Berlin.</li>
+                            <li><strong>How It Was Dealt With:</strong> Because the regular army was weak, Ebert ordered the right-wing <strong>Freikorps</strong> (250,000 anti-communist WWI veterans) to crush the rising; over 100 workers were killed and Luxemburg and Liebknecht were murdered on 15 January.</li>
+                        </ul>
+                    </article>
+
+                    <!-- Right-Wing Card 1: The Kapp Putsch -->
+                    <article class="uprising-card right-wing" data-wing="right">
+                        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.4rem;">
+                            <span class="grade-badge blue">Right-Wing Challenge &bull; 13–17 Mar 1920</span>
+                            <span style="font-family:var(--font-mono);font-size:0.7rem;font-weight:700;color:var(--ink-muted);">Berlin</span>
+                        </div>
+                        <h3>The Kapp Putsch &amp; Role of the Freikorps (Wolfgang Kapp)</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Aims:</strong> When the Weimar government tried to disband the Freikorps to meet Versailles army limits, nationalist politician Wolfgang Kapp and General von Lüttwitz marched 5,000 Freikorps into Berlin to overthrow the Republic and reverse Versailles.</li>
+                            <li><strong>Army Refusal to Fire:</strong> The Weimar government fled to Dresden; regular army chief General von Seeckt refused to defend the Republic, declaring <em>"Reichswehr does not fire on Reichswehr"</em>.</li>
+                            <li><strong>How It Was Dealt With:</strong> Ebert appealed to Berlin's trade unions, who launched a massive <strong>general strike</strong> (cutting gas, water, electricity, and transport)—forcing Kapp to flee after four days.</li>
+                        </ul>
+                    </article>
+
+                    <!-- Left-Wing Card 2: Red Rising in the Ruhr (1920) -->
+                    <article class="uprising-card" data-wing="left">
+                        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.4rem;">
+                            <span class="grade-badge crimson">Left-Wing Challenge &bull; Mar–Apr 1920</span>
+                            <span style="font-family:var(--font-mono);font-size:0.7rem;font-weight:700;color:var(--ink-muted);">Ruhr Valley</span>
+                        </div>
+                        <h3>The 'Red Rising' in the Ruhr &amp; Communist Strikes (1920–23)</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Events:</strong> Immediately after the general strike defeated the Kapp Putsch, a 50,000-strong communist 'Red Ruhr Army' seized control of industrial towns across the Ruhr, demanding a socialist revolution.</li>
+                            <li><strong>How It Was Dealt With:</strong> In stark contrast to its refusal to fight the Kapp rebels, the regular army and Freikorps moved into the Ruhr and suppressed the workers' rising with severe bloodshed (killing over 1,000 workers).</li>
+                            <li><strong>Long-Term Political Effect:</strong> Bitterly alienated working-class voters from the SPD government, permanently splitting the German Left between the SPD and the KPD.</li>
+                        </ul>
+                    </article>
+
+                    <!-- Right-Wing Card 2: Political Assassinations & 1923 Munich Putsch Note -->
+                    <article class="uprising-card munich-note" data-wing="right">
+                        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.4rem;">
+                            <span class="grade-badge">Right-Wing Terror &amp; 1923 Putsch Note</span>
+                            <span style="font-family:var(--font-mono);font-size:0.7rem;font-weight:700;color:var(--ink-muted);">1919–1923</span>
+                        </div>
+                        <h3>Right-Wing Assassinations (354 Murders) &amp; The 1923 Munich Putsch</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Wave of Political Assassinations (1919–22):</strong> Ultra-nationalist groups such as <em>Organisation Consul</em> carried out <strong>354 political murders</strong>—including Finance Minister <strong>Matthias Erzberger</strong> (who signed the 1918 Armistice, shot in 1921) and Foreign Minister <strong>Walther Rathenau</strong> (shot in June 1922).</li>
+                            <li><strong>Specification Cross-Reference — Munich Putsch (8–9 Nov 1923):</strong> As noted in Key Topic 2, Adolf Hitler and the Nazi Party (NSDAP) also launched a major right-wing armed challenge in November 1923 during the hyperinflation crisis, attempting to seize power in Munich before being halted by armed Bavarian police.</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <!-- Grade 8/9 Double-Standard Matrix: Left vs Right Treatment -->
+                <div class="double-standard-box">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.5rem;">
+                        <h3 style="font-family:var(--font-serif);font-size:1.25rem;font-weight:900;">
+                            Grade 8/9 Analysis: Why Was the Right-Wing Threat More Dangerous Long-Term?
+                        </h3>
+                        <span class="grade-badge">Institutional Double Standard</span>
+                    </div>
+
+                    <div class="double-standard-grid">
+                        <div class="ds-col">
+                            <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                                Treatment of Left-Wing Rebels (1919–1922)
+                            </div>
+                            <p style="font-size:0.88rem;color:var(--ink-charcoal);line-height:1.52;">
+                                Left-wing uprisings were crushed mercilessly by the army and Freikorps. Out of <strong>22 political murders</strong> committed by the Left (1919–22), right-wing Weimar judges handed down <strong>10 death sentences</strong> and 17 long prison terms.
+                            </p>
+                        </div>
+
+                        <div class="ds-col right">
+                            <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);margin-bottom:0.25rem;">
+                                Treatment of Right-Wing Rebels (1919–1924)
+                            </div>
+                            <p style="font-size:0.88rem;color:var(--ink-charcoal);line-height:1.52;">
+                                The army refused to fire on Kapp's Freikorps, and out of <strong>354 political murders</strong> committed by the Right, conservative judges issued <strong>zero death sentences</strong>—and later gave Hitler just 9 months in comfortable Landsberg Prison after the 1923 Munich Putsch.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             4. PART III: THE CRISES OF 1923 — RUHR OCCUPATION & HYPERINFLATION
+             ================================================================== -->
+        <section id="part-3" class="section-block" aria-labelledby="part3-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="tr"></span>
+                        <span class="sq"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part III &bull; Reparations Default, Passive Resistance &amp; Currency Collapse</span>
+                    </div>
+                    <h2 id="part3-heading" class="section-title">Part III: The Challenges of 1923 — Occupation of the Ruhr &amp; Hyperinflation</h2>
+                    <p class="section-subtitle">Step through the 4-stage causal chain linking reparations to the French invasion of the Ruhr and hyperinflation, then inspect the bread-price chart and social winners/losers.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- 4-Stage 1923 Causal Chain Stepper -->
+                <div class="ruhr-stepper-grid" role="tablist" aria-label="Four Stages of the 1923 Ruhr and Hyperinflation Crisis">
+                    <button class="ruhr-step-btn active" data-ruhr="0" role="tab" aria-selected="true">
+                        <span class="ruhr-kicker">Step 01 &bull; Jan 1923</span>
+                        <span class="ruhr-title">Reparations Default</span>
+                    </button>
+                    <button class="ruhr-step-btn" data-ruhr="1" role="tab" aria-selected="false">
+                        <span class="ruhr-kicker">Step 02 &bull; Jan 1923</span>
+                        <span class="ruhr-title">Ruhr Invasion &amp; Passive Resistance</span>
+                    </button>
+                    <button class="ruhr-step-btn" data-ruhr="2" role="tab" aria-selected="false">
+                        <span class="ruhr-kicker">Step 03 &bull; Summer–Nov 1923</span>
+                        <span class="ruhr-title">Mass Printing &amp; Hyperinflation</span>
+                    </button>
+                    <button class="ruhr-step-btn" data-ruhr="3" role="tab" aria-selected="false">
+                        <span class="ruhr-kicker">Step 04 &bull; Aug–Nov 1923</span>
+                        <span class="ruhr-title">Political Crisis &amp; Rentenmark</span>
+                    </button>
+                </div>
+
+                <!-- Dynamic 1923 Step Detail Grid -->
+                <div class="ruhr-detail-grid" id="ruhr-detail-panel">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Interactive SVG Bread Price Chart & Social Impact Grid -->
+                <div class="social-wrapper">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;">
+                        <div>
+                            <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);">
+                                Interactive Price Chart &amp; Social Impact &bull; Winners vs. Losers
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;">
+                                Cost of a Loaf of Bread in Berlin (1919–Nov 1923) &amp; Impact on German Society
+                            </h3>
+                        </div>
+                        <span class="grade-badge">Click Any Price Bar</span>
+                    </div>
+
+                    <div class="social-chart-grid">
+                        <!-- Left: Interactive SVG Bread Price Chart -->
+                        <div class="svg-diagram-box">
+                            <div class="chart-header-bar">
+                                <span>Price of One Loaf of Bread in Marks (Exponential Scale)</span>
+                                <span style="color:var(--accent-blue);">Interactive SVG</span>
+                            </div>
+
+                            <div class="svg-frame">
+                                <svg viewBox="0 0 520 315" width="100%" height="auto" role="img" aria-label="Chart showing the escalating price of a loaf of bread in Germany from 0.63 marks in 1919 to 250 marks in January 1923, 1.5 million marks in September 1923, and 201 billion marks in November 1923">
+                                    <rect width="520" height="315" fill="#FAF7F2"/>
+
+                                    <!-- Gridlines -->
+                                    <line x1="56" y1="52" x2="495" y2="52" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                    <line x1="56" y1="104" x2="495" y2="104" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                    <line x1="56" y1="156" x2="495" y2="156" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                    <line x1="56" y1="208" x2="495" y2="208" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                    <line x1="56" y1="256" x2="495" y2="256" stroke="#181715" stroke-width="2"/>
+                                    <line x1="56" y1="36" x2="56" y2="256" stroke="#181715" stroke-width="2"/>
+
+                                    <!-- Y-Axis Scale Labels -->
+                                    <text x="48" y="56" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="7.5" fill="#57524A">200bn</text>
+                                    <text x="48" y="108" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="7.5" fill="#57524A">1.5m</text>
+                                    <text x="48" y="160" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="7.5" fill="#57524A">250</text>
+                                    <text x="48" y="212" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="7.5" fill="#57524A">1.0</text>
+                                    <text x="48" y="259" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="7.5" fill="#57524A">0</text>
+
+                                    <!-- Bar 0: 1919 (0.63 Marks) -->
+                                    <g class="bread-trigger" data-br="0" tabindex="0" role="button" aria-label="1919: Bread costs 0.63 Marks">
+                                        <rect x="84" y="220" width="46" height="36" rx="3" fill="#2E5A44"/>
+                                        <text x="107" y="212" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#2E5A44">0.63 M</text>
+                                        <text x="107" y="274" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">1919</text>
+                                    </g>
+
+                                    <!-- Bar 1: Jan 1923 (250 Marks) -->
+                                    <g class="bread-trigger" data-br="1" tabindex="0" role="button" aria-label="January 1923: Bread costs 250 Marks">
+                                        <rect x="190" y="156" width="46" height="100" rx="3" fill="#1D4E6E"/>
+                                        <text x="213" y="148" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#1D4E6E">250 M</text>
+                                        <text x="213" y="274" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">Jan 1923</text>
+                                    </g>
+
+                                    <!-- Bar 2: Sept 1923 (1.5 Million Marks) -->
+                                    <g class="bread-trigger" data-br="2" tabindex="0" role="button" aria-label="September 1923: Bread costs 1.5 Million Marks">
+                                        <rect x="296" y="104" width="46" height="152" rx="3" fill="#C88A2E"/>
+                                        <text x="319" y="96" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#8A5A00">1.5m M</text>
+                                        <text x="319" y="274" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">Sept 1923</text>
+                                    </g>
+
+                                    <!-- Bar 3: Nov 1923 (201 Billion Marks) -->
+                                    <g class="bread-trigger" data-br="3" tabindex="0" role="button" aria-label="November 1923: Bread costs 201 Billion Marks">
+                                        <rect x="402" y="48" width="46" height="208" rx="3" fill="#9E2A2B"/>
+                                        <text x="425" y="40" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#9E2A2B">201bn M</text>
+                                        <text x="425" y="274" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#9E2A2B">Nov 1923</text>
+                                    </g>
+
+                                    <text x="260" y="300" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.3" font-weight="700" fill="#57524A">
+                                        SOURCE: REICH PRICE STATISTICS (BERLIN) &bull; CLICK ANY BAR FOR DETAILS
+                                    </text>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Right: Bread Price Inspector Card -->
+                        <div class="inspector-card" id="bread-inspector-panel">
+                            <!-- Populated via JS -->
+                        </div>
+                    </div>
+
+                    <!-- 4-Card Social Winners vs Losers Matrix -->
+                    <div class="social-cards-grid" aria-label="Consequences of Hyperinflation for Social Groups">
+                        <article class="social-impact-card">
+                            <span class="grade-badge crimson">Severe Losers</span>
+                            <h4>Pensioners &amp; Cash Savers</h4>
+                            <p>Elderly citizens on fixed pensions and families who had saved war bonds or bank deposits watched lifetime savings become worth less than a single tram ticket, driving many into poverty and starvation.</p>
+                        </article>
+
+                        <article class="social-impact-card">
+                            <span class="grade-badge crimson">Severe Losers</span>
+                            <h4>Middle Class (Mittelstand)</h4>
+                            <p>Shopkeepers, doctors, civil servants, and small business owners lost their savings and investments—leaving a lasting hatred of the Weimar Republic that later pushed many toward the Nazis.</p>
+                        </article>
+
+                        <article class="social-impact-card mixed">
+                            <span class="grade-badge">Mixed / Struggling</span>
+                            <h4>Industrial Workers</h4>
+                            <p>Trade unions negotiated daily or twice-daily wage rises, yet wages still lagged behind hourly price hikes; workers had to rush to shops with wheelbarrows of cash before prices rose again at noon.</p>
+                        </article>
+
+                        <article class="social-impact-card winner">
+                            <span class="grade-badge green">Winners</span>
+                            <h4>Farmers, Debtors &amp; Tycoons</h4>
+                            <p>Farmers profited as food prices soared and urban dwellers bartered valuables for potatoes; homeowners and industrialists (like Hugo Stinnes) paid off huge mortgages and loans in worthless paper marks.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             5. PART IV: GRADE 8/9 HISTORIOGRAPHY & INTERACTIVE CHRONOLOGY
+             ================================================================== -->
+        <section id="part-4" class="section-block" aria-labelledby="part4-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part IV &bull; Historiographical Debate &amp; 1919–1923 Timeline</span>
+                    </div>
+                    <h2 id="part4-heading" class="section-title">Part IV: Grade 8/9 Historiography &amp; Chronology (1919–1923)</h2>
+                    <p class="section-subtitle">Compare the two leading historical interpretations of Weimar's survival between 1919 and 1923, and review the six key milestones below.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- Two Grade 8/9 Historiography Cards -->
+                <div class="hist-compare-grid">
+                    <article class="hist-card">
+                        <span class="grade-badge crimson">Interpretation A &bull; 'Doomed from Birth'</span>
+                        <h3>Fatal Structural Flaws &amp; Unreconciled Elites</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Poisoned by Versailles &amp; Dolchstoss:</strong> Because Weimar leaders signed the 1918 Armistice and 1919 Treaty of Versailles, millions of Germans permanently associated democracy with national humiliation.</li>
+                            <li><strong>Hostile State Institutions:</strong> The army (which refused to fire on Kapp), the civil service, and the judiciary remained dominated by imperial monarchists who protected right-wing rebels while punishing the Left.</li>
+                            <li><strong>Middle-Class Alienation:</strong> The 1923 hyperinflation permanently destroyed middle-class faith in parliamentary democracy long before the 1929 Depression.</li>
+                        </ul>
+                    </article>
+
+                    <article class="hist-card resilient">
+                        <span class="grade-badge green">Interpretation B &bull; Resilient Survival</span>
+                        <h3>Remarkable Survival Against Overwhelming Odds</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Defeating Both Left and Right:</strong> Despite post-war chaos, the Republic defeated the Spartacists (1919), the Kapp Putsch (1920), the Red Ruhr Rising (1920), and Hitler's Munich Putsch (1923).</li>
+                            <li><strong>Genuine Popular Support for Democracy:</strong> In the 1919 National Assembly elections, pro-democratic parties won over 76% of the vote, and Berlin workers actively saved the Republic through the 1920 general strike.</li>
+                            <li><strong>Decisive Leadership in 1923:</strong> Stresemann's courage in ending passive resistance and launching the Rentenmark proved the Republic could solve even catastrophic economic crises without collapse.</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <!-- 6-Node Interactive Timeline -->
+                <div class="timeline-wrapper">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;">
+                        <div>
+                            <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);">
+                                Chronological Synthesis &bull; Edexcel Paper 31 Revision
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;">
+                                Six Key Milestones in Weimar's Early Challenges (1919–1923)
+                            </h3>
+                        </div>
+                        <span class="grade-badge">Click Any Milestone</span>
+                    </div>
+
+                    <div class="tl-nodes-grid" role="tablist" aria-label="Early Challenges Milestones 1919 to 1923">
+                        <button class="tl-node-btn active" data-tl="0" role="tab" aria-selected="true">
+                            <span class="tl-yr">Jan 1919</span>
+                            <span class="tl-lbl">Spartacist Uprising</span>
+                        </button>
+                        <button class="tl-node-btn" data-tl="1" role="tab" aria-selected="false">
+                            <span class="tl-yr">28 June 1919</span>
+                            <span class="tl-lbl">Treaty of Versailles</span>
+                        </button>
+                        <button class="tl-node-btn" data-tl="2" role="tab" aria-selected="false">
+                            <span class="tl-yr">Mar 1920</span>
+                            <span class="tl-lbl">The Kapp Putsch</span>
+                        </button>
+                        <button class="tl-node-btn" data-tl="3" role="tab" aria-selected="false">
+                            <span class="tl-yr">Jan 1923</span>
+                            <span class="tl-lbl">Occupation of the Ruhr</span>
+                        </button>
+                        <button class="tl-node-btn" data-tl="4" role="tab" aria-selected="false">
+                            <span class="tl-yr">8–9 Nov 1923</span>
+                            <span class="tl-lbl">The Munich Putsch</span>
+                        </button>
+                        <button class="tl-node-btn" data-tl="5" role="tab" aria-selected="false">
+                            <span class="tl-yr">Nov 1923</span>
+                            <span class="tl-lbl">Peak Hyperinflation &amp; Rentenmark</span>
+                        </button>
+                    </div>
+
+                    <div class="tl-detail-grid" id="tl-detail-grid">
+                        <!-- Populated via JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="editorial-footer">
+        <div class="container footer-flex">
+            <div>
+                <div style="font-family:var(--font-serif);font-weight:900;font-size:1.1rem;color:#FAF7F2;">
+                    Key Topic 1.2: The Early Challenges to the Weimar Republic, 1919–1923 &bull; Interactive Broadsheet
+                </div>
+                <div style="font-size:0.8rem;color:#B8AFA0;margin-top:0.2rem;">
+                    Aligned with Pearson Edexcel GCSE History Paper 31 (Weimar &amp; Nazi Germany, 1918–39) &bull; Grade 8/9 Analytical Synthesis
+                </div>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.72rem;color:var(--accent-gold);">
+                VERSAILLES &bull; SPARTACISTS &bull; KAPP PUTSCH &bull; RUHR &amp; HYPERINFLATION
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* ======================================================================
+           1. PART I: 5-TAB VERSAILLES & 'STAB IN THE BACK' EXPLORER
+           ====================================================================== */
+        const versaillesTabs = [
+            {
+                eyebrow: "Myth 01 • Dolchstosslegende & 'November Criminals'",
+                title: "The 'Stab in the Back' Theory (Dolchstoss): Blaming Democrats for Defeat",
+                bullets: [
+                    "<strong>Why Germans Were Shocked by Defeat:</strong> Until autumn 1918, imperial censorship told Germans they were winning the war, and no Allied troops stood on German soil when the Armistice was signed on 11 November 1918.",
+                    "<strong>Generals Hindenburg &amp; Ludendorff Shift the Blame:</strong> To protect the reputation of the German army, wartime military commanders claimed the army had remained 'undefeated in the field' but was stabbed in the back at home by socialists, communists, Jews, and democratic politicians.",
+                    "<strong>Smearing Weimar Leaders as 'November Criminals':</strong> Right-wing newspapers and nationalists branded Ebert and the politicians who signed the Armistice and Versailles as traitors—poisoning public trust in the Republic from its birth."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Explain <em>how</em> the 'stab in the back' myth damaged Weimar democracy—it convinced millions that the Republic itself was illegitimate and unpatriotic.",
+                quote: "“The German army was stabbed in the back by the civilian homeland. Had the home front held firm, victory would have been ours.”",
+                cite: "— Field Marshal Paul von Hindenburg, Testimony to Parliamentary Enquiry (November 1919)"
+            },
+            {
+                eyebrow: "Term 02 • Land & Population Losses",
+                title: "Territorial Terms: Losing 13% of European Land, 10% of People & All Colonies",
+                bullets: [
+                    "<strong>Major European Losses:</strong> Germany lost 13% of its territory and 6 million citizens—including <strong>Alsace-Lorraine</strong> (returned to France), <strong>West Prussia and Posen</strong> (forming the 'Polish Corridor' that split East Prussia from the rest of Germany), and Northern Schleswig (to Denmark).",
+                    "<strong>Loss of Industrial Resources:</strong> Germany lost <strong>48% of its iron ore</strong>, <strong>15% of its coal</strong>, and 15% of its agricultural land, while the coal-rich <strong>Saarland</strong> was placed under League of Nations control with France taking its coal for 15 years.",
+                    "<strong>Loss of All Overseas Colonies:</strong> All 11 German colonies in Africa and the Pacific were handed over to Britain, France, and Japan as League of Nations mandates."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Link territorial losses directly to economic hardship—losing Alsace-Lorraine, Upper Silesia, and Saar coal crippled Germany's ability to pay reparations.",
+                quote: "“Today in the Hall of Mirrors at Versailles the disgraceful treaty is being signed. Never forget it! The German people will reconquer their rightful place.”",
+                cite: "— Deutsche Zeitung, Nationalist Newspaper Headline (28 June 1919)"
+            },
+            {
+                eyebrow: "Term 03 • Military Disarmament",
+                title: "Military Terms: Army Cut to 100,000 Men & Demilitarised Rhineland",
+                bullets: [
+                    "<strong>Drastic Army &amp; Navy Reductions:</strong> The German army was limited to <strong>100,000 volunteer soldiers</strong> (conscription was banned), and the navy was restricted to 15,000 sailors and <strong>6 battleships</strong>.",
+                    "<strong>Ban on Modern Offensive Weapons:</strong> Germany was forbidden from possessing any <strong>tanks, military aircraft (air force), submarines (U-boats), or heavy artillery</strong>.",
+                    "<strong>Demilitarisation of the Rhineland:</strong> No German troops or fortifications were allowed in the Rhineland border zone with France, which was occupied by Allied troops for 15 years."
+                ],
+                stretch: "<strong>Grade 8/9 Consequence:</strong> Disarmament left Germany feeling defenceless against neighbours like France and Poland, while creating hundreds of thousands of unemployed, angry ex-soldiers who joined the <strong>Freikorps</strong>.",
+                quote: "“To deprive a proud nation of 60 million people of the means to defend its own borders is an intolerable humiliation.”",
+                cite: "— General Hans von Seeckt, Commander of the Reichswehr (1920)"
+            },
+            {
+                eyebrow: "Term 04 • War Guilt & Financial Burden",
+                title: "Article 231 War Guilt Clause & The £6.6 Billion Reparations Bill",
+                bullets: [
+                    "<strong>Article 231 (The War Guilt Clause):</strong> Forced Germany to accept sole legal and moral responsibility for starting the First World War—a clause deeply resented across every German political party as unjust.",
+                    "<strong>£6.6 Billion Reparations (Set in 1921):</strong> Article 231 provided the legal justification for the Allies to demand <strong>£6.6 billion (132 billion gold marks)</strong> in compensation for war damage, payable in annual cash and goods instalments until 1984.",
+                    "<strong>Severe Economic Strain:</strong> With key industrial regions lost and gold reserves depleted by WWI, reparations crippled German public finances and led directly to the 1923 default and Ruhr invasion."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Always connect <strong>Article 231 (War Guilt)</strong> to <strong>reparations</strong>—without War Guilt, the Allies had no legal basis to charge Germany £6.6 billion.",
+                quote: "“Article 231 demands that we confess ourselves to be the sole guilty party in the war. Such a confession in my mouth would be a lie.”",
+                cite: "— Count Ulrich von Brockdorff-Rantzau, German Foreign Minister at Versailles (May 1919)"
+            },
+            {
+                eyebrow: "Impact 05 • Diktat Resentment & Weimar Unpopularity",
+                title: "Why the Treaty Permanently Damaged Weimar Democracy",
+                bullets: [
+                    "<strong>Signed as a 'Diktat' (Dictated Peace):</strong> German delegates were excluded from the Paris peace negotiations and given 5 days to sign or face a renewed Allied invasion—causing Chancellor Scheidemann to resign rather than sign.",
+                    "<strong>Unfair Blame Placed on the Weimar Government:</strong> Even though the Kaiser's imperial government had lost the war, ordinary Germans blamed the democratic Weimar politicians who signed the treaty.",
+                    "<strong>Fuel for Extremist Parties:</strong> Both left-wing communists and right-wing nationalists (including Hitler's 1920 25-Point Programme) campaigned relentlessly on destroying Versailles and overthrowing the Weimar 'traitors'."
+                ],
+                stretch: "<strong>Grade 8/9 Synthesis:</strong> The Treaty of Versailles was the root cause linking all three parts of Key Topic 1.2—it sparked the 'stab in the back' myth, provoked the 1920 Kapp Putsch (when the government tried to cut the Freikorps), and triggered the 1923 Ruhr and hyperinflation crisis.",
+                quote: "“Down with the traitors of Versailles! A government that signs away German land and honour has forfeited the right to rule.”",
+                cite: "— NSDAP Rally Placard, Munich (1920)"
+            }
+        ];
+
+        function selectVersaillesTab(idx) {
+            const item = versaillesTabs[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.ver-tab-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const panel = document.getElementById('versailles-detail-panel');
+            if (panel) {
+                const bulletsHtml = item.bullets.map(b => `<li>${b}</li>`).join('');
+                panel.innerHTML = `
+                    <div>
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                            ${item.eyebrow}
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;line-height:1.2;margin-bottom:0.6rem;">
+                            ${item.title}
+                        </h3>
+                        <ul class="bullet-list">${bulletsHtml}</ul>
+                    </div>
+                    <div>
+                        <div class="stretch-callout">${item.stretch}</div>
+                        <blockquote class="source-blockquote">
+                            ${item.quote}
+                            <cite>${item.cite}</cite>
+                        </blockquote>
+                    </div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.ver-tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => selectVersaillesTab(Number(btn.getAttribute('data-ver'))));
+        });
+
+        /* ======================================================================
+           2. PART I: INTERACTIVE SVG LAMB PILLAR INSPECTOR
+           ====================================================================== */
+        const lambPillars = [
+            {
+                badge: "Pillar L • Territorial Losses (13% Land)",
+                title: "Land: Loss of Alsace-Lorraine, Polish Corridor & All Colonies",
+                copy: "Germany lost 13% of its European land (including rich industrial Upper Silesia, Alsace-Lorraine, and West Prussia/Posen) and all overseas colonies, leaving millions of ethnic Germans living under foreign rule in Poland and Czechoslovakia.",
+                takeaway: "<strong>GCSE Exam Point:</strong> Splitting East Prussia from the rest of Germany via the Polish Corridor caused lasting nationalist fury."
+            },
+            {
+                badge: "Pillar A • Military Restrictions (100,000 Men)",
+                title: "Army: Disarmament, No Air Force/Tanks & Demilitarised Rhineland",
+                copy: "Cutting the army from millions to 100,000 volunteers—with no tanks, submarines, or air force and a demilitarised Rhineland—humiliated the officer class and pushed disbanded soldiers into the anti-democratic <strong>Freikorps</strong>.",
+                takeaway: "<strong>GCSE Exam Point:</strong> Directly triggered the March 1920 Kapp Putsch when the government attempted to disband Freikorps brigades."
+            },
+            {
+                badge: "Pillar M • Reparations (£6.6 Billion)",
+                title: "Money: £6.6 Billion Reparations & Loss of Saar Coal",
+                copy: "Set at £6.6 billion (132 billion gold marks) in 1921—while France simultaneously took coal from the Saarland for 15 years—reparations drained Germany's economy and caused the January 1923 default.",
+                takeaway: "<strong>GCSE Exam Point:</strong> Direct economic trigger for the 1923 French occupation of the Ruhr and hyperinflation."
+            },
+            {
+                badge: "Pillar B • Article 231 War Guilt Clause",
+                title: "Blame: Forced Acceptance of Sole Responsibility for WWI",
+                copy: "Article 231 compelled Germany to accept total blame for causing the First World War—a moral humiliation that united Germans of all classes in hatred of the Treaty and the Weimar politicians who signed it.",
+                takeaway: "<strong>GCSE Exam Point:</strong> Most emotionally resented clause of Versailles; reinforced the 'stab in the back' legend."
+            }
+        ];
+
+        function selectLambPillar(idx) {
+            const item = lambPillars[idx];
+            if (!item) return;
+
+            const panel = document.getElementById('lamb-inspector-panel');
+            if (panel) {
+                panel.innerHTML = `
+                    <span class="grade-badge" style="margin-bottom:0.45rem;">${item.badge}</span>
+                    <h4 style="font-family:var(--font-serif);font-size:1.22rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                        ${item.title}
+                    </h4>
+                    <p style="font-size:0.89rem;color:var(--ink-charcoal);line-height:1.56;margin-bottom:0.75rem;">
+                        ${item.copy}
+                    </p>
+                    <div class="stretch-callout">${item.takeaway}</div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.lamb-trigger').forEach(node => {
+            const idx = Number(node.getAttribute('data-lb'));
+            node.addEventListener('click', () => selectLambPillar(idx));
+            node.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    selectLambPillar(idx);
+                }
+            });
+        });
+
+        /* ======================================================================
+           3. PART II: LEFT VS RIGHT UPRISINGS FILTER
+           ====================================================================== */
+        document.querySelectorAll('.wing-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.wing-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const wing = btn.getAttribute('data-wing');
+
+                document.querySelectorAll('.uprising-card').forEach(card => {
+                    const cardWing = card.getAttribute('data-wing');
+                    card.style.display = (wing === 'all' || cardWing === wing) ? 'block' : 'none';
+                });
+                notifyIframeHeight();
+            });
+        });
+
+        /* ======================================================================
+           4. PART III: 4-STAGE 1923 RUHR & HYPERINFLATION STEPPER
+           ====================================================================== */
+        const ruhrSteps = [
+            {
+                eyebrow: "Step 01 • January 1923 — Failure to Pay Reparations",
+                title: "Germany Defaults on Reparations Instalments (Coal & Timber)",
+                bullets: [
+                    "<strong>Economic Exhaustion After WWI:</strong> Already burdened by huge war debts, lost industrial territories, and rising inflation (the mark fell from 4.2 per dollar in 1914 to 18,000 by Jan 1923), Germany fell behind on reparations deliveries of coal and telegraph poles to France.",
+                    "<strong>French Determination to Enforce Versailles:</strong> French Prime Minister Raymond Poincaré refused to grant a payment delay, suspecting Germany was deliberately dodging its Versailles obligations.",
+                    "<strong>Legal Pretext Under Versailles:</strong> France claimed the Treaty of Versailles entitled the Allies to seize German goods directly if Germany defaulted."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Make clear that Germany did not start printing trillions of marks out of nowhere—the trigger was the reparations burden inherited from WWI and Versailles.",
+                quote: "“Germany is rich enough to pay; if she will not deliver coal willingly, we shall go to the Ruhr and fetch it ourselves.”",
+                cite: "— Raymond Poincaré, French Prime Minister (January 1923)"
+            },
+            {
+                eyebrow: "Step 02 • 11 January 1923 — Invasion & 'Passive Resistance'",
+                title: "60,000 French & Belgian Troops Occupy the Ruhr Industrial Heartland",
+                bullets: [
+                    "<strong>Seizing Germany's Industrial Engine:</strong> On 11 January 1923, 60,000 French and Belgian troops marched into the <strong>Ruhr valley</strong> (which produced 80% of Germany's coal, iron, and steel), taking over mines, factories, and railways.",
+                    "<strong>Political Reaction — 'Passive Resistance':</strong> Forbidden by Versailles from fighting back militarily, Chancellor Wilhelm Cuno's government ordered Ruhr workers to go on peaceful strike (<strong>passive resistance</strong>), while promising to keep paying their wages.",
+                    "<strong>Violent Clashes & Expulsions:</strong> French troops shot over 130 German protesters (including 13 workers at Krupp's Essen factory) and expelled 150,000 Germans from the Ruhr—uniting Germans in national outrage."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Always distinguish between the <em>political reaction</em> (passive resistance) and its <em>economic consequence</em> (total loss of Ruhr tax/coal output while paying millions of strikers).",
+                quote: "“Not a single ton of coal, not a single railcar shall move for the foreign invader. Passive resistance is our patriotic duty!”",
+                cite: "— Weimar Government Proclamation (January 1923)"
+            },
+            {
+                eyebrow: "Step 03 • Summer–November 1923 — Spiral into Hyperinflation",
+                title: "Mass Printing of Paper Money Destroys the German Mark",
+                bullets: [
+                    "<strong>Government Runs Out of Money:</strong> With zero coal or tax revenue coming from the occupied Ruhr and massive wage bills to pay striking workers, the Weimar government simply printed more and more paper money (over 300 paper mills and 2,000 printing presses ran day and night).",
+                    "<strong>Loss of Confidence &amp; Hyperinflation:</strong> As banknotes flooded the economy without goods to back them, prices spiralled out of control every hour—workers were paid twice a day and rushed out with wheelbarrows and laundry baskets of cash before prices rose again.",
+                    "<strong>Barter Replaces Currency:</strong> By November 1923, $1 USD equalled <strong>4.2 trillion marks</strong>; children built toy pyramids out of bundled banknotes and people burned worthless marks in stoves because banknotes were cheaper than firewood."
+                ],
+                stretch: "<strong>Grade 8/9 Nuance:</strong> Hyperinflation was caused by a deadly combination of long-term WWI deficit spending, 1921–22 reparations payments, and the 1923 government decision to print money during passive resistance.",
+                quote: "“Two women were carrying a laundry basket filled to the brim with banknotes. Seeing a crowd, they set the basket down; when they turned back, the money lay untouched on the pavement—the thief had stolen the basket!”",
+                cite: "— Eyewitness Account in Berlin (Autumn 1923)"
+            },
+            {
+                eyebrow: "Step 04 • August–November 1923 — Political Crisis & Stresemann's Rescue",
+                title: "Near Collapse of the Republic & Stresemann's Rentenmark Rescue",
+                bullets: [
+                    "<strong>Political Extremism Surges (Autumn 1923):</strong> Hyperinflation triggered communist uprisings in Saxony and Thuringia, separatist revolts in the Rhineland, and <strong>Hitler's Munich Putsch (8–9 November 1923)</strong>.",
+                    "<strong>Gustav Stresemann Takes Bold Action:</strong> Appointed Chancellor in August 1923, Stresemann took the courageous political risk of <strong>calling off passive resistance</strong> in September 1923 and resuming reparations payments.",
+                    "<strong>Launching the Rentenmark (November 1923):</strong> Stresemann and Hjalmar Schacht abolished the worthless Papiermark and introduced the strictly limited <strong>Rentenmark</strong> (backed by German land and industry), halting hyperinflation and saving the Republic."
+                ],
+                stretch: "<strong>Grade 8/9 Synthesis:</strong> Ending passive resistance cost Stresemann his Chancellorship in November 1923 due to nationalist fury, yet it saved Weimar democracy and paved the way for the 1924–29 'Golden Years'.",
+                quote: "“Without the courage to end passive resistance in the Ruhr, no currency reform could ever have succeeded.”",
+                cite: "— Gustav Stresemann, Diary Entry (November 1923)"
+            }
+        ];
+
+        function selectRuhrStep(idx) {
+            const item = ruhrSteps[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.ruhr-step-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const panel = document.getElementById('ruhr-detail-panel');
+            if (panel) {
+                const bulletsHtml = item.bullets.map(b => `<li>${b}</li>`).join('');
+                panel.innerHTML = `
+                    <div>
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                            ${item.eyebrow}
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;line-height:1.2;margin-bottom:0.6rem;">
+                            ${item.title}
+                        </h3>
+                        <ul class="bullet-list">${bulletsHtml}</ul>
+                    </div>
+                    <div>
+                        <div class="stretch-callout">${item.stretch}</div>
+                        <blockquote class="source-blockquote">
+                            ${item.quote}
+                            <cite>${item.cite}</cite>
+                        </blockquote>
+                    </div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.ruhr-step-btn').forEach(btn => {
+            btn.addEventListener('click', () => selectRuhrStep(Number(btn.getAttribute('data-ruhr'))));
+        });
+
+        /* ======================================================================
+           5. PART III: INTERACTIVE SVG BREAD PRICE INSPECTOR
+           ====================================================================== */
+        const breadData = [
+            {
+                badge: "1919 • Post-War Baseline",
+                title: "1919: A Loaf of Bread Costs 0.63 Marks",
+                copy: "Immediately after the First World War, Germany already suffered from wartime inflation (bread had cost 0.29 marks in 1914), yet everyday prices remained manageable and ordinary Germans could still use coins and small banknotes.",
+                takeaway: "<strong>GCSE Exam Point:</strong> Use 1919 (0.63 marks) as your starting figure to show the staggering scale of the 1923 currency collapse."
+            },
+            {
+                badge: "January 1923 • Ruhr Occupation Begins",
+                title: "January 1923: Bread Rises to 250 Marks",
+                copy: "By January 1923—when Germany defaulted on reparations and French and Belgian troops invaded the Ruhr—inflation was already severe, pushing the price of a loaf of bread to <strong>250 marks</strong> (nearly 400 times higher than in 1919).",
+                takeaway: "<strong>GCSE Exam Point:</strong> Shows that inflation was already damaging Germany before January 1923, before the Ruhr strike turned it into full-blown hyperinflation."
+            },
+            {
+                badge: "September 1923 • Runaway Printing",
+                title: "September 1923: Bread Hits 1,500,000 (1.5 Million) Marks",
+                copy: "After eight months of printing paper money to pay striking Ruhr workers, prices multiplied daily; by September 1923 a single loaf cost <strong>1.5 million marks</strong>, forcing Stresemann to call off passive resistance.",
+                takeaway: "<strong>GCSE Exam Point:</strong> Demonstrates why Stresemann had no choice but to end passive resistance in September 1923."
+            },
+            {
+                badge: "November 1923 • Peak Hyperinflation",
+                title: "November 1923: Bread Reaches 201,000,000,000 (201 Billion) Marks",
+                copy: "At the peak of hyperinflation in November 1923, a loaf of bread cost <strong>201 billion marks</strong> (and $1 USD equalled 4.2 trillion marks)—completely destroying savings and pensions until Stresemann introduced the Rentenmark.",
+                takeaway: "<strong>Grade 8/9 Synthesis:</strong> Always pair this statistic with the social winners/losers below—showing how pensioners and the middle class were ruined while debtors and farmers survived."
+            }
+        ];
+
+        function selectBreadBar(idx) {
+            const item = breadData[idx];
+            if (!item) return;
+
+            const panel = document.getElementById('bread-inspector-panel');
+            if (panel) {
+                panel.innerHTML = `
+                    <span class="grade-badge" style="margin-bottom:0.45rem;">${item.badge}</span>
+                    <h4 style="font-family:var(--font-serif);font-size:1.22rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                        ${item.title}
+                    </h4>
+                    <p style="font-size:0.89rem;color:var(--ink-charcoal);line-height:1.56;margin-bottom:0.75rem;">
+                        ${item.copy}
+                    </p>
+                    <div class="stretch-callout">${item.takeaway}</div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.bread-trigger').forEach(node => {
+            const idx = Number(node.getAttribute('data-br'));
+            node.addEventListener('click', () => selectBreadBar(idx));
+            node.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    selectBreadBar(idx);
+                }
+            });
+        });
+
+        /* ======================================================================
+           6. PART IV: INTERACTIVE 1919–1923 CHRONOLOGY & EXAM APPLICATION
+           ====================================================================== */
+        const topic12Timeline = [
+            {
+                badge: "5–15 January 1919 • Left-Wing Challenge",
+                title: "Jan 1919: The Spartacist Uprising Crushed by the Freikorps",
+                copy: "Communists Rosa Luxemburg and Karl Liebknecht attempt to overthrow Ebert's government in Berlin, but are crushed by anti-communist Freikorps paramilitaries.",
+                exam: "Use this to show the immediate threat from the extreme Left and why Ebert became dangerously reliant on right-wing Freikorps units."
+            },
+            {
+                badge: "28 June 1919 • The Versailles Diktat",
+                title: "June 1919: Treaty of Versailles Signed (Land, Army, Money, Blame)",
+                copy: "Imposes Article 231 War Guilt, £6.6 billion reparations, a 100,000-man army limit, and 13% territorial loss—sparking widespread anger at the 'November Criminals'.",
+                exam: "Core foundational cause for any Q2 'Explain why the Weimar Republic was unpopular in 1919–23' essay."
+            },
+            {
+                badge: "13–17 March 1920 • Right-Wing Challenge",
+                title: "Mar 1920: The Kapp Putsch & Workers' General Strike",
+                copy: "Wolfgang Kapp and 5,000 Freikorps seize Berlin; the regular army refuses to fire on them, and the putsch collapses only after Berlin trade unions call a general strike.",
+                exam: "Proves both that the army would not defend democracy against the Right and that working-class support kept the Republic alive."
+            },
+            {
+                badge: "11 January 1923 • Foreign Invasion & Passive Resistance",
+                title: "Jan 1923: French & Belgian Occupation of the Ruhr",
+                copy: "Following a German reparations default, 60,000 French and Belgian troops occupy the Ruhr industrial region; the Weimar government orders passive resistance and prints money to pay strikers.",
+                exam: "Essential causal link connecting Versailles reparations to the 1923 hyperinflation catastrophe."
+            },
+            {
+                badge: "8–9 November 1923 • Right-Wing Challenge in Bavaria",
+                title: "Nov 1923: Hitler's Munich (Beer Hall) Putsch",
+                copy: "Taking advantage of hyperinflation anger, Hitler and the NSDAP attempt to seize power in Munich, but are defeated by armed police and Hitler is sentenced to 9 months in Landsberg Prison.",
+                exam: "Cross-reference with Key Topic 2 to demonstrate that the Republic faced simultaneous economic and right-wing revolutionary threats in November 1923."
+            },
+            {
+                badge: "November 1923 • Peak Hyperinflation & Currency Rescue",
+                title: "Nov 1923: Bread Hits 201 Billion Marks; Stresemann Launches Rentenmark",
+                copy: "Hyperinflation wipes out savings and pensions (4.2 trillion marks = $1), before Stresemann ends passive resistance and introduces the Rentenmark to restore stability.",
+                exam: "Best concluding milestone for Key Topic 1.2: the Republic survived 1923, yet middle-class bitterness over lost savings lingered."
+            }
+        ];
+
+        function renderTopic12Timeline(idx) {
+            const item = topic12Timeline[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.tl-node-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const grid = document.getElementById('tl-detail-grid');
+            if (grid) {
+                grid.innerHTML = `
+                    <div>
+                        <span class="grade-badge" style="margin-bottom:0.45rem;">${item.badge}</span>
+                        <h3 style="font-family:var(--font-serif);font-size:1.36rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                            ${item.title}
+                        </h3>
+                        <p style="font-size:0.92rem;color:var(--ink-charcoal);line-height:1.58;">
+                            ${item.copy}
+                        </p>
+                    </div>
+                    <aside class="gcse-exam-box">
+                        <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-green);margin-bottom:0.35rem;">
+                            Edexcel Paper 31 &bull; Grade 8/9 Exam Application
+                        </div>
+                        <p style="font-size:0.88rem;color:var(--ink-charcoal);line-height:1.52;">
+                            ${item.exam}
+                        </p>
+                    </aside>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.tl-node-btn').forEach(btn => {
+            btn.addEventListener('click', () => renderTopic12Timeline(Number(btn.getAttribute('data-tl'))));
+        });
+
+        /* ======================================================================
+           7. GOOGLE SITES IFRAME HEIGHT SAFEGUARD (ResizeObserver + postMessage)
+           ====================================================================== */
+        function notifyIframeHeight() {
+            try {
+                if (window.parent && window.parent !== window) {
+                    const height = Math.ceil(document.documentElement.scrollHeight);
+                    window.parent.postMessage({ type: 'setHeight', height: height }, '*');
+                }
+            } catch (e) {
+                // Silently ignore cross-origin parent restrictions
+            }
+        }
+
+        if (typeof ResizeObserver !== 'undefined') {
+            const observer = new ResizeObserver(() => notifyIframeHeight());
+            if (document.body) {
+                observer.observe(document.body);
+            }
+        }
+        window.addEventListener('load', notifyIframeHeight);
+
+        // Initialize Default Interactive States
+        selectVersaillesTab(0);
+        selectLambPillar(0);
+        selectRuhrStep(0);
+        selectBreadBar(0);
+        renderTopic12Timeline(0);
+    </script>
+</body>
+</html>

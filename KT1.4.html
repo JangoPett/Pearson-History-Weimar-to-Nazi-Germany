@@ -1,0 +1,2201 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Changes in Weimar Society, 1924–1929: Reform, Modernity &amp; Cultural Revolution</title>
+    <!-- Google Fonts: Playfair Display, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           1. BAUHAUS MEETS ARCHIVAL EDITORIAL TOKENS & GOOGLE SITES SAFE FLOW
+           ========================================================================== */
+        :root {
+            --bg-parchment: #F4EFE6;
+            --bg-parchment-deep: #EAE2D3;
+            --bg-card: #FAF7F2;
+            --ink-black: #1A1A1A;
+            --ink-charcoal: #2E2B27;
+            --ink-muted: #564F46;
+            --ink-faint: #847B6E;
+            --rule-light: #CFC3AE;
+            --rule-heavy: #1A1A1A;
+
+            --weimar-crimson: #B83A2D;
+            --weimar-crimson-soft: rgba(184, 58, 45, 0.11);
+            --weimar-gold: #D49B2A;
+            --weimar-gold-soft: rgba(212, 155, 42, 0.15);
+            --bauhaus-teal: #1E6B7B;
+            --bauhaus-teal-soft: rgba(30, 107, 123, 0.11);
+            --emerald-reform: #236B48;
+            --emerald-soft: rgba(35, 107, 72, 0.11);
+
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+
+            --shadow-card: 0 4px 16px rgba(26, 26, 26, 0.06), 0 1px 3px rgba(26, 26, 26, 0.08);
+            --shadow-elevated: 0 12px 28px rgba(26, 26, 26, 0.14);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 14px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            height: auto;
+            min-height: 0;
+        }
+
+        body {
+            background-color: var(--bg-parchment);
+            color: var(--ink-black);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.62;
+            -webkit-font-smoothing: antialiased;
+            background-image: radial-gradient(rgba(26, 26, 26, 0.045) 1px, transparent 0);
+            background-size: 24px 24px;
+            display: flow-root;
+        }
+
+        /* Prevent Grid & Flex blowout inside constrained Google Sites iframes */
+        .hero-metrics-grid > *,
+        .pillar-jump-grid > *,
+        .living-split-grid > *,
+        .living-kpi-grid > *,
+        .women-spheres-grid > *,
+        .women-split-grid > *,
+        .culture-cards-grid > *,
+        .tl-steps-grid > *,
+        .tl-detail-grid > *,
+        .verdict-grid > * {
+            min-width: 0;
+        }
+
+        /* Top Weimar Tricolor & Bauhaus Teal Ribbon */
+        .masthead-ribbon {
+            display: flex;
+            width: 100%;
+            height: 9px;
+        }
+        .masthead-ribbon span:nth-child(1) { flex: 2; background: var(--ink-black); }
+        .masthead-ribbon span:nth-child(2) { flex: 2; background: var(--weimar-crimson); }
+        .masthead-ribbon span:nth-child(3) { flex: 2; background: var(--weimar-gold); }
+        .masthead-ribbon span:nth-child(4) { flex: 1; background: var(--bauhaus-teal); }
+
+        .container {
+            width: 100%;
+            max-width: 1160px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+            min-width: 0;
+        }
+
+        /* Bauhaus Geometric Ornamentation & Section Headers */
+        .section-block {
+            margin-top: 3.5rem;
+            position: relative;
+            clear: both;
+        }
+
+        .section-header {
+            border-top: 3px solid var(--ink-black);
+            border-bottom: 1.5px solid var(--rule-light);
+            padding: 1.25rem 0;
+            margin-bottom: 1.85rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 1rem;
+        }
+
+        .bauhaus-shapes {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 0.45rem;
+        }
+        .bauhaus-shapes .sq { width: 10px; height: 10px; background: var(--weimar-crimson); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .ci { width: 10px; height: 10px; border-radius: 50%; background: var(--bauhaus-teal); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .tr {
+            width: 0; height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-bottom: 10px solid var(--weimar-gold);
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .kicker {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.13em;
+            text-transform: uppercase;
+            color: var(--bauhaus-teal);
+            margin-left: 4px;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(1.7rem, 3.1vw, 2.35rem);
+            font-weight: 900;
+            line-height: 1.13;
+            letter-spacing: -0.02em;
+            overflow-wrap: break-word;
+        }
+
+        .section-subtitle {
+            font-family: var(--font-serif);
+            font-style: italic;
+            color: var(--ink-muted);
+            font-size: 1.04rem;
+            margin-top: 0.35rem;
+            max-width: 74ch;
+        }
+
+        /* ==========================================================================
+           2. HEADER & OVERVIEW HERO BANNER
+           ========================================================================== */
+        .hero-masthead {
+            background: var(--bg-card);
+            border-bottom: 3px solid var(--ink-black);
+            padding: 2rem 0 2.75rem;
+            margin-bottom: 2.5rem;
+            display: flow-root;
+        }
+
+        .archival-dateline {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.6rem 1.25rem;
+            padding-bottom: 0.85rem;
+            margin-bottom: 1.65rem;
+            border-bottom: 1px solid var(--rule-light);
+            font-family: var(--font-mono);
+            font-size: 0.73rem;
+            font-weight: 600;
+            color: var(--ink-muted);
+        }
+
+        .hero-headline {
+            font-family: var(--font-serif);
+            font-size: clamp(2.15rem, 4.3vw, 3.55rem);
+            font-weight: 900;
+            line-height: 1.06;
+            letter-spacing: -0.025em;
+            margin: 0.45rem 0 1rem;
+            overflow-wrap: break-word;
+        }
+
+        .hero-headline .hl-gold {
+            color: var(--weimar-gold);
+            font-style: italic;
+        }
+
+        .hero-headline .hl-crimson {
+            color: var(--weimar-crimson);
+        }
+
+        .hero-lead {
+            font-size: 1.04rem;
+            color: var(--ink-charcoal);
+            max-width: 78ch;
+            margin-bottom: 1.75rem;
+        }
+
+        /* Headline Metrics Strip */
+        .hero-metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.75rem;
+        }
+
+        .metric-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 5px solid var(--bauhaus-teal);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            box-shadow: var(--shadow-card);
+        }
+
+        .metric-card.gold { border-top-color: var(--weimar-gold); }
+        .metric-card.crimson { border-top-color: var(--weimar-crimson); }
+        .metric-card.emerald { border-top-color: var(--emerald-reform); }
+
+        .metric-tag {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+            letter-spacing: 0.06em;
+        }
+
+        .metric-val {
+            font-family: var(--font-serif);
+            font-size: 1.55rem;
+            font-weight: 900;
+            color: var(--ink-black);
+            line-height: 1.15;
+            margin: 0.25rem 0;
+        }
+
+        .metric-desc {
+            font-size: 0.82rem;
+            color: var(--ink-muted);
+            line-height: 1.4;
+        }
+
+        /* Three-Pillar Quick Jump Bar */
+        .pillar-jump-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0.9rem;
+        }
+
+        .pillar-jump-card {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            background: var(--bg-parchment-deep);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 0.85rem 1.1rem;
+            text-decoration: none;
+            color: var(--ink-black);
+            transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .pillar-jump-card:hover {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .pillar-jump-num {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--weimar-crimson);
+            display: block;
+        }
+
+        .pillar-jump-card:hover .pillar-jump-num {
+            color: var(--weimar-gold);
+        }
+
+        .pillar-jump-name {
+            font-family: var(--font-serif);
+            font-size: 1.08rem;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .pillar-jump-arrow {
+            font-family: var(--font-mono);
+            font-size: 1.1rem;
+            font-weight: 800;
+            flex-shrink: 0;
+        }
+
+        /* ==========================================================================
+           3. PILLAR 1: CHANGES IN THE STANDARD OF LIVING (1924–1929)
+           ========================================================================== */
+        .panel-shell {
+            background: var(--bg-card);
+            border: 2px solid var(--ink-black);
+            border-radius: var(--radius-lg);
+            padding: 1.65rem;
+            box-shadow: var(--shadow-card);
+            height: auto;
+        }
+
+        .tab-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            background: var(--bg-parchment-deep);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 5px;
+            margin-bottom: 1.5rem;
+        }
+
+        .tab-btn {
+            flex: 1 1 auto;
+            border: none;
+            background: transparent;
+            padding: 0.6rem 0.95rem;
+            font-family: var(--font-mono);
+            font-size: 0.76rem;
+            font-weight: 700;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            color: var(--ink-muted);
+            transition: all 0.2s ease;
+            text-align: center;
+        }
+
+        .tab-btn:hover {
+            color: var(--ink-black);
+            background: rgba(255, 255, 255, 0.45);
+        }
+
+        .tab-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+        }
+
+        .living-split-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+            gap: 1.75rem;
+            align-items: start;
+        }
+
+        .living-tab-panel {
+            display: none;
+        }
+
+        .living-tab-panel.active {
+            display: block;
+            animation: fadeInUp 0.24s ease;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .panel-eyebrow {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--weimar-crimson);
+            margin-bottom: 0.3rem;
+        }
+
+        .panel-heading {
+            font-family: var(--font-serif);
+            font-size: 1.45rem;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 0.65rem;
+        }
+
+        .panel-body {
+            font-size: 0.95rem;
+            color: var(--ink-charcoal);
+            margin-bottom: 1rem;
+        }
+
+        .living-kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .lk-box {
+            background: var(--bg-parchment);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--bauhaus-teal);
+            border-radius: 7px;
+            padding: 0.7rem 0.85rem;
+        }
+
+        .lk-box.gold { border-left-color: var(--weimar-gold); }
+        .lk-box.crimson { border-left-color: var(--weimar-crimson); }
+        .lk-box.emerald { border-left-color: var(--emerald-reform); }
+
+        .lk-label {
+            font-family: var(--font-mono);
+            font-size: 0.65rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+        }
+
+        .lk-value {
+            font-family: var(--font-mono);
+            font-size: 1.02rem;
+            font-weight: 800;
+            color: var(--ink-black);
+            margin-top: 0.15rem;
+        }
+
+        .fact-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+        }
+
+        .fact-list li {
+            font-size: 0.91rem;
+            color: var(--ink-charcoal);
+            padding-left: 1.2rem;
+            position: relative;
+        }
+
+        .fact-list li::before {
+            content: "▪";
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: var(--bauhaus-teal);
+            font-weight: 900;
+        }
+
+        .primary-source-callout {
+            margin-top: 1rem;
+            background: var(--bg-parchment);
+            border-left: 4px solid var(--weimar-gold);
+            padding: 0.8rem 1rem;
+            border-radius: 0 8px 8px 0;
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 0.92rem;
+        }
+
+        .primary-source-callout cite {
+            display: block;
+            font-family: var(--font-mono);
+            font-style: normal;
+            font-size: 0.69rem;
+            font-weight: 700;
+            color: var(--ink-muted);
+            margin-top: 0.35rem;
+        }
+
+        /* Interactive SVG Chart Box in Pillar 1 */
+        .chart-stage-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.15rem;
+        }
+
+        .chart-stage-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.4rem;
+            margin-bottom: 0.65rem;
+            font-family: var(--font-mono);
+            font-size: 0.71rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+        }
+
+        .svg-chart-wrap {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-radius: 8px;
+            padding: 0.4rem;
+            width: 100%;
+        }
+
+        #living-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .chart-bar-group {
+            cursor: pointer;
+        }
+        .chart-bar-group:hover rect.bar-hit {
+            fill: rgba(30, 107, 123, 0.08);
+        }
+
+        .exam-takeaway-box {
+            margin-top: 0.85rem;
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--bauhaus-teal);
+            border-radius: 0 7px 7px 0;
+            padding: 0.75rem 0.95rem;
+            font-size: 0.86rem;
+            color: var(--ink-charcoal);
+            line-height: 1.5;
+        }
+
+        /* ==========================================================================
+           4. PILLAR 2: THE CHANGING POSITION OF GERMAN WOMEN ("DIE NEUE FRAU")
+           ========================================================================== */
+        .women-controls-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 1.5px solid var(--rule-light);
+        }
+
+        .perspective-toggle {
+            display: inline-flex;
+            flex-wrap: wrap;
+            background: var(--bg-parchment-deep);
+            border: 1.5px solid var(--ink-black);
+            border-radius: 8px;
+            padding: 4px;
+            gap: 4px;
+        }
+
+        .persp-btn {
+            border: none;
+            background: transparent;
+            padding: 0.5rem 0.95rem;
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            font-weight: 700;
+            border-radius: 6px;
+            cursor: pointer;
+            color: var(--ink-muted);
+            transition: all 0.2s ease;
+        }
+
+        .persp-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+        }
+
+        .women-spheres-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.25rem;
+            margin-bottom: 1.75rem;
+        }
+
+        .sphere-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 6px solid var(--weimar-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: var(--shadow-card);
+        }
+
+        .sphere-card.work { border-top-color: var(--bauhaus-teal); }
+        .sphere-card.leisure { border-top-color: var(--weimar-gold); }
+
+        .sphere-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .sphere-badge {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            padding: 0.22rem 0.6rem;
+            border-radius: 4px;
+            background: var(--weimar-crimson-soft);
+            color: var(--weimar-crimson);
+        }
+
+        .sphere-card.work .sphere-badge {
+            background: var(--bauhaus-teal-soft);
+            color: var(--bauhaus-teal);
+        }
+
+        .sphere-card.leisure .sphere-badge {
+            background: var(--weimar-gold-soft);
+            color: #8A5A00;
+        }
+
+        .sphere-title {
+            font-family: var(--font-serif);
+            font-size: 1.3rem;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 0.55rem;
+        }
+
+        .sphere-stat-pill {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-radius: 6px;
+            padding: 0.55rem 0.75rem;
+            font-family: var(--font-mono);
+            font-size: 0.74rem;
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+            color: var(--ink-black);
+        }
+
+        .sphere-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-bottom: 0.9rem;
+        }
+
+        .sphere-list li {
+            font-size: 0.89rem;
+            color: var(--ink-charcoal);
+            padding-left: 1.1rem;
+            position: relative;
+        }
+
+        .sphere-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            font-weight: 900;
+            color: var(--weimar-crimson);
+        }
+
+        .sphere-caveat-box {
+            background: var(--bg-card);
+            border-top: 1.5px dashed var(--rule-light);
+            padding-top: 0.75rem;
+            margin-top: auto;
+            font-size: 0.84rem;
+            color: var(--ink-muted);
+        }
+
+        .sphere-caveat-box strong {
+            font-family: var(--font-mono);
+            font-size: 0.69rem;
+            text-transform: uppercase;
+            color: var(--weimar-crimson);
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        /* Neue Frau Illustrated Spotlight & Contemporary Voices */
+        .women-split-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+            gap: 1.5rem;
+            align-items: center;
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.35rem;
+        }
+
+        .neue-frau-illustration {
+            width: 100%;
+            max-width: 240px;
+            margin: 0 auto;
+            border: 2px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            background: #EFE7D6;
+        }
+
+        .neue-frau-illustration svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .voices-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+        }
+
+        .voice-card {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 5px solid var(--bauhaus-teal);
+            border-radius: 0 8px 8px 0;
+            padding: 0.9rem 1.1rem;
+        }
+
+        .voice-card.backlash {
+            border-left-color: var(--weimar-crimson);
+        }
+
+        .voice-tag {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--bauhaus-teal);
+            margin-bottom: 0.25rem;
+        }
+
+        .voice-card.backlash .voice-tag {
+            color: var(--weimar-crimson);
+        }
+
+        .voice-quote {
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 0.96rem;
+            color: var(--ink-black);
+        }
+
+        .voice-cite {
+            font-family: var(--font-mono);
+            font-size: 0.69rem;
+            color: var(--ink-muted);
+            margin-top: 0.3rem;
+            display: block;
+        }
+
+        /* ==========================================================================
+           5. PILLAR 3: CULTURAL EXPERIMENTATION & INNOVATION
+           ========================================================================== */
+        .culture-filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .cult-filter-btn {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--rule-light);
+            border-radius: 999px;
+            padding: 0.5rem 1.05rem;
+            font-family: var(--font-mono);
+            font-size: 0.74rem;
+            font-weight: 700;
+            cursor: pointer;
+            color: var(--ink-black);
+            transition: all 0.2s ease;
+        }
+
+        .cult-filter-btn:hover {
+            border-color: var(--ink-black);
+        }
+
+        .cult-filter-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            border-color: var(--ink-black);
+        }
+
+        .culture-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.35rem;
+            align-items: start;
+        }
+
+        .culture-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-card);
+            cursor: pointer;
+            transition: transform 0.22s ease, box-shadow 0.22s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .culture-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .cult-art-banner {
+            width: 100%;
+            border-bottom: 1.5px solid var(--ink-black);
+            background: #EAE2D3;
+        }
+
+        .cult-art-banner svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .cult-card-body {
+            padding: 1.2rem;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .cult-movement-tag {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--weimar-crimson);
+            margin-bottom: 0.25rem;
+        }
+
+        .cult-figure-name {
+            font-family: var(--font-serif);
+            font-size: 1.32rem;
+            font-weight: 900;
+            line-height: 1.18;
+        }
+
+        .cult-work-title {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            color: var(--bauhaus-teal);
+            font-weight: 700;
+            margin: 0.2rem 0 0.7rem;
+        }
+
+        .cult-summary {
+            font-size: 0.89rem;
+            color: var(--ink-charcoal);
+            line-height: 1.55;
+            margin-bottom: 0.85rem;
+        }
+
+        .cult-expand-area {
+            display: none;
+            padding-top: 0.8rem;
+            margin-top: 0.4rem;
+            border-top: 1px solid var(--rule-light);
+        }
+
+        .culture-card.expanded .cult-expand-area {
+            display: block;
+            animation: fadeInUp 0.22s ease;
+        }
+
+        .cult-detail-heading {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--bauhaus-teal);
+            margin-bottom: 0.25rem;
+        }
+
+        .cult-detail-copy {
+            font-size: 0.85rem;
+            color: var(--ink-charcoal);
+            margin-bottom: 0.7rem;
+            line-height: 1.5;
+        }
+
+        .cult-backlash-note {
+            background: var(--weimar-crimson-soft);
+            border-left: 3px solid var(--weimar-crimson);
+            padding: 0.55rem 0.75rem;
+            font-size: 0.82rem;
+            color: var(--ink-black);
+            border-radius: 0 6px 6px 0;
+            margin-bottom: 0.65rem;
+        }
+
+        .cult-footer-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: var(--font-mono);
+            font-size: 0.71rem;
+            font-weight: 700;
+            padding-top: 0.65rem;
+            border-top: 1px dashed var(--rule-light);
+            margin-top: auto;
+        }
+
+        /* ==========================================================================
+           6. INTERACTIVE TIMELINE & EXAM SYNTHESIS BAR (1924–1929)
+           ========================================================================== */
+        .tl-steps-grid {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 0.6rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .tl-step-btn {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--rule-light);
+            border-radius: var(--radius-md);
+            padding: 0.75rem 0.6rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .tl-step-btn:hover {
+            border-color: var(--ink-black);
+        }
+
+        .tl-step-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            border-color: var(--ink-black);
+            box-shadow: 0 4px 12px rgba(26, 26, 26, 0.2);
+        }
+
+        .tl-step-yr {
+            font-family: var(--font-mono);
+            font-size: 0.92rem;
+            font-weight: 800;
+            display: block;
+            color: var(--weimar-crimson);
+        }
+
+        .tl-step-btn.active .tl-step-yr {
+            color: var(--weimar-gold);
+        }
+
+        .tl-step-lbl {
+            font-size: 0.75rem;
+            font-weight: 600;
+            line-height: 1.25;
+            margin-top: 0.25rem;
+            display: block;
+        }
+
+        .tl-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+            gap: 1.5rem;
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.35rem;
+            margin-bottom: 1.75rem;
+        }
+
+        .tl-pillar-badge {
+            display: inline-block;
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            padding: 0.22rem 0.6rem;
+            border-radius: 4px;
+            background: var(--bauhaus-teal-soft);
+            color: var(--bauhaus-teal);
+            margin-bottom: 0.5rem;
+        }
+
+        .tl-event-title {
+            font-family: var(--font-serif);
+            font-size: 1.45rem;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 0.55rem;
+        }
+
+        .tl-event-desc {
+            font-size: 0.94rem;
+            color: var(--ink-charcoal);
+            line-height: 1.6;
+        }
+
+        .tl-exam-card {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 5px solid var(--weimar-gold);
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.15rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* Historian's Verdict Toggle */
+        .verdict-box {
+            background: var(--bg-parchment-deep);
+            border: 2px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.35rem;
+        }
+
+        .verdict-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.85rem;
+            margin-bottom: 1rem;
+        }
+
+        .verdict-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.1rem;
+        }
+
+        .verdict-col {
+            background: var(--bg-card);
+            border: 1.5px solid var(--ink-black);
+            border-top: 5px solid var(--emerald-reform);
+            border-radius: 8px;
+            padding: 1.1rem;
+        }
+
+        .verdict-col.divided {
+            border-top-color: var(--weimar-crimson);
+        }
+
+        .verdict-col h4 {
+            font-family: var(--font-serif);
+            font-size: 1.15rem;
+            font-weight: 900;
+            margin-bottom: 0.55rem;
+        }
+
+        .verdict-col ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+            font-size: 0.88rem;
+            color: var(--ink-charcoal);
+        }
+
+        .verdict-col ul li {
+            padding-left: 1.1rem;
+            position: relative;
+        }
+
+        .verdict-col ul li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            font-weight: 800;
+            color: var(--emerald-reform);
+        }
+
+        .verdict-col.divided ul li::before {
+            content: "!";
+            color: var(--weimar-crimson);
+        }
+
+        /* ==========================================================================
+           7. EDITORIAL FOOTER
+           ========================================================================== */
+        .editorial-footer {
+            background: var(--ink-black);
+            color: var(--bg-parchment-deep);
+            border-top: 5px solid var(--weimar-crimson);
+            margin-top: 4rem;
+            padding: 2.15rem 0;
+        }
+
+        .footer-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        /* ==========================================================================
+           8. RESPONSIVE BREAKPOINTS (GOOGLE SITES SAFE AT <=1024px & <=640px)
+           ========================================================================== */
+        @media (max-width: 1024px) {
+            .hero-metrics-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .pillar-jump-grid,
+            .women-spheres-grid,
+            .culture-cards-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .living-split-grid,
+            .women-split-grid,
+            .tl-detail-grid {
+                grid-template-columns: 1fr;
+            }
+            .tl-steps-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-metrics-grid,
+            .pillar-jump-grid,
+            .living-kpi-grid,
+            .women-spheres-grid,
+            .culture-cards-grid,
+            .verdict-grid {
+                grid-template-columns: 1fr;
+            }
+            .tl-steps-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Weimar Tricolor & Bauhaus Teal Ribbon -->
+    <div class="masthead-ribbon" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- ======================================================================
+         1. HEADER & OVERVIEW HERO BANNER
+         ====================================================================== -->
+    <header class="hero-masthead">
+        <div class="container">
+            <div class="archival-dateline">
+                <span>WEIMAR ARCHIVE &bull; EDITION IV &bull; SOCIAL &amp; CULTURAL HISTORY (1924–1929)</span>
+                <span>GCSE HISTORY &bull; WEIMAR &amp; NAZI GERMANY</span>
+                <span>BERLIN &bull; DESSAU &bull; WEIMAR</span>
+            </div>
+
+            <div class="bauhaus-shapes" aria-hidden="true">
+                <span class="sq"></span>
+                <span class="ci"></span>
+                <span class="tr"></span>
+                <span class="kicker">Key Topic 1.4 &bull; Die Goldenen Zwanziger &bull; Society &amp; Culture</span>
+            </div>
+
+            <h1 class="hero-headline">
+                Changes in <span class="hl-gold">Weimar Society</span>, 1924–1929:<br>
+                Reform, Modernity &amp; <span class="hl-crimson">Cultural Revolution</span>
+            </h1>
+
+            <p class="hero-lead">
+                Following the currency stabilization of 1923 and the influx of American Dawes Plan loans in 1924, the Weimar Republic entered a period of relative prosperity. Economic recovery funded ambitious social welfare and modernist housing programs, accelerated the emancipation of the <strong>"New Woman" (<em>Neue Frau</em>)</strong>, and unleashed an explosion of avant-garde art, architecture, and cinema—even as deep social divisions and conservative backlash simmered beneath the surface.
+            </p>
+
+            <!-- Headline Key Metrics Strip -->
+            <div class="hero-metrics-grid" aria-label="Headline Social and Cultural Statistics">
+                <div class="metric-card emerald">
+                    <div class="metric-tag">Standard of Living</div>
+                    <div class="metric-val">+25% Real Wages</div>
+                    <div class="metric-desc">Average real wages rose between 1925 and 1928 (over 10% in 1928 alone), making German workers among Europe's best paid.</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-tag">Housing Revolution</div>
+                    <div class="metric-val">2+ Million Homes</div>
+                    <div class="metric-desc">Built between 1924 and 1931 using the 1925 Rent Tax, cutting the post-war housing shortage by more than 60%.</div>
+                </div>
+                <div class="metric-card crimson">
+                    <div class="metric-tag">Women in Politics</div>
+                    <div class="metric-val">112 Deputies</div>
+                    <div class="metric-desc">112 women served in the Reichstag (1919–32)—roughly 7–10% of seats—following universal suffrage at age 20.</div>
+                </div>
+                <div class="metric-card gold">
+                    <div class="metric-tag">Cultural Innovation</div>
+                    <div class="metric-val">Bauhaus &amp; UFA</div>
+                    <div class="metric-desc">Berlin rivaled Paris as Europe's artistic capital through Expressionist cinema, <em>Neue Sachlichkeit</em>, and modernist design.</div>
+                </div>
+            </div>
+
+            <!-- Interactive Three-Pillar Quick Jump Bar -->
+            <nav class="pillar-jump-grid" aria-label="Jump to Three Core Pillars">
+                <a href="#pillar-living" class="pillar-jump-card">
+                    <div>
+                        <span class="pillar-jump-num">Pillar I &bull; Welfare &amp; Work</span>
+                        <span class="pillar-jump-name">Standard of Living</span>
+                    </div>
+                    <span class="pillar-jump-arrow" aria-hidden="true">&darr;</span>
+                </a>
+                <a href="#pillar-women" class="pillar-jump-card">
+                    <div>
+                        <span class="pillar-jump-num">Pillar II &bull; Gender &amp; Rights</span>
+                        <span class="pillar-jump-name">Position of German Women</span>
+                    </div>
+                    <span class="pillar-jump-arrow" aria-hidden="true">&darr;</span>
+                </a>
+                <a href="#pillar-culture" class="pillar-jump-card">
+                    <div>
+                        <span class="pillar-jump-num">Pillar III &bull; Arts &amp; Cinema</span>
+                        <span class="pillar-jump-name">Cultural Experimentation</span>
+                    </div>
+                    <span class="pillar-jump-arrow" aria-hidden="true">&darr;</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ==================================================================
+             2. PILLAR 1: CHANGES IN THE STANDARD OF LIVING (1924–1929)
+             ================================================================== -->
+        <section id="pillar-living" class="section-block" aria-labelledby="living-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="ci"></span>
+                        <span class="tr"></span>
+                        <span class="kicker">Pillar I &bull; Material Conditions &amp; Welfare State</span>
+                    </div>
+                    <h2 id="living-heading" class="section-title">1. Changes in the Standard of Living (1924–1929)</h2>
+                    <p class="section-subtitle">Explore how rising real wages, state-funded modernist housing estates, and landmark unemployment insurance transformed everyday life—and who was left behind.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- Interactive Category Tabs -->
+                <div class="tab-bar" role="tablist" aria-label="Living Standards Categories">
+                    <button class="tab-btn active" data-living="wages" role="tab" aria-selected="true">Real Wages &amp; Working Hours</button>
+                    <button class="tab-btn" data-living="housing" role="tab" aria-selected="false">Housing Shortages &amp; New Estates</button>
+                    <button class="tab-btn" data-living="welfare" role="tab" aria-selected="false">1927 Unemployment Insurance</button>
+                    <button class="tab-btn" data-living="limits" role="tab" aria-selected="false">Uneven Reality &amp; Who Missed Out</button>
+                </div>
+
+                <div class="living-split-grid">
+                    <!-- Left Column: Tabbed Content -->
+                    <div>
+                        <!-- Tab 1: Real Wages -->
+                        <div class="living-tab-panel active" id="living-panel-wages" role="tabpanel">
+                            <div class="panel-eyebrow">Wages, Hours &amp; Arbitration</div>
+                            <h3 class="panel-heading">Rising Real Wages &amp; Shorter Working Weeks</h3>
+                            <p class="panel-body">
+                                Once hyperinflation ended, industrial recovery and strong trade union bargaining pushed <strong>real wages</strong> (wages adjusted for inflation) steadily upward. By 1928, real wages rose by over <strong>10% in a single year</strong>, making German industrial workers among the highest paid in Europe.
+                            </p>
+                            <div class="living-kpi-grid">
+                                <div class="lk-box emerald">
+                                    <div class="lk-label">Real Wage Growth</div>
+                                    <div class="lk-value">+25% (1925–1928)</div>
+                                </div>
+                                <div class="lk-box">
+                                    <div class="lk-label">Average Work Week</div>
+                                    <div class="lk-value">50+ hrs &rarr; ~46 hrs</div>
+                                </div>
+                            </div>
+                            <ul class="fact-list">
+                                <li><strong>Shorter Hours:</strong> Average working hours dropped from over 50 hours per week in 1924 to around 46 hours by 1927, giving workers greater leisure time.</li>
+                                <li><strong>State Wage Arbitration:</strong> Ministry of Labor arbitrators frequently ruled in favor of trade unions during pay disputes, protecting purchasing power.</li>
+                                <li><strong>Consumer Spending:</strong> Families spent higher disposable incomes on radios, bicycles, cinema tickets, department store clothing, and household appliances.</li>
+                            </ul>
+                            <blockquote class="primary-source-callout">
+                                "For the first time since 1914, a skilled factory worker can afford meat several times a week, a family outing on Sunday, and modest savings."
+                                <cite>— Vorwärts (SPD Newspaper), Berlin Report (1928)</cite>
+                            </blockquote>
+                        </div>
+
+                        <!-- Tab 2: Housing -->
+                        <div class="living-tab-panel" id="living-panel-housing" role="tabpanel">
+                            <div class="panel-eyebrow">Public Housing &amp; Modernist Architecture</div>
+                            <h3 class="panel-heading">Tackling the Housing Shortage: 2 Million New Homes</h3>
+                            <p class="panel-body">
+                                In 1923, Germany faced a severe deficit of over one million homes, forcing families into damp, overcrowded basement tenements. Weimar municipalities launched one of Europe's most ambitious public housing programs.
+                            </p>
+                            <div class="living-kpi-grid">
+                                <div class="lk-box gold">
+                                    <div class="lk-label">Homes Built (1924–31)</div>
+                                    <div class="lk-value">Over 2,000,000</div>
+                                </div>
+                                <div class="lk-box emerald">
+                                    <div class="lk-label">Housing Deficit Cut</div>
+                                    <div class="lk-value">Reduced by &gt;60%</div>
+                                </div>
+                            </div>
+                            <ul class="fact-list">
+                                <li><strong>The 1925 Rent Tax (<em>Hauszinssteuer</em>):</strong> A special tax on landlords whose mortgage debts had been wiped out by 1923 hyperinflation funded non-profit municipal housing associations.</li>
+                                <li><strong>Modernist Estates (<em>Siedlungen</em>):</strong> Architects like <strong>Bruno Taut</strong> and <strong>Ernst May</strong> designed bright, spacious garden estates—such as Berlin's famous <em>Hufeisensiedlung</em> (Horseshoe Estate, 1925–27).</li>
+                                <li><strong>Higher Living Standards:</strong> Over 100,000 new homes were built in 1926 alone, featuring indoor bathrooms, fitted kitchens, balconies, central heating, and communal parks.</li>
+                            </ul>
+                            <blockquote class="primary-source-callout">
+                                "Light, air, and sun for every worker's family—replacing dark Berlin rear courtyards with green garden communities."
+                                <cite>— Bruno Taut, Chief Architect of GEHAG Housing Association (1926)</cite>
+                            </blockquote>
+                        </div>
+
+                        <!-- Tab 3: Unemployment Insurance -->
+                        <div class="living-tab-panel" id="living-panel-welfare" role="tabpanel">
+                            <div class="panel-eyebrow">The Weimar Welfare State</div>
+                            <h3 class="panel-heading">The 1927 Unemployment Insurance Act (AVAVG)</h3>
+                            <p class="panel-body">
+                                Building on early Weimar reforms—including the 1919 War Pension Law for disabled veterans and war widows and the 1922 National Youth Welfare Act—the Reichstag passed a world-leading social security law in July 1927.
+                            </p>
+                            <div class="living-kpi-grid">
+                                <div class="lk-box">
+                                    <div class="lk-label">Workers Covered</div>
+                                    <div class="lk-value">16.4 Million</div>
+                                </div>
+                                <div class="lk-box gold">
+                                    <div class="lk-label">Contribution Rate</div>
+                                    <div class="lk-value">3% of Wages</div>
+                                </div>
+                            </div>
+                            <ul class="fact-list">
+                                <li><strong>Contributory Safety Net:</strong> Workers and employers each contributed 1.5% (3% total) of wages into a national insurance fund administered by regional labor exchanges.</li>
+                                <li><strong>Guaranteed Benefits:</strong> Provided up to 26 weeks of unemployment pay and sickness benefits without the humiliation of poor-law charity means-testing.</li>
+                                <li><strong>Broader Social Care:</strong> Expanded public health clinics, maternity support, tuberculosis sanatoriums, and municipal welfare offices across German cities.</li>
+                            </ul>
+                            <blockquote class="primary-source-callout">
+                                "The 1927 Act represents the crowning achievement of German social policy, shielding the worker from destitution when trade falters."
+                                <cite>— Heinrich Brauns, Reich Minister of Labor (July 1927)</cite>
+                            </blockquote>
+                        </div>
+
+                        <!-- Tab 4: Uneven Reality -->
+                        <div class="living-tab-panel" id="living-panel-limits" role="tabpanel">
+                            <div class="panel-eyebrow">Critical Evaluation &amp; Nuance</div>
+                            <h3 class="panel-heading">Uneven Prosperity: Who Missed Out?</h3>
+                            <p class="panel-body">
+                                For GCSE evaluation, it is vital to recognize that rising living standards did not benefit everyone equally. Structural weaknesses persisted even during the height of the Golden Years.
+                            </p>
+                            <div class="living-kpi-grid">
+                                <div class="lk-box crimson">
+                                    <div class="lk-label">1928–29 Unemployment</div>
+                                    <div class="lk-value">1.8 Million</div>
+                                </div>
+                                <div class="lk-box crimson">
+                                    <div class="lk-label">1925 Bond Revaluation</div>
+                                    <div class="lk-value">Only 2.5%–15%</div>
+                                </div>
+                            </div>
+                            <ul class="fact-list">
+                                <li><strong>Farmers &amp; Rural Germany:</strong> Global food overproduction drove grain prices down after 1926; indebted farmers faced foreclosures and staged angry <em>Landvolk</em> tax protests in 1928.</li>
+                                <li><strong>The <em>Mittelstand</em> (Middle Class):</strong> Savers ruined in 1923 recovered almost nothing under the 1925 Revaluation Law and resented high taxes paying for working-class welfare.</li>
+                                <li><strong>Structural Unemployment:</strong> Factory automation ("rationalization") meant unemployment never fell below 1.3 million, rising to 1.8 million by winter 1928–29 and straining the 1927 insurance fund.</li>
+                            </ul>
+                            <blockquote class="primary-source-callout">
+                                "Big industry gets American loans and union workers get state wage rises, while the middle class and farmers pay the tax bill."
+                                <cite>— Deutsche Allgemeine Zeitung Commentary (1928)</cite>
+                            </blockquote>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Interactive SVG Bar Chart Comparing 1924 vs 1928 -->
+                    <div class="chart-stage-card">
+                        <div class="chart-stage-header">
+                            <span>1924 vs. 1928 Living Standards</span>
+                            <span style="color:var(--bauhaus-teal);">Click any bar pair</span>
+                        </div>
+
+                        <div class="svg-chart-wrap">
+                            <svg id="living-svg" viewBox="0 0 520 315" width="100%" height="auto" role="img" aria-label="Comparison bar chart of German living standards in 1924 versus 1928">
+                                <!-- Gridlines -->
+                                <line x1="56" y1="36" x2="495" y2="36" stroke="#CFC3AE" stroke-dasharray="4 4"/>
+                                <line x1="56" y1="92" x2="495" y2="92" stroke="#CFC3AE" stroke-dasharray="4 4"/>
+                                <line x1="56" y1="148" x2="495" y2="148" stroke="#CFC3AE" stroke-dasharray="4 4"/>
+                                <line x1="56" y1="204" x2="495" y2="204" stroke="#CFC3AE" stroke-dasharray="4 4"/>
+                                <line x1="56" y1="260" x2="495" y2="260" stroke="#1A1A1A" stroke-width="2"/>
+                                <line x1="56" y1="28" x2="56" y2="260" stroke="#1A1A1A" stroke-width="2"/>
+
+                                <!-- Y-Axis Labels -->
+                                <text x="48" y="40" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#564F46">100%</text>
+                                <text x="48" y="96" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#564F46">75%</text>
+                                <text x="48" y="152" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#564F46">50%</text>
+                                <text x="48" y="208" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#564F46">25%</text>
+                                <text x="48" y="263" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#564F46">0</text>
+
+                                <!-- Legend Top -->
+                                <rect x="145" y="10" width="12" height="12" rx="2" fill="#D49B2A"/>
+                                <text x="163" y="20" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#1A1A1A">1924 Baseline</text>
+                                <rect x="295" y="10" width="12" height="12" rx="2" fill="#1E6B7B"/>
+                                <text x="313" y="20" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#1A1A1A">1928 Peak</text>
+
+                                <!-- Group 1: Real Wage Index (1913=100: 1924=87 -> 78%, 1928=107 -> 96%) -->
+                                <g class="chart-bar-group" data-metric="wages" tabindex="0" role="button" aria-label="Real Wage Index 1924 vs 1928">
+                                    <rect class="bar-hit" x="72" y="34" width="94" height="226" rx="6" fill="transparent"/>
+                                    <rect x="82" y="85" width="32" height="175" rx="3" fill="#D49B2A" stroke="#1A1A1A" stroke-width="1.3"/>
+                                    <text x="98" y="79" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#1A1A1A">87</text>
+                                    <rect x="122" y="45" width="32" height="215" rx="3" fill="#1E6B7B" stroke="#1A1A1A" stroke-width="1.3"/>
+                                    <text x="138" y="39" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#1E6B7B">107</text>
+                                    <text x="119" y="278" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#1A1A1A">Real Wage</text>
+                                    <text x="119" y="291" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#564F46">Index (1913=100)</text>
+                                </g>
+
+                                <!-- Group 2: Annual New Dwellings (1924: 106k -> 34%, 1928: 310k -> 94%) -->
+                                <g class="chart-bar-group" data-metric="housing" tabindex="0" role="button" aria-label="Annual New Homes Built 1924 vs 1928">
+                                    <rect class="bar-hit" x="180" y="34" width="94" height="226" rx="6" fill="transparent"/>
+                                    <rect x="190" y="184" width="32" height="76" rx="3" fill="#D49B2A" stroke="#1A1A1A" stroke-width="1.3"/>
+                                    <text x="206" y="178" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#1A1A1A">106k</text>
+                                    <rect x="230" y="50" width="32" height="210" rx="3" fill="#1E6B7B" stroke="#1A1A1A" stroke-width="1.3"/>
+                                    <text x="246" y="44" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#1E6B7B">310k</text>
+                                    <text x="227" y="278" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#1A1A1A">New Homes</text>
+                                    <text x="227" y="291" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#564F46">Built Per Year</text>
+                                </g>
+
+                                <!-- Group 3: Weekly Working Hours (1924: 50.4h -> 88%, 1928: 46.0h -> 76%) -->
+                                <g class="chart-bar-group" data-metric="hours" tabindex="0" role="button" aria-label="Weekly Working Hours 1924 vs 1928">
+                                    <rect class="bar-hit" x="288" y="34" width="94" height="226" rx="6" fill="transparent"/>
+                                    <rect x="298" y="62" width="32" height="198" rx="3" fill="#D49B2A" stroke="#1A1A1A" stroke-width="1.3"/>
+                                    <text x="314" y="56" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#1A1A1A">50.4h</text>
+                                    <rect x="338" y="88" width="32" height="172" rx="3" fill="#236B48" stroke="#1A1A1A" stroke-width="1.3"/>
+                                    <text x="354" y="82" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#236B48">46.0h</text>
+                                    <text x="335" y="278" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#1A1A1A">Work Week</text>
+                                    <text x="335" y="291" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#564F46">Hours (Lower=Better)</text>
+                                </g>
+
+                                <!-- Group 4: National Unemployment Insurance (1924: 0% -> 4px stub, 1928: 16.4M -> 92%) -->
+                                <g class="chart-bar-group" data-metric="welfare" tabindex="0" role="button" aria-label="National Unemployment Insurance Coverage 1924 vs 1928">
+                                    <rect class="bar-hit" x="396" y="34" width="94" height="226" rx="6" fill="transparent"/>
+                                    <rect x="406" y="252" width="32" height="8" rx="2" fill="#B83A2D" stroke="#1A1A1A" stroke-width="1.3"/>
+                                    <text x="422" y="245" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#B83A2D">None</text>
+                                    <rect x="446" y="54" width="32" height="206" rx="3" fill="#1E6B7B" stroke="#1A1A1A" stroke-width="1.3"/>
+                                    <text x="462" y="48" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#1E6B7B">16.4M</text>
+                                    <text x="443" y="278" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#1A1A1A">Job Insurance</text>
+                                    <text x="443" y="291" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#564F46">Insured Workers</text>
+                                </g>
+                            </svg>
+                        </div>
+
+                        <div class="exam-takeaway-box" id="living-chart-note">
+                            <strong>Exam Takeaway — Real Wage Index:</strong> Between 1924 and 1928, real hourly wages climbed from 87 to 107 (surpassing pre-WWI 1913 levels), demonstrating how Dawes Plan investment directly improved urban workers' purchasing power.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             3. PILLAR 2: THE CHANGING POSITION OF GERMAN WOMEN ("DIE NEUE FRAU")
+             ================================================================== -->
+        <section id="pillar-women" class="section-block" aria-labelledby="women-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="ci"></span>
+                        <span class="tr"></span>
+                        <span class="sq"></span>
+                        <span class="kicker">Pillar II &bull; Rights, Work &amp; Social Emancipation</span>
+                    </div>
+                    <h2 id="women-heading" class="section-title">2. The Changing Position of German Women ("Die Neue Frau")</h2>
+                    <p class="section-subtitle">Examine how Weimar democracy, white-collar employment, and urban freedom created the 'New Woman'—alongside persistent wage gaps and conservative backlash.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <div class="women-controls-bar">
+                    <div style="font-family:var(--font-serif);font-size:1.22rem;font-weight:900;">
+                        Three Spheres of Change in Women's Lives
+                    </div>
+                    <div class="perspective-toggle" role="group" aria-label="Toggle Reality vs Backlash View">
+                        <button class="persp-btn active" data-persp="progress">New Freedoms &amp; Gains</button>
+                        <button class="persp-btn" data-persp="backlash">Limits &amp; Conservative Backlash</button>
+                    </div>
+                </div>
+
+                <!-- Three Spheres Grid -->
+                <div class="women-spheres-grid" id="women-spheres-grid">
+                    <!-- Sphere 1: Politics -->
+                    <article class="sphere-card">
+                        <div>
+                            <div class="sphere-header">
+                                <span class="sphere-badge">Sphere I &bull; Politics</span>
+                                <span style="font-family:var(--font-mono);font-size:0.72rem;font-weight:700;color:var(--ink-muted);">Article 109</span>
+                            </div>
+                            <h3 class="sphere-title">Voting Rights &amp; Political Representation</h3>
+                            <div class="sphere-stat-pill">90% Female Turnout (1919) &bull; 112 Reichstag Deputies (1919–32)</div>
+                            <ul class="sphere-list" data-mode="progress">
+                                <li><strong>Equal Civic Rights:</strong> Article 109 of the 1919 Weimar Constitution granted women equal voting rights at age 20—nine years before Britain's 1928 Equal Franchise Act.</li>
+                                <li><strong>Parliamentary Presence:</strong> Between 7% and 10% of Reichstag deputies were women (112 total across the era), alongside hundreds serving on local municipal councils.</li>
+                                <li><strong>Social Policy Champions:</strong> Female politicians like Marie Juchacz (SPD) championed maternity protection, youth welfare, and family law reforms.</li>
+                            </ul>
+                            <ul class="sphere-list" data-mode="backlash" style="display:none;">
+                                <li><strong>No Cabinet Ministers:</strong> Despite high Reichstag representation, not a single woman was appointed to a Weimar government cabinet post between 1919 and 1933.</li>
+                                <li><strong>Party Male Dominance:</strong> Male party leaders rarely placed women at the top of proportional representation party lists, limiting promotion.</li>
+                                <li><strong>Conservative Voting Patterns:</strong> Many women voted for traditional conservative or church-backed parties (DNVP, Centre) rather than feminist reformers.</li>
+                            </ul>
+                        </div>
+                        <div class="sphere-caveat-box">
+                            <strong>Key Synthesis Point</strong>
+                            Legal and electoral equality in Weimar Germany was among the most progressive in Europe, even though top executive power remained male-dominated.
+                        </div>
+                    </article>
+
+                    <!-- Sphere 2: Employment -->
+                    <article class="sphere-card work">
+                        <div>
+                            <div class="sphere-header">
+                                <span class="sphere-badge">Sphere II &bull; Employment</span>
+                                <span style="font-family:var(--font-mono);font-size:0.72rem;font-weight:700;color:var(--ink-muted);">36% of Workforce</span>
+                            </div>
+                            <h3 class="sphere-title">White-Collar Careers &amp; Professions</h3>
+                            <div class="sphere-stat-pill">11.5 Million Working Women (1925) &bull; Female Doctors Doubled</div>
+                            <ul class="sphere-list" data-mode="progress">
+                                <li><strong>Shift to Modern Sectors:</strong> While overall female employment (~36%) matched 1914 levels, the <em>type</em> of work shifted from domestic service to modern offices, shops, and switchboards.</li>
+                                <li><strong>White-Collar Boom:</strong> Over 1.5 million women worked as typists, secretaries, stenographers, and department store clerks (<em>Angestellte</em>), gaining personal financial independence.</li>
+                                <li><strong>Higher Professions:</strong> Women entered universities in growing numbers; the number of female doctors doubled between 1925 and 1932, alongside female teachers and lawyers.</li>
+                            </ul>
+                            <ul class="sphere-list" data-mode="backlash" style="display:none;">
+                                <li><strong>33% Gender Pay Gap:</strong> Even in identical factory or office roles, women earned on average 33% less than men across Weimar Germany.</li>
+                                <li><strong>"Double-Earner" Resentment:</strong> Married women working in the civil service were criticized as <em>Doppelverdiener</em> ("double earners") taking jobs away from male breadwinners.</li>
+                                <li><strong>Marriage Bars:</strong> Once married, many women were still expected or pressured to resign from teaching and state administrative careers.</li>
+                            </ul>
+                        </div>
+                        <div class="sphere-caveat-box">
+                            <strong>Key Synthesis Point</strong>
+                            Young, unmarried urban women gained unprecedented economic independence, though lower pay and traditional expectations persisted.
+                        </div>
+                    </article>
+
+                    <!-- Sphere 3: Leisure & Fashion -->
+                    <article class="sphere-card leisure">
+                        <div>
+                            <div class="sphere-header">
+                                <span class="sphere-badge">Sphere III &bull; Leisure &amp; Fashion</span>
+                                <span style="font-family:var(--font-mono);font-size:0.72rem;font-weight:700;color:var(--ink-muted);">Die Neue Frau</span>
+                            </div>
+                            <h3 class="sphere-title">Social Freedom, Fashion &amp; Nightlife</h3>
+                            <div class="sphere-stat-pill">Bubikopf Hair &bull; Unchaperoned Leisure &bull; Declining Birth Rate</div>
+                            <ul class="sphere-list" data-mode="progress">
+                                <li><strong>Iconic Modern Fashion:</strong> The 'New Woman' rejected Victorian corsets for short <em>Bubikopf</em> bobbed hair, knee-length skirts, makeup, and even tailored trousers.</li>
+                                <li><strong>Public Social Freedom:</strong> Young women went to cinemas, jazz cabarets, cafés, and sports clubs unchaperoned, and smoked or drank in public without moral scandal.</li>
+                                <li><strong>Family &amp; Autonomy:</strong> Wider access to contraception and family planning clinics reduced the German birth rate from 25.9 per 1,000 (1920) to 18.4 (1928).</li>
+                            </ul>
+                            <ul class="sphere-list" data-mode="backlash" style="display:none;">
+                                <li><strong>Urban vs. Rural Divide:</strong> The liberated <em>Neue Frau</em> was largely an urban phenomenon in Berlin, Hamburg, and Frankfurt; small towns and farms remained deeply traditional.</li>
+                                <li><strong>Religious &amp; Right-Wing Hostility:</strong> Churches and nationalists condemned modern women as "Americanized," immoral, and responsible for Germany's falling birth rate.</li>
+                                <li><strong>Conservative Women's Groups:</strong> Even the moderate <em>Bund Deutscher Frauenvereine</em> (BDF) worried that nightlife and fashion distracted women from motherhood.</li>
+                            </ul>
+                        </div>
+                        <div class="sphere-caveat-box">
+                            <strong>Key Synthesis Point</strong>
+                            The <em>Neue Frau</em> became the defining symbol of Weimar modernity—celebrated in glossy magazines like <em>Die Dame</em> yet fiercely attacked by traditionalists.
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Illustrated Spotlight & Primary Source Voices -->
+                <div class="women-split-grid">
+                    <div class="neue-frau-illustration">
+                        <svg viewBox="0 0 240 220" width="100%" height="auto" role="img" aria-label="Bauhaus editorial illustration of Die Neue Frau with Bubikopf bobbed hair and 1920s geometric attire">
+                            <!-- Bauhaus Geometric Backdrop -->
+                            <rect width="240" height="220" fill="#EFE7D6"/>
+                            <circle cx="72" cy="70" r="48" fill="#B83A2D" fill-opacity="0.88"/>
+                            <rect x="148" y="22" width="70" height="176" fill="#D49B2A" fill-opacity="0.85"/>
+                            <polygon points="0,220 96,130 0,130" fill="#1E6B7B" fill-opacity="0.88"/>
+                            <line x1="0" y1="168" x2="240" y2="168" stroke="#1A1A1A" stroke-width="1.5"/>
+
+                            <!-- Stylized 1920s Neue Frau Silhouette & Portrait -->
+                            <path d="M56 220 C62 174, 86 158, 120 158 C154 158, 178 174, 184 220 Z" fill="#1A1A1A"/>
+                            <!-- Modernist V-neck collar & geometric brooch -->
+                            <polygon points="98,158 120,196 142,158" fill="#FAF7F2"/>
+                            <circle cx="120" cy="182" r="5" fill="#B83A2D"/>
+                            <!-- Neck & Head -->
+                            <rect x="110" y="132" width="20" height="28" rx="4" fill="#F0D2B2" stroke="#1A1A1A" stroke-width="2"/>
+                            <path d="M90 92 C90 62, 150 62, 150 92 C150 120, 136 138, 120 138 C104 138, 90 120, 90 92 Z" fill="#F6DEC2" stroke="#1A1A1A" stroke-width="2.3"/>
+                            <!-- Iconic 1920s Bubikopf (Sleek Bobbed Hair) -->
+                            <path d="M84 96 C82 58, 104 48, 120 48 C136 48, 158 58, 156 96 L154 118 L145 114 L146 82 C134 76, 106 76, 94 82 L95 114 L86 118 Z" fill="#1A1A1A"/>
+                            <!-- Cloche Hat Band Accent -->
+                            <path d="M87 68 Q120 60 153 68" fill="none" stroke="#D49B2A" stroke-width="4"/>
+                            <!-- Facial Features -->
+                            <path d="M100 92 Q107 89 114 92" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+                            <path d="M126 92 Q133 89 140 92" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+                            <circle cx="107" cy="97" r="2.3" fill="#1A1A1A"/>
+                            <circle cx="133" cy="97" r="2.3" fill="#1A1A1A"/>
+                            <path d="M120 97 L118 110 L122 111" fill="none" stroke="#1A1A1A" stroke-width="1.8" stroke-linecap="round"/>
+                            <path d="M112 122 Q120 126 128 122" fill="none" stroke="#B83A2D" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+
+                    <div class="voices-stack">
+                        <div class="voice-card">
+                            <div class="voice-tag">Progressive View &bull; The "New Woman" Ideal</div>
+                            <p class="voice-quote">
+                                "The New Woman refuses to live exclusively for husband and household. She claims her right to paid work, intellectual life, sport, and independent citizenship."
+                            </p>
+                            <cite class="voice-cite">— Elsa Herrmann, So ist die neue Frau (1929)</cite>
+                        </div>
+
+                        <div class="voice-card backlash">
+                            <div class="voice-tag">Conservative Backlash &bull; Traditionalist Critique</div>
+                            <p class="voice-quote">
+                                "In the big cities, painted, short-haired women smoke in cafés and abandon maternal duty—undermining the moral strength and birth rate of the German family."
+                            </p>
+                            <cite class="voice-cite">— German Nationalist People's Party (DNVP) Women's Committee Pamphlet (1927)</cite>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             4. PILLAR 3: CULTURAL EXPERIMENTATION & INNOVATION
+             ================================================================== -->
+        <section id="pillar-culture" class="section-block" aria-labelledby="culture-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="tr"></span>
+                        <span class="sq"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Pillar III &bull; Avant-Garde Arts, Architecture &amp; Screen</span>
+                    </div>
+                    <h2 id="culture-heading" class="section-title">3. Cultural Experimentation &amp; Innovation</h2>
+                    <p class="section-subtitle">Freed from imperial censorship, Weimar artists, architects, and filmmakers revolutionized modern culture. Filter by art form and click any profile to inspect key works.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- Category Filter Bar -->
+                <div class="culture-filter-bar" role="group" aria-label="Filter cultural movements">
+                    <button class="cult-filter-btn active" data-cult="all">All Cultural Movements (6)</button>
+                    <button class="cult-filter-btn" data-cult="art">Art &amp; Neue Sachlichkeit</button>
+                    <button class="cult-filter-btn" data-cult="bauhaus">Bauhaus Architecture &amp; Design</button>
+                    <button class="cult-filter-btn" data-cult="cinema">Weimar Cinema &amp; Expressionism</button>
+                    <button class="cult-filter-btn" data-cult="stage">Cabaret, Theatre &amp; Literature</button>
+                </div>
+
+                <!-- Cultural Figures & Movements Grid -->
+                <div class="culture-cards-grid" id="culture-cards-grid">
+                    <!-- 1. Otto Dix (Neue Sachlichkeit) -->
+                    <article class="culture-card" data-cult-cat="art" tabindex="0">
+                        <div class="cult-art-banner" aria-hidden="true">
+                            <svg viewBox="0 0 320 110" width="100%" height="auto">
+                                <rect width="320" height="110" fill="#2A2421"/>
+                                <polygon points="0,110 110,20 210,110" fill="#B83A2D" fill-opacity="0.85"/>
+                                <polygon points="150,110 245,15 320,110" fill="#D49B2A" fill-opacity="0.8"/>
+                                <circle cx="95" cy="48" r="18" fill="none" stroke="#FAF7F2" stroke-width="2.5"/>
+                                <line x1="40" y1="88" x2="280" y2="34" stroke="#FAF7F2" stroke-width="1.5" stroke-dasharray="5 4"/>
+                                <text x="16" y="24" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#FAF7F2">NEUE SACHLICHKEIT &bull; 1920–28</text>
+                            </svg>
+                        </div>
+                        <div class="cult-card-body">
+                            <div class="cult-movement-tag">Art &bull; New Objectivity</div>
+                            <h3 class="cult-figure-name">Otto Dix</h3>
+                            <div class="cult-work-title">Metropolis Triptych (1928) &amp; The Skat Players (1920)</div>
+                            <p class="cult-summary">
+                                A WWI trench veteran who rejected romanticism to paint unflinching, gritty social realism—exposing the physical trauma of war veterans beside the decadent nightlife of wealthy Berliners.
+                            </p>
+                            <div class="cult-expand-area">
+                                <div class="cult-detail-heading">Significance in Weimar Culture</div>
+                                <p class="cult-detail-copy">
+                                    In his famous 1928 triptych <em>Großstadt</em> (<em>Metropolis</em>), Dix contrasted glamorous jazz-club dancers in the center panel with legless, medal-wearing WWI veterans begging in the street outside—forcing society to confront its moral hypocrisy.
+                                </p>
+                                <div class="cult-backlash-note">
+                                    <strong>Right-Wing Reaction:</strong> Nationalists and Nazis condemned Dix's anti-war paintings as "unpatriotic" and later displayed them in the 1937 <em>Degenerate Art</em> exhibition.
+                                </div>
+                            </div>
+                            <div class="cult-footer-bar">
+                                <span class="cult-toggle-lbl">Inspect Artwork &amp; Impact</span>
+                                <span class="cult-toggle-icon">+</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 2. Paul Klee (Art & Bauhaus Master) -->
+                    <article class="culture-card" data-cult-cat="art" tabindex="0">
+                        <div class="cult-art-banner" aria-hidden="true">
+                            <svg viewBox="0 0 320 110" width="100%" height="auto">
+                                <rect width="320" height="110" fill="#EFE7D6"/>
+                                <rect x="24" y="22" width="44" height="44" fill="#D49B2A"/>
+                                <rect x="74" y="22" width="44" height="44" fill="#B83A2D"/>
+                                <rect x="124" y="22" width="44" height="44" fill="#1E6B7B"/>
+                                <rect x="174" y="22" width="44" height="44" fill="#236B48"/>
+                                <circle cx="262" cy="56" r="28" fill="#D49B2A" stroke="#1A1A1A" stroke-width="2"/>
+                                <path d="M24 84 Q120 68 218 88" fill="none" stroke="#1A1A1A" stroke-width="2.5"/>
+                                <text x="24" y="15" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#1A1A1A">ABSTRACT COLOR THEORY &bull; BAUHAUS</text>
+                            </svg>
+                        </div>
+                        <div class="cult-card-body">
+                            <div class="cult-movement-tag">Art &bull; Abstract Expressionism</div>
+                            <h3 class="cult-figure-name">Paul Klee</h3>
+                            <div class="cult-work-title">Twittering Machine (1922) &amp; Bauhaus Pedagogical Sketchbook (1925)</div>
+                            <p class="cult-summary">
+                                Teaching alongside Wassily Kandinsky at the Bauhaus, Klee blended abstract geometric grids, luminous color theory, musical rhythm, and childlike poetic symbolism.
+                            </p>
+                            <div class="cult-expand-area">
+                                <div class="cult-detail-heading">Significance in Weimar Culture</div>
+                                <p class="cult-detail-copy">
+                                    Klee famously stated that "art does not reproduce the visible; rather, it makes visible." His experimental watercolors and teaching notebooks on line, form, and color harmony trained a generation of modernist painters and graphic designers.
+                                </p>
+                                <div class="cult-backlash-note">
+                                    <strong>Right-Wing Reaction:</strong> Dismissed by traditional academic painters and Nazi ideologues as "childish scribbling" and "Cultural Bolshevism."
+                                </div>
+                            </div>
+                            <div class="cult-footer-bar">
+                                <span class="cult-toggle-lbl">Inspect Artwork &amp; Impact</span>
+                                <span class="cult-toggle-icon">+</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 3. Walter Gropius & The Bauhaus (Architecture & Design) -->
+                    <article class="culture-card" data-cult-cat="bauhaus" tabindex="0">
+                        <div class="cult-art-banner" aria-hidden="true">
+                            <svg viewBox="0 0 320 110" width="100%" height="auto">
+                                <rect width="320" height="110" fill="#FAF7F2"/>
+                                <!-- Bauhaus Dessau Curtain Wall Grid -->
+                                <rect x="28" y="24" width="150" height="72" fill="#1E6B7B" fill-opacity="0.2" stroke="#1A1A1A" stroke-width="2"/>
+                                <line x1="28" y1="48" x2="178" y2="48" stroke="#1A1A1A" stroke-width="1.5"/>
+                                <line x1="28" y1="72" x2="178" y2="72" stroke="#1A1A1A" stroke-width="1.5"/>
+                                <line x1="78" y1="24" x2="78" y2="96" stroke="#1A1A1A" stroke-width="1.5"/>
+                                <line x1="128" y1="24" x2="128" y2="96" stroke="#1A1A1A" stroke-width="1.5"/>
+                                <rect x="196" y="24" width="96" height="72" fill="#1A1A1A"/>
+                                <text x="244" y="56" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800" fill="#D49B2A">BAUHAUS</text>
+                                <text x="244" y="72" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#FAF7F2">DESSAU 1925</text>
+                            </svg>
+                        </div>
+                        <div class="cult-card-body">
+                            <div class="cult-movement-tag">Architecture &amp; Design &bull; Modernism</div>
+                            <h3 class="cult-figure-name">Walter Gropius &amp; The Bauhaus</h3>
+                            <div class="cult-work-title">Bauhaus Dessau Building (1925–26) &amp; Marcel Breuer Chairs</div>
+                            <p class="cult-summary">
+                                Founded in Weimar (1919) and relocated to Dessau in 1925, the Bauhaus design school united fine art with industrial mass production under the motto "Form Follows Function."
+                            </p>
+                            <div class="cult-expand-area">
+                                <div class="cult-detail-heading">Significance in Weimar Culture</div>
+                                <p class="cult-detail-copy">
+                                    Rejecting ornate imperial decoration, Gropius pioneered glass curtain walls, flat roofs, and clean geometric lines. Bauhaus workshops created iconic tubular-steel furniture (Marcel Breuer's Wassily Chair), geometric typography, and functional household goods still copied worldwide today.
+                                </p>
+                                <div class="cult-backlash-note">
+                                    <strong>Right-Wing Reaction:</strong> Conservative politicians forced the school out of Weimar in 1925, and the Nazis shut it down permanently in 1933.
+                                </div>
+                            </div>
+                            <div class="cult-footer-bar">
+                                <span class="cult-toggle-lbl">Inspect Design &amp; Impact</span>
+                                <span class="cult-toggle-icon">+</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 4. Fritz Lang & Weimar Cinema (Expressionism) -->
+                    <article class="culture-card" data-cult-cat="cinema" tabindex="0">
+                        <div class="cult-art-banner" aria-hidden="true">
+                            <svg viewBox="0 0 320 110" width="100%" height="auto">
+                                <rect width="320" height="110" fill="#1A1A1A"/>
+                                <!-- Expressionist Diagonal Searchlights & Skyscrapers -->
+                                <polygon points="30,110 130,0 165,0 75,110" fill="#D49B2A" fill-opacity="0.25"/>
+                                <polygon points="290,110 190,0 155,0 245,110" fill="#1E6B7B" fill-opacity="0.35"/>
+                                <rect x="115" y="28" width="24" height="82" fill="#564F46"/>
+                                <rect x="145" y="14" width="30" height="96" fill="#FAF7F2" fill-opacity="0.88"/>
+                                <rect x="181" y="36" width="24" height="74" fill="#564F46"/>
+                                <text x="16" y="22" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#D49B2A">UFA STUDIOS &bull; METROPOLIS (1927)</text>
+                            </svg>
+                        </div>
+                        <div class="cult-card-body">
+                            <div class="cult-movement-tag">Cinema &bull; German Expressionism</div>
+                            <h3 class="cult-figure-name">Fritz Lang &amp; UFA Cinema</h3>
+                            <div class="cult-work-title">Metropolis (1927) &amp; The Cabinet of Dr. Caligari (1920)</div>
+                            <p class="cult-summary">
+                                Germany's UFA studios in Babelsberg became Hollywood's greatest rival, pioneering Expressionist lighting, psychological thrillers, and monumental sci-fi special effects.
+                            </p>
+                            <div class="cult-expand-area">
+                                <div class="cult-detail-heading">Significance in Weimar Culture</div>
+                                <p class="cult-detail-copy">
+                                    Building on Robert Wiene's jagged, shadowy <em>Dr. Caligari</em> (1920) and F.W. Murnau's <em>Nosferatu</em> (1922), Fritz Lang's <em>Metropolis</em> (1927) was the most expensive film of its era—depicting a futuristic city divided between wealthy rulers above and exploited machine workers below.
+                                </p>
+                                <div class="cult-backlash-note">
+                                    <strong>Political Context:</strong> In 1927, nationalist media magnate Alfred Hugenberg bought UFA Studios, gradually steering German cinema toward conservative themes.
+                                </div>
+                            </div>
+                            <div class="cult-footer-bar">
+                                <span class="cult-toggle-lbl">Inspect Film &amp; Impact</span>
+                                <span class="cult-toggle-icon">+</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 5. Marlene Dietrich (Stage, Cabaret & Screen Icon) -->
+                    <article class="culture-card" data-cult-cat="cinema" tabindex="0">
+                        <div class="cult-art-banner" aria-hidden="true">
+                            <svg viewBox="0 0 320 110" width="100%" height="auto">
+                                <rect width="320" height="110" fill="#231D24"/>
+                                <circle cx="245" cy="55" r="42" fill="#B83A2D" fill-opacity="0.85"/>
+                                <circle cx="245" cy="55" r="24" fill="#D49B2A" fill-opacity="0.9"/>
+                                <!-- Spotlight Cone -->
+                                <polygon points="0,110 245,55 0,10" fill="#FAF7F2" fill-opacity="0.12"/>
+                                <text x="16" y="42" font-family="Playfair Display, serif" font-style="italic" font-size="16" font-weight="700" fill="#FAF7F2">"Falling in Love Again..."</text>
+                                <text x="16" y="64" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#D49B2A">CABARET &amp; THE BLUE ANGEL</text>
+                            </svg>
+                        </div>
+                        <div class="cult-card-body">
+                            <div class="cult-movement-tag">Cinema &amp; Cabaret &bull; Modern Glamour</div>
+                            <h3 class="cult-figure-name">Marlene Dietrich</h3>
+                            <div class="cult-work-title">Berlin Revues (1924–29) &amp; The Blue Angel (1930)</div>
+                            <p class="cult-summary">
+                                Rising through Berlin's daring musical revues and silent films in the late 1920s, Dietrich became the global icon of Weimar glamour, sexual freedom, and androgynous style.
+                            </p>
+                            <div class="cult-expand-area">
+                                <div class="cult-detail-heading">Significance in Weimar Culture</div>
+                                <p class="cult-detail-copy">
+                                    Famous for wearing men's top hats and tuxedos onstage and starring as cabaret singer Lola-Lola in Josef von Sternberg's <em>The Blue Angel</em> (<em>Der Blaue Engel</em>, filmed in 1929), Dietrich embodied Berlin's rejection of traditional Victorian morality before emigrating to Hollywood and opposing the Nazi regime.
+                                </p>
+                                <div class="cult-backlash-note">
+                                    <strong>Right-Wing Reaction:</strong> Conservative moral leagues denounced Berlin's cabaret and film culture as symbols of "moral decay" and decadence.
+                                </div>
+                            </div>
+                            <div class="cult-footer-bar">
+                                <span class="cult-toggle-lbl">Inspect Career &amp; Impact</span>
+                                <span class="cult-toggle-icon">+</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 6. Bertolt Brecht & Erich Maria Remarque (Theatre & Literature) -->
+                    <article class="culture-card" data-cult-cat="stage" tabindex="0">
+                        <div class="cult-art-banner" aria-hidden="true">
+                            <svg viewBox="0 0 320 110" width="100%" height="auto">
+                                <rect width="320" height="110" fill="#EAE2D3"/>
+                                <rect x="18" y="18" width="128" height="74" rx="4" fill="#B83A2D" stroke="#1A1A1A" stroke-width="1.8"/>
+                                <text x="82" y="50" text-anchor="middle" font-family="Playfair Display, serif" font-weight="900" font-size="13" fill="#FAF7F2">DIE DREIGROSCHEN-</text>
+                                <text x="82" y="67" text-anchor="middle" font-family="Playfair Display, serif" font-weight="900" font-size="13" fill="#FAF7F2">OPER (1928)</text>
+                                <rect x="164" y="18" width="138" height="74" rx="4" fill="#FAF7F2" stroke="#1A1A1A" stroke-width="1.8"/>
+                                <text x="233" y="48" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="800" font-size="10" fill="#1A1A1A">IM WESTEN</text>
+                                <text x="233" y="63" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="800" font-size="10" fill="#1A1A1A">NICHTS NEUES</text>
+                                <text x="233" y="79" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#564F46">REMARQUE (1929)</text>
+                            </svg>
+                        </div>
+                        <div class="cult-card-body">
+                            <div class="cult-movement-tag">Theatre &amp; Literature &bull; Social Critique</div>
+                            <h3 class="cult-figure-name">Bertolt Brecht &amp; E.M. Remarque</h3>
+                            <div class="cult-work-title">The Threepenny Opera (1928) &amp; All Quiet on the Western Front (1929)</div>
+                            <p class="cult-summary">
+                                Playwright Bertolt Brecht and composer Kurt Weill revolutionized theatre with biting anti-capitalist satire, while Erich Maria Remarque's anti-war novel became an international sensation.
+                            </p>
+                            <div class="cult-expand-area">
+                                <div class="cult-detail-heading">Significance in Weimar Culture</div>
+                                <p class="cult-detail-copy">
+                                    Brecht's "Epic Theatre" broke the fourth wall to make audiences think critically about class and corruption. Meanwhile, Remarque's <em>All Quiet on the Western Front</em> (1929) sold 1.5 million copies in its first year, shattering nationalist myths of heroic trench warfare.
+                                </p>
+                                <div class="cult-backlash-note">
+                                    <strong>Right-Wing Reaction:</strong> SA stormtroopers disrupted screenings of the 1930 film adaptation with stink bombs and white mice, and both authors' books were burned in May 1933.
+                                </div>
+                            </div>
+                            <div class="cult-footer-bar">
+                                <span class="cult-toggle-lbl">Inspect Works &amp; Impact</span>
+                                <span class="cult-toggle-icon">+</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             5. INTERACTIVE TIMELINE & EXAM SYNTHESIS BAR (1924–1929)
+             ================================================================== -->
+        <section id="timeline-synthesis" class="section-block" aria-labelledby="timeline-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Chronology &amp; GCSE Exam Evaluation</span>
+                    </div>
+                    <h2 id="timeline-heading" class="section-title">Social &amp; Cultural Timeline (1924–1929) &amp; Historian's Verdict</h2>
+                    <p class="section-subtitle">Step through the key social and cultural milestones from 1924 to 1929, then compare arguments for whether this era was a true 'Golden Age' or a deeply divided society.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- Interactive 6-Year Milestone Buttons -->
+                <div class="tl-steps-grid" role="tablist" aria-label="Social and Cultural Milestones 1924 to 1929">
+                    <button class="tl-step-btn active" data-tl="0" role="tab" aria-selected="true">
+                        <span class="tl-step-yr">1924</span>
+                        <span class="tl-step-lbl">Dawes Loans &amp; Wage Recovery</span>
+                    </button>
+                    <button class="tl-step-btn" data-tl="1" role="tab" aria-selected="false">
+                        <span class="tl-step-yr">1925</span>
+                        <span class="tl-step-lbl">Rent Tax &amp; Bauhaus Dessau</span>
+                    </button>
+                    <button class="tl-step-btn" data-tl="2" role="tab" aria-selected="false">
+                        <span class="tl-step-yr">1926</span>
+                        <span class="tl-step-lbl">Horseshoe Estate &amp; Cabaret</span>
+                    </button>
+                    <button class="tl-step-btn" data-tl="3" role="tab" aria-selected="false">
+                        <span class="tl-step-yr">1927</span>
+                        <span class="tl-step-lbl">Job Insurance &amp; Metropolis</span>
+                    </button>
+                    <button class="tl-step-btn" data-tl="4" role="tab" aria-selected="false">
+                        <span class="tl-step-yr">1928</span>
+                        <span class="tl-step-lbl">Peak Wages &amp; Threepenny Opera</span>
+                    </button>
+                    <button class="tl-step-btn" data-tl="5" role="tab" aria-selected="false">
+                        <span class="tl-step-yr">1929</span>
+                        <span class="tl-step-lbl">All Quiet &amp; Crash Threat</span>
+                    </button>
+                </div>
+
+                <!-- Selected Milestone Detail View -->
+                <div class="tl-detail-grid" id="tl-detail-view">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Historian's Verdict: Golden Age or Divided Society? -->
+                <div class="verdict-box">
+                    <div class="verdict-header">
+                        <div>
+                            <span style="font-family:var(--font-mono);font-size:0.7rem;font-weight:800;text-transform:uppercase;color:var(--weimar-crimson);">GCSE Exam Synthesis &bull; 12-Mark &amp; 16-Mark Evaluation</span>
+                            <h3 style="font-family:var(--font-serif);font-size:1.35rem;font-weight:900;margin-top:0.15rem;">
+                                Historian's Verdict: A True "Golden Age" or a Divided Society?
+                            </h3>
+                        </div>
+                        <button id="highlight-verdict-btn" class="tab-btn active" style="flex:0 0 auto;border:1.5px solid var(--ink-black);">
+                            Compare Both Sides &bull; Balanced Judgement
+                        </button>
+                    </div>
+
+                    <div class="verdict-grid">
+                        <div class="verdict-col">
+                            <h4>Evidence of Genuine Progress ("Golden Years")</h4>
+                            <ul>
+                                <li><strong>Living Standards:</strong> Real wages rose ~25% (1925–28), working hours fell to ~46/week, over 2 million modern homes were built, and the 1927 Unemployment Insurance Act protected 16.4 million workers.</li>
+                                <li><strong>Women's Emancipation:</strong> Constitutional equality (Article 109), 112 female Reichstag deputies, booming white-collar jobs, and the liberated urban <em>Neue Frau</em>.</li>
+                                <li><strong>Cultural Brilliance:</strong> Worldwide leadership in modernist design (Bauhaus), Expressionist cinema (<em>Metropolis</em>), art (Dix, Klee), and theatre (Brecht).</li>
+                            </ul>
+                        </div>
+
+                        <div class="verdict-col divided">
+                            <h4>Evidence of Limits &amp; Division ("Dancing on a Volcano")</h4>
+                            <ul>
+                                <li><strong>Economic Fragility:</strong> Prosperity relied on short-term US Dawes Plan loans; unemployment still hit 1.8 million in 1928–29 while farmers and the <em>Mittelstand</em> suffered.</li>
+                                <li><strong>Uneven Gender Gains:</strong> Women still earned 33% less than men, held zero cabinet posts, and faced traditional backlash outside major cities.</li>
+                                <li><strong>Cultural Polarization:</strong> Conservative elites, churches, and the Nazis condemned Weimar modernism as "Cultural Bolshevism," deepening political hatred.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="editorial-footer">
+        <div class="container footer-flex">
+            <div>
+                <div style="font-family:var(--font-serif);font-weight:900;font-size:1.12rem;color:#FAF7F2;">
+                    Changes in Weimar Society, 1924–1929 &bull; Interactive Study Broadsheet
+                </div>
+                <div style="font-size:0.8rem;color:#B5AC9E;margin-top:0.2rem;">
+                    Aligned with GCSE History (Weimar &amp; Nazi Germany, 1918–1939) &bull; Archival &amp; Statistical Synthesis
+                </div>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.73rem;color:var(--weimar-gold);">
+                BAUHAUS &bull; NEUE FRAU &bull; SOZIALSTAAT
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* ======================================================================
+           1. PILLAR 1: LIVING STANDARDS TABS & SVG BAR CHART INTERACTION
+           ====================================================================== */
+        const livingMetricNotes = {
+            wages: "<strong>Exam Takeaway — Real Wage Index:</strong> Between 1924 and 1928, real hourly wages climbed from 87 to 107 (surpassing pre-WWI 1913 levels), demonstrating how Dawes Plan investment directly improved urban workers' purchasing power.",
+            housing: "<strong>Exam Takeaway — Public Housing Boom:</strong> Funded by the 1925 Rent Tax (<em>Hauszinssteuer</em>), annual housing construction nearly tripled from 106,000 dwellings in 1924 to 310,000 in 1928, cutting the post-war housing deficit by over 60%.",
+            hours: "<strong>Exam Takeaway — Shorter Working Weeks:</strong> Average weekly working hours fell from 50.4 hours in 1924 to 46.0 hours by 1928, giving industrial workers more free time for sports, cinema, and adult education.",
+            welfare: "<strong>Exam Takeaway — 1927 Unemployment Insurance Act:</strong> Whereas no national unemployment insurance existed in 1924, the July 1927 AVAVG law covered 16.4 million workers through a 3% wage contribution."
+        };
+
+        function switchLivingTab(tabKey) {
+            document.querySelectorAll('.tab-btn[data-living]').forEach(btn => {
+                const active = btn.getAttribute('data-living') === tabKey;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            document.querySelectorAll('.living-tab-panel').forEach(panel => {
+                panel.classList.toggle('active', panel.id === `living-panel-${tabKey}`);
+            });
+
+            if (livingMetricNotes[tabKey]) {
+                document.getElementById('living-chart-note').innerHTML = livingMetricNotes[tabKey];
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.tab-btn[data-living]').forEach(btn => {
+            btn.addEventListener('click', () => switchLivingTab(btn.getAttribute('data-living')));
+        });
+
+        document.querySelectorAll('.chart-bar-group').forEach(group => {
+            const selectBar = () => {
+                const metric = group.getAttribute('data-metric');
+                document.getElementById('living-chart-note').innerHTML = livingMetricNotes[metric];
+                notifyIframeHeight();
+            };
+            group.addEventListener('click', selectBar);
+            group.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    selectBar();
+                }
+            });
+        });
+
+        /* ======================================================================
+           2. PILLAR 2: GERMAN WOMEN ("PROGRESS VS. BACKLASH") TOGGLE
+           ====================================================================== */
+        document.querySelectorAll('.persp-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.persp-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const mode = btn.getAttribute('data-persp');
+                document.querySelectorAll('.sphere-list').forEach(list => {
+                    list.style.display = list.getAttribute('data-mode') === mode ? 'flex' : 'none';
+                });
+                notifyIframeHeight();
+            });
+        });
+
+        /* ======================================================================
+           3. PILLAR 3: CULTURAL EXPERIMENTATION FILTERING & EXPANDABLE CARDS
+           ====================================================================== */
+        document.querySelectorAll('.culture-card').forEach(card => {
+            const toggleCard = () => {
+                const expanded = card.classList.toggle('expanded');
+                card.querySelector('.cult-toggle-icon').textContent = expanded ? '−' : '+';
+                card.querySelector('.cult-toggle-lbl').textContent = expanded
+                    ? 'Collapse Details'
+                    : 'Inspect Artwork & Impact';
+                notifyIframeHeight();
+            };
+            card.addEventListener('click', toggleCard);
+            card.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    toggleCard();
+                }
+            });
+        });
+
+        document.querySelectorAll('.cult-filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.cult-filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const cat = btn.getAttribute('data-cult');
+                document.querySelectorAll('.culture-card').forEach(card => {
+                    const cardCat = card.getAttribute('data-cult-cat');
+                    card.style.display = (cat === 'all' || cat === cardCat) ? 'flex' : 'none';
+                });
+                notifyIframeHeight();
+            });
+        });
+
+        /* ======================================================================
+           4. INTERACTIVE TIMELINE (1924–1929)
+           ====================================================================== */
+        const socialTimeline = [
+            {
+                year: "1924",
+                pillar: "Pillar I • Standard of Living",
+                title: "1924: Currency Stability & Dawes Loans Spark Recovery",
+                desc: "With the Rentenmark and new Reichsmark ending hyperinflation, American Dawes Plan loans flow into German industry and municipalities. Factories rehire workers, real wages begin climbing from post-war lows, and urban consumer life revives.",
+                examLink: "Use 1924 as your starting benchmark: economic recovery under Stresemann provided the tax revenue and foreign credit needed for social reform."
+            },
+            {
+                year: "1925",
+                pillar: "Pillar I & III • Housing & Bauhaus",
+                title: "1925: The Rent Tax (Hauszinssteuer) & Bauhaus Moves to Dessau",
+                desc: "The government introduces the Rent Tax on landlords to finance public housing associations, launching mass construction of modern worker apartments. That same year, Walter Gropius relocates the Bauhaus school from conservative Weimar to Dessau, designing its iconic glass-and-steel campus.",
+                examLink: "Connects housing reform directly to cultural modernism: Bauhaus architects helped design functional, affordable public housing estates."
+            },
+            {
+                year: "1926",
+                pillar: "Pillar I & II • Urban Modernity",
+                title: "1926: Berlin's Horseshoe Estate & Rise of the 'Neue Frau'",
+                desc: "Over 100,000 new homes are built in 1926 alone, led by Bruno Taut's modernist Hufeisensiedlung (Horseshoe Estate) in Berlin. Meanwhile, millions of young women work in white-collar offices and department stores, embracing Bubikopf hairstyles and unchaperoned urban leisure.",
+                examLink: "Illustrates how improved housing and white-collar employment transformed daily life in major cities like Berlin."
+            },
+            {
+                year: "1927",
+                pillar: "Pillar I & III • Welfare & Cinema",
+                title: "1927: Unemployment Insurance Act & Fritz Lang's 'Metropolis'",
+                desc: "In July 1927, the Reichstag passes the landmark Unemployment Insurance Act (AVAVG), insuring 16.4 million workers via a 3% wage contribution. In cinemas, Fritz Lang's Expressionist masterpiece 'Metropolis' showcases UFA's global technological lead.",
+                examLink: "Strongest proof of Weimar's progressive welfare state—though the scheme's finances would soon be strained when unemployment rose."
+            },
+            {
+                year: "1928",
+                pillar: "Pillar I & III • Peak Prosperity & Satire",
+                title: "1928: +10% Real Wage Surge, 'The Threepenny Opera' & Dix's 'Metropolis'",
+                desc: "Real wages jump over 10% in 1928 alone, making German workers among Europe's best paid. Culturally, Bertolt Brecht's 'The Threepenny Opera' packs Berlin theatres while Otto Dix paints his 'Metropolis' triptych—even as rural Landvolk farmers protest falling food prices.",
+                examLink: "Shows the paradox of 1928: peak urban wages and cultural brilliance existed alongside rural agrarian distress."
+            },
+            {
+                year: "1929",
+                pillar: "All Pillars • Cultural Peak Meets Economic Crisis",
+                title: "1929: 'All Quiet on the Western Front' & The Wall Street Crash",
+                desc: "Erich Maria Remarque's anti-war novel 'All Quiet on the Western Front' becomes a global bestseller, and Marlene Dietrich films 'The Blue Angel' at UFA. Yet in October 1929, the Wall Street Crash halts US loans—threatening all social and cultural gains of the Golden Years.",
+                examLink: "Ideal conclusion for a 1924–29 essay: Weimar's social reforms and cultural boom were real, but rested on fragile foreign credit."
+            }
+        ];
+
+        function renderSocialTimeline(index) {
+            const item = socialTimeline[index];
+            document.querySelectorAll('.tl-step-btn').forEach((btn, i) => {
+                const active = i === index;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const container = document.getElementById('tl-detail-view');
+            container.innerHTML = `
+                <div>
+                    <span class="tl-pillar-badge">${item.pillar}</span>
+                    <h3 class="tl-event-title">${item.title}</h3>
+                    <p class="tl-event-desc">${item.desc}</p>
+                </div>
+                <aside class="tl-exam-card">
+                    <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--weimar-crimson);margin-bottom:0.35rem;">
+                        GCSE Exam Application (${item.year})
+                    </div>
+                    <p style="font-size:0.88rem;color:var(--ink-charcoal);line-height:1.5;">
+                        ${item.examLink}
+                    </p>
+                </aside>
+            `;
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.tl-step-btn').forEach(btn => {
+            btn.addEventListener('click', () => renderSocialTimeline(parseInt(btn.getAttribute('data-tl'), 10)));
+        });
+
+        /* ======================================================================
+           5. GOOGLE SITES IFRAME HEIGHT SAFEGUARD (ResizeObserver + postMessage)
+           ====================================================================== */
+        function notifyIframeHeight() {
+            try {
+                if (window.parent && window.parent !== window) {
+                    const height = Math.ceil(document.documentElement.scrollHeight);
+                    window.parent.postMessage({ type: 'setHeight', height: height }, '*');
+                }
+            } catch (e) {
+                // Silently ignore cross-origin parent restrictions
+            }
+        }
+
+        if (typeof ResizeObserver !== 'undefined') {
+            const ro = new ResizeObserver(() => notifyIframeHeight());
+            ro.observe(document.body);
+        }
+        window.addEventListener('load', notifyIframeHeight);
+
+        // Initialize Default Interactive States
+        renderSocialTimeline(0);
+    </script>
+</body>
+</html>

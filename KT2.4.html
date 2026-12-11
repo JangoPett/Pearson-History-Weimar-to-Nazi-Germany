@@ -1,0 +1,1847 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Hitler Became Chancellor, 1932–1933: Electoral Deadlock, Backstairs Intrigue &amp; Miscalculation</title>
+    <!-- Google Fonts: Playfair Display, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           1. ARCHIVAL 1920s BROADSHEET + BAUHAUS TOKENS & GOOGLE SITES SAFE FLOW
+           ========================================================================== */
+        :root {
+            --bg-parchment: #F4EFE6;
+            --bg-parchment-deep: #E8E0D2;
+            --bg-card: #FAF7F2;
+            --ink-black: #181715;
+            --ink-charcoal: #2D2A26;
+            --ink-muted: #57524A;
+            --ink-faint: #847B6F;
+            --rule-light: #CFC4B0;
+            --rule-heavy: #181715;
+
+            --accent-crimson: #9E2A2B;
+            --accent-crimson-soft: rgba(158, 42, 43, 0.11);
+            --accent-gold: #C88A2E;
+            --accent-gold-soft: rgba(200, 138, 46, 0.16);
+            --accent-blue: #1D4E6E;
+            --accent-blue-soft: rgba(29, 78, 110, 0.12);
+            --accent-forest: #2E5A44;
+            --accent-forest-soft: rgba(46, 90, 68, 0.12);
+
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+
+            --shadow-card: 0 4px 16px rgba(24, 23, 21, 0.06), 0 1px 3px rgba(24, 23, 21, 0.08);
+            --shadow-elevated: 0 12px 26px rgba(24, 23, 21, 0.14);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 14px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            height: auto;
+            min-height: 0;
+        }
+
+        body {
+            background-color: var(--bg-parchment);
+            color: var(--ink-black);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.62;
+            -webkit-font-smoothing: antialiased;
+            background-image: radial-gradient(rgba(24, 23, 21, 0.045) 1px, transparent 0);
+            background-size: 24px 24px;
+            display: flow-root;
+        }
+
+        /* Prevent Grid & Flex blowout inside constrained Google Sites iframes */
+        .hero-metrics-grid > *,
+        .elections-grid > *,
+        .elec-detail-grid > *,
+        .chart-split-grid > *,
+        .intrigue-split-grid > *,
+        .miscalc-grid > *,
+        .cabinet-bar > *,
+        .causal-grid > *,
+        .tl-nodes-grid > *,
+        .tl-detail-grid > * {
+            min-width: 0;
+        }
+
+        /* Top Weimar Tricolor & Bauhaus Accent Bar */
+        .masthead-ribbon {
+            display: flex;
+            width: 100%;
+            height: 9px;
+        }
+        .masthead-ribbon span:nth-child(1) { flex: 2; background: #181715; }
+        .masthead-ribbon span:nth-child(2) { flex: 2; background: #9E2A2B; }
+        .masthead-ribbon span:nth-child(3) { flex: 2; background: #C88A2E; }
+        .masthead-ribbon span:nth-child(4) { flex: 1; background: #1D4E6E; }
+
+        .container {
+            width: 100%;
+            max-width: 1150px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+            min-width: 0;
+        }
+
+        .section-block {
+            margin-top: 3.4rem;
+            position: relative;
+            clear: both;
+        }
+
+        .section-header {
+            border-top: 3px solid var(--ink-black);
+            border-bottom: 1.5px solid var(--rule-light);
+            padding: 1.2rem 0;
+            margin-bottom: 1.75rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 1rem;
+        }
+
+        .bauhaus-shapes {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 0.45rem;
+        }
+        .bauhaus-shapes .sq { width: 10px; height: 10px; background: var(--accent-crimson); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .ci { width: 10px; height: 10px; border-radius: 50%; background: var(--accent-blue); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .tr {
+            width: 0; height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-bottom: 10px solid var(--accent-gold);
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .kicker {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            margin-left: 4px;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(1.68rem, 3vw, 2.32rem);
+            font-weight: 900;
+            line-height: 1.13;
+            letter-spacing: -0.02em;
+            overflow-wrap: break-word;
+        }
+
+        .section-subtitle {
+            font-family: var(--font-serif);
+            font-style: italic;
+            color: var(--ink-muted);
+            font-size: 1.03rem;
+            margin-top: 0.35rem;
+            max-width: 78ch;
+        }
+
+        .panel-shell {
+            background: var(--bg-card);
+            border: 2px solid var(--ink-black);
+            border-radius: var(--radius-lg);
+            padding: 1.6rem;
+            box-shadow: var(--shadow-card);
+            height: auto;
+        }
+
+        .grade-badge {
+            display: inline-block;
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.22rem 0.55rem;
+            border-radius: 4px;
+            background: var(--accent-gold-soft);
+            color: #7D510E;
+            border: 1px solid rgba(200, 138, 46, 0.45);
+        }
+
+        /* ==========================================================================
+           2. BROADSHEET MASTHEAD & KEY METRICS STRIP
+           ========================================================================== */
+        .hero-masthead {
+            background: var(--bg-card);
+            border-bottom: 3px solid var(--ink-black);
+            padding: 1.9rem 0 2.6rem;
+            margin-bottom: 2.3rem;
+            display: flow-root;
+        }
+
+        .archival-dateline {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.6rem 1.2rem;
+            padding-bottom: 0.8rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--rule-light);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--ink-muted);
+        }
+
+        .hero-headline {
+            font-family: var(--font-serif);
+            font-size: clamp(2.05rem, 4.1vw, 3.45rem);
+            font-weight: 900;
+            line-height: 1.07;
+            letter-spacing: -0.025em;
+            margin: 0.4rem 0 0.9rem;
+            overflow-wrap: break-word;
+        }
+
+        .hero-headline .hl-crimson { color: var(--accent-crimson); }
+        .hero-headline .hl-gold { color: var(--accent-gold); font-style: italic; }
+
+        .hero-lead {
+            font-size: 1.02rem;
+            color: var(--ink-charcoal);
+            max-width: 82ch;
+            margin-bottom: 1.65rem;
+        }
+
+        .hero-metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.65rem;
+        }
+
+        .metric-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 5px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            box-shadow: var(--shadow-card);
+        }
+
+        .metric-card.gold { border-top-color: var(--accent-gold); }
+        .metric-card.crimson { border-top-color: var(--accent-crimson); }
+        .metric-card.forest { border-top-color: var(--accent-forest); }
+
+        .metric-tag {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+            letter-spacing: 0.05em;
+        }
+
+        .metric-val {
+            font-family: var(--font-serif);
+            font-size: 1.46rem;
+            font-weight: 900;
+            color: var(--ink-black);
+            line-height: 1.15;
+            margin: 0.22rem 0;
+        }
+
+        .metric-desc {
+            font-size: 0.81rem;
+            color: var(--ink-muted);
+            line-height: 1.4;
+        }
+
+        .jump-pills-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .jump-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background: var(--bg-parchment-deep);
+            color: var(--ink-black);
+            border: 1.5px solid var(--ink-black);
+            border-radius: 999px;
+            padding: 0.45rem 0.9rem;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .jump-pill:hover {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            transform: translateY(-1px);
+        }
+
+        /* ==========================================================================
+           3. PART I: THE 1932 ELECTORAL ROLLERCOASTER & DEMOCRATIC PARALYSIS
+           ========================================================================== */
+        .elections-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.9rem;
+            margin-bottom: 1.4rem;
+        }
+
+        .elec-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 5px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1rem;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .elec-card:nth-child(2) { border-top-color: var(--accent-crimson); }
+        .elec-card:nth-child(3) { border-top-color: var(--accent-gold); }
+        .elec-card:nth-child(4) { border-top-color: var(--accent-forest); }
+
+        .elec-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .elec-card.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+        }
+
+        .elec-date {
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            margin-bottom: 0.25rem;
+        }
+
+        .elec-card.active .elec-date {
+            color: var(--accent-gold);
+        }
+
+        .elec-title {
+            font-family: var(--font-serif);
+            font-size: 1.07rem;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 0.45rem;
+        }
+
+        .elec-snippet {
+            font-size: 0.83rem;
+            color: var(--ink-muted);
+            line-height: 1.42;
+        }
+
+        .elec-card.active .elec-snippet {
+            color: #DCD4C6;
+        }
+
+        .elec-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-left: 6px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1.35rem;
+            margin-bottom: 1.75rem;
+            align-items: start;
+        }
+
+        .stretch-callout {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-gold);
+            border-radius: 0 8px 8px 0;
+            padding: 0.9rem 1.05rem;
+            font-size: 0.86rem;
+            color: var(--ink-charcoal);
+            line-height: 1.52;
+        }
+
+        .source-blockquote {
+            margin-top: 0.75rem;
+            background: var(--bg-parchment-deep);
+            border-left: 4px solid var(--accent-crimson);
+            padding: 0.75rem 0.95rem;
+            border-radius: 0 6px 6px 0;
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 0.9rem;
+            color: var(--ink-black);
+        }
+
+        .source-blockquote cite {
+            display: block;
+            font-family: var(--font-mono);
+            font-style: normal;
+            font-size: 0.67rem;
+            font-weight: 700;
+            color: var(--ink-muted);
+            margin-top: 0.35rem;
+        }
+
+        /* Interactive Article 48 & Reichstag Deadlock SVG Chart */
+        .chart-split-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr);
+            gap: 1.4rem;
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.2rem;
+            align-items: start;
+        }
+
+        .chart-header-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.4rem;
+            margin-bottom: 0.6rem;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+        }
+
+        .svg-frame {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-radius: 8px;
+            padding: 0.4rem;
+            width: 100%;
+        }
+
+        .svg-frame svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .chart-yr-group {
+            cursor: pointer;
+        }
+
+        .chart-readout-card {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: 8px;
+            padding: 1.1rem;
+        }
+
+        /* ==========================================================================
+           4. PART II: 'BACKSTAIRS INTRIGUE' (MAY 1932 – JANUARY 1933)
+           ========================================================================== */
+        .intrigue-split-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.15fr);
+            gap: 1.5rem;
+            align-items: start;
+        }
+
+        .intrigue-stepper-bar {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.4rem;
+            margin-bottom: 1.15rem;
+        }
+
+        .intrigue-pill-btn {
+            background: var(--bg-parchment-deep);
+            border: 1.5px solid var(--rule-light);
+            border-radius: 7px;
+            padding: 0.55rem 0.4rem;
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+            font-weight: 800;
+            text-align: center;
+            cursor: pointer;
+            color: var(--ink-muted);
+            transition: all 0.2s ease;
+        }
+
+        .intrigue-pill-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            border-color: var(--ink-black);
+        }
+
+        .intrigue-content-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+        }
+
+        .step-nav-controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.75rem;
+            margin-top: 1.1rem;
+            padding-top: 0.85rem;
+            border-top: 1px dashed var(--rule-light);
+        }
+
+        .step-nav-btn {
+            background: var(--bg-card);
+            border: 1.5px solid var(--ink-black);
+            border-radius: 6px;
+            padding: 0.45rem 0.9rem;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            cursor: pointer;
+            color: var(--ink-black);
+            transition: all 0.2s ease;
+        }
+
+        .step-nav-btn:hover:not(:disabled) {
+            background: var(--ink-black);
+            color: var(--bg-card);
+        }
+
+        .step-nav-btn:disabled {
+            opacity: 0.42;
+            cursor: not-allowed;
+        }
+
+        .triangle-diagram-box {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.1rem;
+        }
+
+        .triangle-node {
+            cursor: pointer;
+        }
+
+        /* ==========================================================================
+           5. PART III: MISCALCULATIONS — WHY HINDENBURG & PAPEN APPOINTED HITLER
+           ========================================================================== */
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.35rem;
+        }
+
+        .filter-btn {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--rule-light);
+            border-radius: 999px;
+            padding: 0.48rem 0.95rem;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            cursor: pointer;
+            color: var(--ink-black);
+            transition: all 0.2s ease;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--ink-black);
+        }
+
+        .filter-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            border-color: var(--ink-black);
+        }
+
+        .miscalc-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .miscalc-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 6px solid var(--accent-gold);
+            border-radius: var(--radius-md);
+            padding: 1.2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: var(--shadow-card);
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .miscalc-card.hindenburg { border-top-color: var(--accent-blue); }
+        .miscalc-card.hitler { border-top-color: var(--accent-crimson); }
+
+        .miscalc-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .miscalc-tag {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: #8A5A00;
+            margin-bottom: 0.25rem;
+        }
+
+        .miscalc-card.hindenburg .miscalc-tag { color: var(--accent-blue); }
+        .miscalc-card.hitler .miscalc-tag { color: var(--accent-crimson); }
+
+        .miscalc-title {
+            font-family: var(--font-serif);
+            font-size: 1.2rem;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 0.55rem;
+        }
+
+        .bullet-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .bullet-list li {
+            font-size: 0.88rem;
+            color: var(--ink-charcoal);
+            padding-left: 1.15rem;
+            position: relative;
+            line-height: 1.48;
+        }
+
+        .bullet-list li::before {
+            content: "▪";
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: var(--accent-crimson);
+            font-weight: 900;
+        }
+
+        .miscalc-expand {
+            display: none;
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-forest);
+            border-radius: 0 6px 6px 0;
+            padding: 0.65rem 0.8rem;
+            font-size: 0.83rem;
+            color: var(--ink-charcoal);
+            margin-bottom: 0.7rem;
+        }
+
+        .miscalc-card.expanded .miscalc-expand {
+            display: block;
+        }
+
+        .miscalc-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 0.55rem;
+            border-top: 1px dashed var(--rule-light);
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: var(--accent-blue);
+            margin-top: auto;
+        }
+
+        /* 30 January 1933 Cabinet Composition Visual Bar */
+        .cabinet-box {
+            background: var(--bg-parchment-deep);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+        }
+
+        .cabinet-bar {
+            display: grid;
+            grid-template-columns: 3fr 9fr;
+            gap: 0.5rem;
+            margin: 0.8rem 0;
+        }
+
+        .cab-nazi {
+            background: var(--accent-crimson);
+            color: var(--bg-card);
+            border: 1.5px solid var(--ink-black);
+            border-radius: 7px;
+            padding: 0.75rem 0.9rem;
+        }
+
+        .cab-non-nazi {
+            background: var(--accent-blue);
+            color: var(--bg-card);
+            border: 1.5px solid var(--ink-black);
+            border-radius: 7px;
+            padding: 0.75rem 0.9rem;
+        }
+
+        /* ==========================================================================
+           6. PART IV: MULTI-CAUSAL SYNTHESIS & INTERACTIVE TIMELINE (1932–1933)
+           ========================================================================== */
+        .causal-filter-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .causal-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.15rem;
+            margin-bottom: 1.75rem;
+        }
+
+        .causal-col {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 6px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1.15rem;
+            transition: opacity 0.2s ease;
+        }
+
+        .causal-col.medium { border-top-color: var(--accent-gold); }
+        .causal-col.short { border-top-color: var(--accent-crimson); }
+
+        .causal-col.dimmed {
+            opacity: 0.45;
+        }
+
+        .causal-col h3 {
+            font-family: var(--font-serif);
+            font-size: 1.18rem;
+            font-weight: 900;
+            margin: 0.3rem 0 0.6rem;
+        }
+
+        .tl-nodes-grid {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 0.6rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .tl-node-btn {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--rule-light);
+            border-radius: var(--radius-md);
+            padding: 0.72rem 0.55rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .tl-node-btn:hover {
+            border-color: var(--ink-black);
+        }
+
+        .tl-node-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            border-color: var(--ink-black);
+            box-shadow: 0 4px 12px rgba(24, 23, 21, 0.2);
+        }
+
+        .tl-yr {
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            font-weight: 800;
+            color: var(--accent-crimson);
+            display: block;
+        }
+
+        .tl-node-btn.active .tl-yr {
+            color: var(--accent-gold);
+        }
+
+        .tl-lbl {
+            font-size: 0.74rem;
+            font-weight: 600;
+            line-height: 1.24;
+            margin-top: 0.22rem;
+            display: block;
+        }
+
+        .tl-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+        }
+
+        .gcse-exam-box {
+            background: var(--bg-card);
+            border: 1.5px solid var(--accent-forest);
+            border-left: 6px solid var(--accent-forest);
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.15rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* ==========================================================================
+           7. FOOTER & RESPONSIVE BREAKPOINTS (<=1024px & <=640px)
+           ========================================================================== */
+        .editorial-footer {
+            background: var(--ink-black);
+            color: var(--bg-parchment-deep);
+            border-top: 5px solid var(--accent-crimson);
+            margin-top: 3.8rem;
+            padding: 2rem 0;
+        }
+
+        .footer-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-metrics-grid,
+            .elections-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .elec-detail-grid,
+            .chart-split-grid,
+            .intrigue-split-grid,
+            .tl-detail-grid {
+                grid-template-columns: 1fr;
+            }
+            .miscalc-grid,
+            .causal-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-metrics-grid,
+            .elections-grid,
+            .miscalc-grid,
+            .causal-grid,
+            .cabinet-bar {
+                grid-template-columns: 1fr;
+            }
+            .intrigue-stepper-bar,
+            .tl-nodes-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Weimar Tricolor & Bauhaus Accent Bar -->
+    <div class="masthead-ribbon" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- ======================================================================
+         1. BROADSHEET MASTHEAD & KEY METRICS STRIP
+         ====================================================================== -->
+    <header class="hero-masthead" id="top">
+        <div class="container">
+            <div class="archival-dateline">
+                <span>ARCHIVAL DOSSIER // 1932–1933 &bull; WEIMAR &amp; NAZI GERMANY STUDY SERIES</span>
+                <span>EDEXCEL GCSE HISTORY PAPER 31 &bull; KEY TOPIC 2.4</span>
+                <span>BERLIN &bull; COLOGNE &bull; WILHELMSTRASSE</span>
+            </div>
+
+            <div class="bauhaus-shapes" aria-hidden="true">
+                <span class="sq"></span>
+                <span class="ci"></span>
+                <span class="tr"></span>
+                <span class="kicker">Key Topic 2.4 &bull; Electoral Deadlock, Article 48 &amp; Backstairs Intrigue</span>
+            </div>
+
+            <h1 class="hero-headline">
+                How <span class="hl-crimson">Hitler</span> Became Chancellor, 1932–1933:<br>
+                Electoral Deadlock, Backstairs Intrigue &amp; <span class="hl-gold">Miscalculation</span>
+            </h1>
+
+            <p class="hero-lead">
+                Hitler did not seize power in a violent coup, nor did he win an outright majority in a free election. Instead, between March 1932 and January 1933, a combination of <strong>electoral stalemate</strong>, the <strong>collapse of parliamentary democracy under Article 48 decrees</strong>, Hitler's stubborn "all-or-nothing" refusal of lesser office, and aristocratic <strong>"backstairs intrigue"</strong> led President Paul von Hindenburg and Franz von Papen to appoint Hitler Chancellor on <strong>30 January 1933</strong>—fatally believing they could box him in and control him.
+            </p>
+
+            <!-- Headline Key Metrics Strip -->
+            <div class="hero-metrics-grid" aria-label="Headline 1932 to 1933 Political Metrics">
+                <div class="metric-card">
+                    <div class="metric-tag">April 1932 Presidential Runoff</div>
+                    <div class="metric-val">36.8% (13.4m Votes)</div>
+                    <div class="metric-desc">Hitler loses to Hindenburg (53.0%), yet proves he is Germany's sole mass right-wing leader.</div>
+                </div>
+                <div class="metric-card crimson">
+                    <div class="metric-tag">July &rarr; Nov 1932 Reichstag</div>
+                    <div class="metric-val">230 &rarr; 196 Seats</div>
+                    <div class="metric-desc">NSDAP peaks at 37.3% in July, then loses 2 million votes and 34 seats in November 1932.</div>
+                </div>
+                <div class="metric-card gold">
+                    <div class="metric-tag">Parliamentary Paralysis</div>
+                    <div class="metric-val">3 Chancellors / 8 Mos</div>
+                    <div class="metric-desc">Brüning, von Papen, and von Schleicher all fail to command a Reichstag majority; 66 Article 48 decrees in 1932.</div>
+                </div>
+                <div class="metric-card forest">
+                    <div class="metric-tag">30 January 1933 Cabinet</div>
+                    <div class="metric-val">3 of 12 Seats</div>
+                    <div class="metric-desc">Hindenburg appoints Hitler Chancellor with just 3 Nazis in a 12-man conservative-dominated Cabinet.</div>
+                </div>
+            </div>
+
+            <!-- Quick Navigation Bar -->
+            <nav class="jump-pills-row" aria-label="Jump to Infographic Sections">
+                <a href="#part-1" class="jump-pill">Part I &bull; 1932 Elections &amp; Article 48</a>
+                <a href="#part-2" class="jump-pill">Part II &bull; 'Backstairs Intrigue'</a>
+                <a href="#part-3" class="jump-pill">Part III &bull; Elite Miscalculations</a>
+                <a href="#part-4" class="jump-pill">Part IV &bull; Short, Medium &amp; Long-Term Factors</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ==================================================================
+             2. PART I: THE 1932 ELECTORAL ROLLERCOASTER & DEMOCRATIC PARALYSIS
+             ================================================================== -->
+        <section id="part-1" class="section-block" aria-labelledby="part1-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part I &bull; Ballot-Box Stalemate &amp; Collapse of Parliamentary Rule</span>
+                    </div>
+                    <h2 id="part1-heading" class="section-title">Part I: The 1932 Electoral Rollercoaster &amp; Failure of Democratic Government</h2>
+                    <p class="section-subtitle">Click each of the four electoral and constitutional milestones below to explore why 1932 produced political deadlock rather than a stable democratic government.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- Interactive 4-Election Explorer -->
+                <div class="elections-grid" role="tablist" aria-label="1932 Elections and Article 48 Paralysis">
+                    <div class="elec-card active" data-elec="0" role="tab" tabindex="0" aria-selected="true">
+                        <div>
+                            <div class="elec-date">13 March &amp; 10 April 1932</div>
+                            <h3 class="elec-title">Presidential Elections</h3>
+                            <p class="elec-snippet">Hindenburg beats Hitler (53.0% to 36.8%), yet 'Hitler Over Germany' establishes Nazi mass reach.</p>
+                        </div>
+                    </div>
+
+                    <div class="elec-card" data-elec="1" role="tab" tabindex="0" aria-selected="false">
+                        <div>
+                            <div class="elec-date">31 July 1932</div>
+                            <h3 class="elec-title">July Reichstag Election</h3>
+                            <p class="elec-snippet">Amid street violence, NSDAP surges to 230 seats (37.3%)—yet Hindenburg refuses Hitler power.</p>
+                        </div>
+                    </div>
+
+                    <div class="elec-card" data-elec="2" role="tab" tabindex="0" aria-selected="false">
+                        <div>
+                            <div class="elec-date">6 November 1932</div>
+                            <h3 class="elec-title">November Reichstag Election</h3>
+                            <p class="elec-snippet">NSDAP drops to 196 seats (33.1%) and runs out of money, while the KPD rises to 100 seats.</p>
+                        </div>
+                    </div>
+
+                    <div class="elec-card" data-elec="3" role="tab" tabindex="0" aria-selected="false">
+                        <div>
+                            <div class="elec-date">1930 – 1932 Paralysis</div>
+                            <h3 class="elec-title">Failure of Democracy &amp; Article 48</h3>
+                            <p class="elec-snippet">Negative majorities paralyse the Reichstag; Chancellors rule by 66 emergency decrees in 1932.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Selected Election Detail Panel -->
+                <div class="elec-detail-grid" id="elec-detail-panel">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Interactive SVG Chart: NSDAP Seats vs Article 48 Decrees -->
+                <div class="chart-split-grid">
+                    <div>
+                        <div class="chart-header-bar">
+                            <span>Reichstag Deadlock: NSDAP Seats vs. Article 48 Decrees</span>
+                            <span style="color:var(--accent-crimson);">Click any column</span>
+                        </div>
+
+                        <div class="svg-frame">
+                            <svg id="deadlock-svg" viewBox="0 0 540 310" width="100%" height="auto" role="img" aria-label="Chart comparing Article 48 presidential emergency decrees from 1930 to 1932 with NSDAP Reichstag seats in July and November 1932">
+                                <rect width="540" height="310" fill="#FAF7F2"/>
+
+                                <!-- Gridlines -->
+                                <line x1="56" y1="42" x2="510" y2="42" stroke="#CFC4B0" stroke-dasharray="4 4"/>
+                                <line x1="56" y1="95" x2="510" y2="95" stroke="#CFC4B0" stroke-dasharray="4 4"/>
+                                <line x1="56" y1="148" x2="510" y2="148" stroke="#CFC4B0" stroke-dasharray="4 4"/>
+                                <line x1="56" y1="201" x2="510" y2="201" stroke="#CFC4B0" stroke-dasharray="4 4"/>
+                                <line x1="56" y1="254" x2="510" y2="254" stroke="#181715" stroke-width="2"/>
+                                <line x1="56" y1="34" x2="56" y2="254" stroke="#181715" stroke-width="2"/>
+
+                                <!-- Left Y-Axis: Article 48 Decrees (0 to 80) -->
+                                <text x="48" y="46" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#1D4E6E">80</text>
+                                <text x="48" y="99" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#1D4E6E">60</text>
+                                <text x="48" y="152" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#1D4E6E">40</text>
+                                <text x="48" y="205" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#1D4E6E">20</text>
+                                <text x="48" y="257" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#1D4E6E">0</text>
+
+                                <!-- Legend -->
+                                <rect x="70" y="12" width="12" height="12" rx="2" fill="#1D4E6E"/>
+                                <text x="87" y="22" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#181715">Article 48 Decrees/Yr</text>
+
+                                <rect x="255" y="12" width="12" height="12" rx="2" fill="#9E2A2B"/>
+                                <text x="272" y="22" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#181715">NSDAP Seats (Scaled)</text>
+
+                                <!-- Col 1: 1930 (5 Decrees; 107 NSDAP Seats) -->
+                                <g class="chart-yr-group" data-cyr="0" tabindex="0" role="button" aria-label="1930: 5 Article 48 decrees and 107 NSDAP seats">
+                                    <rect x="74" y="38" width="118" height="216" rx="6" fill="transparent"/>
+                                    <rect x="86" y="240" width="38" height="14" rx="2" fill="#1D4E6E" stroke="#181715" stroke-width="1.2"/>
+                                    <text x="105" y="234" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800" fill="#1D4E6E">5</text>
+                                    <rect x="132" y="166" width="38" height="88" rx="2" fill="#9E2A2B" stroke="#181715" stroke-width="1.2"/>
+                                    <text x="151" y="160" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800" fill="#9E2A2B">107</text>
+                                    <text x="133" y="272" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#181715">1930 (Sept)</text>
+                                    <text x="133" y="285" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">Brüning Begins</text>
+                                </g>
+
+                                <!-- Col 2: 1931 (44 Decrees; 107 NSDAP Seats) -->
+                                <g class="chart-yr-group" data-cyr="1" tabindex="0" role="button" aria-label="1931: 44 Article 48 decrees and 107 NSDAP seats">
+                                    <rect x="212" y="38" width="118" height="216" rx="6" fill="transparent"/>
+                                    <rect x="224" y="137" width="38" height="117" rx="2" fill="#1D4E6E" stroke="#181715" stroke-width="1.2"/>
+                                    <text x="243" y="131" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800" fill="#1D4E6E">44</text>
+                                    <rect x="270" y="166" width="38" height="88" rx="2" fill="#9E2A2B" stroke="#181715" stroke-width="1.2"/>
+                                    <text x="289" y="160" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800" fill="#9E2A2B">107</text>
+                                    <text x="271" y="272" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#181715">1931 (Crisis)</text>
+                                    <text x="271" y="285" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">Reichstag Sidelined</text>
+                                </g>
+
+                                <!-- Col 3: 1932 (66 Decrees; 230 -> 196 NSDAP Seats) -->
+                                <g class="chart-yr-group" data-cyr="2" tabindex="0" role="button" aria-label="1932: 66 Article 48 decrees, NSDAP 230 seats in July and 196 in November">
+                                    <rect x="350" y="38" width="144" height="216" rx="6" fill="transparent"/>
+                                    <rect x="360" y="79" width="36" height="175" rx="2" fill="#1D4E6E" stroke="#181715" stroke-width="1.2"/>
+                                    <text x="378" y="73" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800" fill="#1D4E6E">66</text>
+                                    <rect x="402" y="64" width="36" height="190" rx="2" fill="#9E2A2B" stroke="#181715" stroke-width="1.2"/>
+                                    <text x="420" y="58" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#9E2A2B">230 (Jul)</text>
+                                    <rect x="444" y="92" width="36" height="162" rx="2" fill="#C88A2E" stroke="#181715" stroke-width="1.2"/>
+                                    <text x="462" y="86" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#9A6515">196 (Nov)</text>
+                                    <text x="422" y="272" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#181715">1932 (Deadlock)</text>
+                                    <text x="422" y="285" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">Only 5 Laws Passed</text>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Right: Chart Readout Box -->
+                    <div class="chart-readout-card" id="deadlock-readout-card">
+                        <!-- Populated via JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             3. PART II: 'BACKSTAIRS INTRIGUE' (MAY 1932 – JANUARY 1933)
+             ================================================================== -->
+        <section id="part-2" class="section-block" aria-labelledby="part2-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="ci"></span>
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="kicker">Part II &bull; Presidential Kamarilla, Papen, Schleicher &amp; Hitler</span>
+                    </div>
+                    <h2 id="part2-heading" class="section-title">Part II: 'Backstairs Intrigue' &amp; Key Political Developments (May 1932 – Jan 1933)</h2>
+                    <p class="section-subtitle">With parliamentary democracy paralysed, political power shifted into secret behind-the-scenes deals around President Hindenburg. Step through the four stages of intrigue below.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <div class="intrigue-split-grid">
+                    <!-- Left: 4-Stage Political Intrigue Stepper -->
+                    <div>
+                        <div class="intrigue-stepper-bar" role="tablist" aria-label="Four Stages of Backstairs Intrigue">
+                            <button class="intrigue-pill-btn active" data-int="0" role="tab" aria-selected="true">1. May 1932</button>
+                            <button class="intrigue-pill-btn" data-int="1" role="tab" aria-selected="false">2. Jul–Nov 32</button>
+                            <button class="intrigue-pill-btn" data-int="2" role="tab" aria-selected="false">3. Dec 1932</button>
+                            <button class="intrigue-pill-btn" data-int="3" role="tab" aria-selected="false">4. Jan 1933</button>
+                        </div>
+
+                        <div class="intrigue-content-card" id="intrigue-content-card">
+                            <!-- Populated via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Right: Interactive SVG Schematic of the Berlin Power Triangle -->
+                    <div class="triangle-diagram-box">
+                        <div class="chart-header-bar">
+                            <span>The Presidential Kamarilla &amp; Power Struggle</span>
+                            <span style="color:var(--accent-blue);">Click any actor</span>
+                        </div>
+
+                        <div class="svg-frame">
+                            <svg id="intrigue-svg" viewBox="0 0 520 330" width="100%" height="auto" role="img" aria-label="Diagram showing the power struggle between President Hindenburg, Franz von Papen, Kurt von Schleicher, and Adolf Hitler in 1932 to 1933">
+                                <rect width="520" height="330" fill="#FAF7F2"/>
+
+                                <!-- Connecting Lines of Intrigue -->
+                                <line x1="260" y1="68" x2="115" y2="178" stroke="#1D4E6E" stroke-width="2.5" stroke-dasharray="5 4"/>
+                                <line x1="260" y1="68" x2="405" y2="178" stroke="#C88A2E" stroke-width="2.5" stroke-dasharray="5 4"/>
+                                <line x1="115" y1="196" x2="405" y2="196" stroke="#57524A" stroke-width="2"/>
+                                <text x="260" y="189" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#9E2A2B">BITTER RIVALRY (MAY–DEC 1932)</text>
+
+                                <!-- Secret Cologne Pact Arrow (Papen -> Hitler) -->
+                                <path d="M125 224 Q175 268 232 276" fill="none" stroke="#9E2A2B" stroke-width="3.2"/>
+                                <polygon points="238,277 227,271 228,282" fill="#9E2A2B"/>
+                                <text x="122" y="266" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#9E2A2B">4 JAN 1933 COLOGNE DEAL</text>
+
+                                <!-- Schleicher Split Attempt (Schleicher -> Hitler/Strasser) -->
+                                <path d="M395 224 Q345 268 288 276" fill="none" stroke="#2E5A44" stroke-width="2.2" stroke-dasharray="4 3"/>
+                                <text x="396" y="266" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" font-weight="700" fill="#2E5A44">DEC 32 STRASSER PLOT FAILS</text>
+
+                                <!-- TOP NODE: President Paul von Hindenburg -->
+                                <g class="triangle-node" data-actor="hindenburg" tabindex="0" role="button" aria-label="President Paul von Hindenburg">
+                                    <rect x="148" y="16" width="224" height="58" rx="8" fill="#181715" stroke="#C88A2E" stroke-width="2.2"/>
+                                    <text x="260" y="38" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#C88A2E">PRESIDENT (ARTICLE 48 GATEKEEPER)</text>
+                                    <text x="260" y="57" text-anchor="middle" font-family="Playfair Display, serif" font-size="14" font-weight="900" fill="#FAF7F2">Paul von Hindenburg</text>
+                                </g>
+
+                                <!-- LEFT NODE: Franz von Papen -->
+                                <g class="triangle-node" data-actor="papen" tabindex="0" role="button" aria-label="Franz von Papen">
+                                    <rect x="20" y="166" width="190" height="62" rx="8" fill="#1D4E6E" stroke="#181715" stroke-width="1.8"/>
+                                    <text x="115" y="187" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#FAF7F2">CHANCELLOR (MAY–NOV 32)</text>
+                                    <text x="115" y="206" text-anchor="middle" font-family="Playfair Display, serif" font-size="13.5" font-weight="900" fill="#FAF7F2">Franz von Papen</text>
+                                    <text x="115" y="220" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" fill="#DCE8F0">Hindenburg's Favourite</text>
+                                </g>
+
+                                <!-- RIGHT NODE: General Kurt von Schleicher -->
+                                <g class="triangle-node" data-actor="schleicher" tabindex="0" role="button" aria-label="General Kurt von Schleicher">
+                                    <rect x="310" y="166" width="190" height="62" rx="8" fill="#C88A2E" stroke="#181715" stroke-width="1.8"/>
+                                    <text x="405" y="187" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#181715">CHANCELLOR (DEC 32–JAN 33)</text>
+                                    <text x="405" y="206" text-anchor="middle" font-family="Playfair Display, serif" font-size="13.5" font-weight="900" fill="#181715">Kurt von Schleicher</text>
+                                    <text x="405" y="220" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" fill="#2D2A26">Army Kingmaker</text>
+                                </g>
+
+                                <!-- BOTTOM NODE: Adolf Hitler -->
+                                <g class="triangle-node" data-actor="hitler" tabindex="0" role="button" aria-label="Adolf Hitler">
+                                    <rect x="148" y="256" width="224" height="60" rx="8" fill="#9E2A2B" stroke="#181715" stroke-width="2"/>
+                                    <text x="260" y="276" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#FAF7F2">LARGEST PARTY LEADER (196 SEATS)</text>
+                                    <text x="260" y="295" text-anchor="middle" font-family="Playfair Display, serif" font-size="14.5" font-weight="900" fill="#FAF7F2">Adolf Hitler</text>
+                                    <text x="260" y="308" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" fill="#F4EFE6">Appointed Chancellor 30 Jan 1933</text>
+                                </g>
+                            </svg>
+                        </div>
+
+                        <div id="actor-note-box" style="margin-top:0.8rem;background:var(--bg-card);border:1px solid var(--rule-light);border-left:4px solid var(--accent-gold);border-radius:0 7px 7px 0;padding:0.75rem 0.9rem;font-size:0.84rem;color:var(--ink-charcoal);">
+                            <strong>Key Actor — President Paul von Hindenburg:</strong> Because the Reichstag was deadlocked, Article 48 made the 84-year-old President the sole constitutional gatekeeper who could appoint or dismiss Chancellors.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             4. PART III: MISCALCULATIONS — WHY HINDENBURG & PAPEN APPOINTED HITLER
+             ================================================================== -->
+        <section id="part-3" class="section-block" aria-labelledby="part3-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="tr"></span>
+                        <span class="sq"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part III &bull; Hubris, Fear of Civil War &amp; Hitler's 'All or Nothing' Gamble</span>
+                    </div>
+                    <h2 id="part3-heading" class="section-title">Part III: Miscalculations — Why Hindenburg &amp; Von Papen Appointed Hitler</h2>
+                    <p class="section-subtitle">Examine the fatal elite miscalculations of January 1933 and inspect why conservative aristocrats believed a 12-man Cabinet would tame Adolf Hitler.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <div class="filter-bar" role="group" aria-label="Filter Miscalculation Perspectives">
+                    <button class="filter-btn active" data-misc="all">All Perspectives (3)</button>
+                    <button class="filter-btn" data-misc="papen">Von Papen's Hubris</button>
+                    <button class="filter-btn" data-misc="hindenburg">Hindenburg's Fears</button>
+                    <button class="filter-btn" data-misc="hitler">Hitler's Strategy</button>
+                </div>
+
+                <div class="miscalc-grid" id="miscalc-grid">
+                    <!-- Card 1: Von Papen's Hubris -->
+                    <article class="miscalc-card" data-mtype="papen" tabindex="0">
+                        <div>
+                            <div class="miscalc-tag">Miscalculation 01 &bull; Franz von Papen</div>
+                            <h3 class="miscalc-title">Aristocratic Hubris: "We Have Hired Him"</h3>
+                            <ul class="bullet-list">
+                                <li><strong>Revenge Against Schleicher:</strong> Furious at being ousted in December 1932, Papen saw an alliance with Hitler as his route back to real power as Vice-Chancellor.</li>
+                                <li><strong>"Boxing Hitler In":</strong> Papen boasted that restricting the NSDAP to just 3 of 12 Cabinet posts—and keeping Papen's right to attend all meetings between Hitler and Hindenburg—would tame the Nazis.</li>
+                                <li><strong>Famous Fatal Boast:</strong> Warned by a conservative friend that he was putting himself in Hitler's hands, Papen replied: <em>"Within two months we will have pushed Hitler so far into a corner that he'll squeak."</em></li>
+                            </ul>
+                            <div class="miscalc-expand">
+                                <strong>Why Papen Was Wrong:</strong> Papen underestimated Hitler's ruthlessness and ignored that the two Nazi ministers—Wilhelm Frick (Interior) and Hermann Göring (Prussian Interior)—controlled the police forces of Germany and Prussia.
+                            </div>
+                        </div>
+                        <div class="miscalc-footer">
+                            <span class="misc-lbl">Inspect Why Papen Failed</span>
+                            <span class="misc-icon">+</span>
+                        </div>
+                    </article>
+
+                    <!-- Card 2: Hindenburg's Reluctance & Fears -->
+                    <article class="miscalc-card hindenburg" data-mtype="hindenburg" tabindex="0">
+                        <div>
+                            <div class="miscalc-tag">Miscalculation 02 &bull; President Hindenburg</div>
+                            <h3 class="miscalc-title">Fear of Civil War, Communism &amp; Land Reform</h3>
+                            <ul class="bullet-list">
+                                <li><strong>Deep Personal Contempt:</strong> Hindenburg disliked Hitler intensely, calling him the "Bohemian corporal" and refusing to make him Chancellor in August and November 1932.</li>
+                                <li><strong>Fear of Civil War:</strong> Schleicher admitted he could only stay in power by banning the NSDAP and KPD and ruling by military force—which Hindenburg feared would spark a bloody civil war against 400,000 SA men.</li>
+                                <li><strong>Kamarilla &amp; Junker Pressure:</strong> Hindenburg's son Oskar, state secretary Otto Meissner, and East Prussian Junker landlords (alarmed by Schleicher investigating corrupt <em>Osthilfe</em> farm subsidies) urged him to back Papen's deal.</li>
+                            </ul>
+                            <div class="miscalc-expand">
+                                <strong>Grade 8/9 Insight:</strong> Hindenburg also faced potential Reichstag impeachment proceedings over the <em>Osthilfe</em> scandal and wanted a government that could command a working parliamentary majority without endless Article 48 crises.
+                            </div>
+                        </div>
+                        <div class="miscalc-footer">
+                            <span class="misc-lbl">Inspect Why Hindenburg Relented</span>
+                            <span class="misc-icon">+</span>
+                        </div>
+                    </article>
+
+                    <!-- Card 3: Hitler's Calculated Path -->
+                    <article class="miscalc-card hitler" data-mtype="hitler" tabindex="0">
+                        <div>
+                            <div class="miscalc-tag">Strategy 03 &bull; Adolf Hitler</div>
+                            <h3 class="miscalc-title">Hitler's "All or Nothing" Gamble &amp; Dual Tactic</h3>
+                            <ul class="bullet-list">
+                                <li><strong>Refusing Lesser Office Twice:</strong> Both in August 1932 and November 1932, Hitler rejected Hindenburg's offer to become Vice-Chancellor—insisting on the Chancellorship or nothing.</li>
+                                <li><strong>Escaping the November Slump:</strong> By January 1933, the NSDAP was losing votes (down to 196 seats), nearly bankrupt, and threatened by Gregor Strasser's split—making Papen's offer a miraculous lifeline.</li>
+                                <li><strong>Legality + Street Pressure:</strong> Hitler maintained strict adherence to the constitutional oath of "legality" (winning elite trust) while unleashing SA street violence to convince elites only he could restore order.</li>
+                            </ul>
+                            <div class="miscalc-expand">
+                                <strong>Decisive Concessions Won:</strong> At the final negotiations on 29–30 January, Hitler also extracted Papen's agreement to hold fresh Reichstag elections (March 1933) and govern temporarily via Article 48—handing Hitler the exact tools to dismantle democracy.
+                            </div>
+                        </div>
+                        <div class="miscalc-footer">
+                            <span class="misc-lbl">Inspect Hitler's Endgame</span>
+                            <span class="misc-icon">+</span>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- 30 January 1933 Cabinet Composition Visual Bar -->
+                <div class="cabinet-box">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.5rem;">
+                        <div>
+                            <span style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);">
+                                30 January 1933 &bull; The "Cabinet of National Concentration"
+                            </span>
+                            <h3 style="font-family:var(--font-serif);font-size:1.25rem;font-weight:900;">
+                                Why Conservatives Thought Hitler Was "Boxed In" (3 Nazis vs. 9 Non-Nazis)
+                            </h3>
+                        </div>
+                        <span class="grade-badge">Key Police Posts Controlled by Nazis</span>
+                    </div>
+
+                    <div class="cabinet-bar" role="img" aria-label="Cabinet breakdown on 30 January 1933: 3 Nazi ministers versus 9 conservative non-Nazi ministers">
+                        <div class="cab-nazi">
+                            <div style="font-family:var(--font-mono);font-size:0.72rem;font-weight:800;text-transform:uppercase;">3 Nazi Ministers (25%)</div>
+                            <div style="font-size:0.84rem;margin-top:0.25rem;line-height:1.4;">
+                                <strong>Adolf Hitler</strong> (Chancellor)<br>
+                                <strong>Wilhelm Frick</strong> (Reich Minister of the Interior)<br>
+                                <strong>Hermann Göring</strong> (Minister without Portfolio &amp; Prussian Interior)
+                            </div>
+                        </div>
+
+                        <div class="cab-non-nazi">
+                            <div style="font-family:var(--font-mono);font-size:0.72rem;font-weight:800;text-transform:uppercase;">9 Conservative / Nationalist Ministers (75%)</div>
+                            <div style="font-size:0.84rem;margin-top:0.25rem;line-height:1.4;">
+                                Led by <strong>Franz von Papen</strong> (Vice-Chancellor &amp; Reich Commissioner for Prussia), <strong>Alfred Hugenberg</strong> (DNVP leader, Economics &amp; Agriculture), <strong>Werner von Blomberg</strong> (Defence), and <strong>Konstantin von Neurath</strong> (Foreign Affairs)—holding a 3-to-1 majority over the Nazis.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             5. PART IV: SYNTHESIS MATRIX (SHORT-, MEDIUM-, LONG-TERM) & TIMELINE
+             ================================================================== -->
+        <section id="part-4" class="section-block" aria-labelledby="part4-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part IV &bull; Grade 8/9 Multi-Causal Synthesis &amp; Chronology</span>
+                    </div>
+                    <h2 id="part4-heading" class="section-title">Part IV: Short-, Medium- &amp; Long-Term Factors + 1932–1933 Timeline</h2>
+                    <p class="section-subtitle">Top-band GCSE answers explain how long-term Weimar flaws, medium-term economic crisis, and short-term elite miscalculations combined to make Hitler Chancellor.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- Causal Horizon Filter -->
+                <div class="causal-filter-row" role="group" aria-label="Highlight causal timescale">
+                    <button class="filter-btn active" data-cau="all">Show All Three Timescales</button>
+                    <button class="filter-btn" data-cau="long">Focus: Long-Term (1918–28)</button>
+                    <button class="filter-btn" data-cau="medium">Focus: Medium-Term (1929–32)</button>
+                    <button class="filter-btn" data-cau="short">Focus: Short-Term (May 1932–Jan 1933)</button>
+                </div>
+
+                <div class="causal-grid">
+                    <!-- Long-Term Structural Weaknesses -->
+                    <article class="causal-col" id="cau-long">
+                        <span class="grade-badge">Long-Term &bull; 1918–1928</span>
+                        <h3>Structural Flaws &amp; Anti-Democratic Elites</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Birth Trauma of Weimar:</strong> The Versailles Treaty and "Stab in the Back" myth poisoned democratic legitimacy from 1919.</li>
+                            <li><strong>Constitutional Weaknesses:</strong> Proportional representation produced fragile coalitions, while <strong>Article 48</strong> created a backdoor to authoritarian presidential rule.</li>
+                            <li><strong>Hostile Elites:</strong> The army, civil service, judiciary, and Prussian Junkers never accepted Weimar democracy and longed for an authoritarian regime.</li>
+                        </ul>
+                    </article>
+
+                    <!-- Medium-Term Catalysts -->
+                    <article class="causal-col medium" id="cau-medium">
+                        <span class="grade-badge">Medium-Term &bull; 1929–1932</span>
+                        <h3>The Great Depression &amp; Nazi Mass Surge</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Economic Collapse:</strong> The 1929 Wall Street Crash and 6.1 million unemployed shattered trust in moderate Weimar parties.</li>
+                            <li><strong>Polarisation &amp; Red Scare:</strong> Growth of the Communist KPD (100 seats) terrified middle-class voters and industrialists into backing the NSDAP.</li>
+                            <li><strong>Nazi Appeal &amp; Organisation:</strong> Hitler's charismatic leadership, Goebbels' tailored propaganda, and 400,000 SA men made the NSDAP Germany's largest party (230 seats in July 1932).</li>
+                        </ul>
+                    </article>
+
+                    <!-- Short-Term Triggers -->
+                    <article class="causal-col short" id="cau-short">
+                        <span class="grade-badge">Short-Term &bull; May 1932–Jan 1933</span>
+                        <h3>Electoral Deadlock &amp; Backstairs Intrigue</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Reichstag Paralysis:</strong> Negative majorities (NSDAP + KPD) rendered parliament unworkable; Brüning, Papen, and Schleicher all failed.</li>
+                            <li><strong>Papen–Schleicher Feud:</strong> Personal rivalry drove Papen to strike the secret Cologne deal with Hitler on 4 January 1933.</li>
+                            <li><strong>Fatal Miscalculation:</strong> Hindenburg and Papen appointed Hitler on 30 January 1933 believing a 9-to-3 conservative Cabinet majority would control him.</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <!-- Interactive 6-Node Timeline (March 1932 – 30 January 1933) -->
+                <div class="tl-nodes-grid" role="tablist" aria-label="Timeline March 1932 to 30 January 1933">
+                    <button class="tl-node-btn active" data-tl="0" role="tab" aria-selected="true">
+                        <span class="tl-yr">Mar–Apr 1932</span>
+                        <span class="tl-lbl">Presidential Elections</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="1" role="tab" aria-selected="false">
+                        <span class="tl-yr">May 1932</span>
+                        <span class="tl-lbl">Papen Replaces Brüning</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="2" role="tab" aria-selected="false">
+                        <span class="tl-yr">31 July 1932</span>
+                        <span class="tl-lbl">NSDAP Hits 230 Seats</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="3" role="tab" aria-selected="false">
+                        <span class="tl-yr">6 Nov 1932</span>
+                        <span class="tl-lbl">NSDAP Drops to 196</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="4" role="tab" aria-selected="false">
+                        <span class="tl-yr">Dec 1932</span>
+                        <span class="tl-lbl">Schleicher's 57 Days</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="5" role="tab" aria-selected="false">
+                        <span class="tl-yr">30 Jan 1933</span>
+                        <span class="tl-lbl">Hitler Appointed</span>
+                    </button>
+                </div>
+
+                <div class="tl-detail-grid" id="tl-detail-grid">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="editorial-footer">
+        <div class="container footer-flex">
+            <div>
+                <div style="font-family:var(--font-serif);font-weight:900;font-size:1.1rem;color:#FAF7F2;">
+                    How Hitler Became Chancellor, 1932–1933 &bull; Interactive Study Broadsheet
+                </div>
+                <div style="font-size:0.8rem;color:#B8AFA0;margin-top:0.2rem;">
+                    Aligned with Edexcel GCSE History Paper 31 (Key Topic 2.4) &bull; Grade 8/9 Analytical Synthesis
+                </div>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.72rem;color:var(--accent-gold);">
+                HINDENBURG &bull; VON PAPEN &bull; VON SCHLEICHER &bull; 30 JAN 1933
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* ======================================================================
+           1. PART I: 1932 ELECTIONS & ARTICLE 48 DATA & INTERACTION
+           ====================================================================== */
+        const electionEvents = [
+            {
+                eyebrow: "Milestone 01 • 13 March & 10 April 1932",
+                title: "The 1932 Presidential Elections: Hindenburg vs. Hitler",
+                body: "84-year-old President Paul von Hindenburg reluctantly stood for re-election to keep Hitler out of power. In the first round (13 March), Hindenburg won 49.6% (falling just 0.4% short of an outright majority) against Hitler's 30.1% and Communist Ernst Thälmann's 13.2%. In the 10 April runoff, Hindenburg won <strong>53.0% (19.4 million votes)</strong> to Hitler's <strong>36.8% (13.4 million votes)</strong>.",
+                stretch: "<strong>Grade 8/9 Significance:</strong> Although Hitler lost, his airborne 'Hitler Over Germany' campaign more than doubled Nazi support since 1930 and proved that Hindenburg now relied on moderate SPD and Catholic Centre voters—alienating traditional right-wing elites.",
+                quote: "“Hitler has suffered defeat at the polls, yet 13.4 million Germans have cast their ballots for a single man—no government can any longer ignore this movement.”",
+                cite: "— Berlin Political Commentary (April 1932)"
+            },
+            {
+                eyebrow: "Milestone 02 • 31 July 1932",
+                title: "July 1932 Reichstag Election: NSDAP Surges to 230 Seats (37.3%)",
+                body: "After lifting the ban on the SA, Chancellor von Papen called fresh elections hoping to win right-wing support. Instead, the campaign descended into street warfare (86 killed in Prussia alone, including 'Bloody Sunday' in Altona on 17 July). On 31 July, the NSDAP surged from 107 to <strong>230 seats (37.3%)</strong>, becoming Germany's largest party. On 13 August, Hitler demanded the Chancellorship, but Hindenburg bluntly refused—offering only the post of Vice-Chancellor.",
+                stretch: "<strong>Grade 8/9 Analytical Insight:</strong> July 1932 revealed a fatal constitutional deadlock: the NSDAP was the largest party, yet lacked a majority (305 seats needed) and refused to join a coalition unless Hitler was Chancellor.",
+                quote: "“Because of the tense situation I cannot in good conscience risk transferring the power of government to a new party that is intolerant, noisy, and undisciplined.”",
+                cite: "— President Paul von Hindenburg to Adolf Hitler (13 August 1932)"
+            },
+            {
+                eyebrow: "Milestone 03 • 6 November 1932",
+                title: "November 1932 Reichstag Election: Nazi Support Drops to 196 Seats",
+                body: "When the new Reichstag met in September 1932, it passed a humiliating 512-to-42 vote of no confidence against Chancellor von Papen, forcing another election on 6 November. Voter fatigue and middle-class alarm at SA violence caused the NSDAP to lose 2 million votes—falling from 230 to <strong>196 seats (33.1%)</strong>—while the Communist KPD rose to 100 seats. The Nazi party was nearly bankrupt and wracked by internal crisis.",
+                stretch: "<strong>Grade 8/9 Turning Point:</strong> Ironically, the NSDAP's November decline made Hitler <em>more</em> attractive to von Papen and conservative elites, who now believed the Nazis were weakening and could be cheaply hired as junior partners.",
+                quote: "“The election result of 6 November is a severe blow... the party coffers are empty and our creditors are hammering at the doors.”",
+                cite: "— Joseph Goebbels, Diary Entry (November 1932)"
+            },
+            {
+                eyebrow: "Milestone 04 • 1930–1932 Constitutional Crisis",
+                title: "Failure of Democratic Government & Abuse of Article 48",
+                body: "From July 1932 onwards, anti-democratic parties (the NSDAP and KPD combined) held over half of all Reichstag seats—creating a 'negative majority' that could vote down any Chancellor but could never govern together. Consequently, parliamentary democracy ceased to function: Chancellors Brüning, Papen, and Schleicher ruled entirely through President Hindenburg's <strong>Article 48 emergency decrees</strong>, while the Reichstag passed just 5 laws in all of 1932.",
+                stretch: "<strong>Grade 8/9 Evaluation:</strong> Weimar democracy died before 30 January 1933. Because no Chancellor could govern with the Reichstag, Hindenburg's small circle of unelected advisers became the sole decision-makers in Germany.",
+                quote: "“Parliament has rendered itself incapable of action; Germany is governed solely by the signature of an eighty-four-year-old Field Marshal.”",
+                cite: "— Frankfurter Zeitung Editorial (Autumn 1932)"
+            }
+        ];
+
+        function selectElectionEvent(idx) {
+            const item = electionEvents[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.elec-card').forEach((card, i) => {
+                const active = i === idx;
+                card.classList.toggle('active', active);
+                card.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const panel = document.getElementById('elec-detail-panel');
+            if (panel) {
+                panel.innerHTML = `
+                    <div>
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);margin-bottom:0.25rem;">
+                            ${item.eyebrow}
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.32rem;font-weight:900;line-height:1.2;margin-bottom:0.55rem;">
+                            ${item.title}
+                        </h3>
+                        <p style="font-size:0.92rem;color:var(--ink-charcoal);line-height:1.58;">
+                            ${item.body}
+                        </p>
+                    </div>
+                    <div>
+                        <div class="stretch-callout">${item.stretch}</div>
+                        <blockquote class="source-blockquote">
+                            ${item.quote}
+                            <cite>${item.cite}</cite>
+                        </blockquote>
+                    </div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.elec-card').forEach(card => {
+            const idx = Number(card.getAttribute('data-elec'));
+            card.addEventListener('click', () => selectElectionEvent(idx));
+            card.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    selectElectionEvent(idx);
+                }
+            });
+        });
+
+        /* ======================================================================
+           2. INTERACTIVE ARTICLE 48 & NSDAP SEATS CHART READOUT
+           ====================================================================== */
+        const deadlockReadouts = [
+            {
+                tag: "1930 • Collapse of the Grand Coalition",
+                title: "1930: 5 Article 48 Decrees & 107 NSDAP Seats",
+                body: "When Chancellor Brüning's austerity budget was rejected by the Reichstag in July 1930, Hindenburg issued 5 emergency decrees under Article 48 and called the September 1930 election—where the NSDAP jumped from 12 to 107 seats.",
+                note: "<strong>Exam Link:</strong> Shows the start of presidential rule bypassing parliament."
+            },
+            {
+                tag: "1931 • Deepening Depression & Banking Crisis",
+                title: "1931: 44 Article 48 Decrees as the Reichstag Is Sidelined",
+                body: "With unemployment passing 4.5 million, Brüning governed almost entirely by Article 48 (44 decrees passed versus 34 Reichstag laws), surviving only because the SPD tolerated him to prevent fresh elections that would boost Hitler.",
+                note: "<strong>Exam Link:</strong> Voters increasingly saw Weimar democracy as powerless and authoritarian."
+            },
+            {
+                tag: "1932 • Complete Parliamentary Breakdown",
+                title: "1932: 66 Article 48 Decrees, Only 5 Laws & NSDAP 230 &rarr; 196 Seats",
+                body: "In 1932, Hindenburg issued 66 emergency decrees while the Reichstag passed just 5 laws. Although NSDAP seats dipped from 230 (July) to 196 (November), the Reichstag remained completely deadlocked—forcing elites into backstairs intrigue.",
+                note: "<strong>Exam Link:</strong> Proves that presidential decree rule was already routine before Hitler became Chancellor."
+            }
+        ];
+
+        function selectDeadlockCol(idx) {
+            const item = deadlockReadouts[idx];
+            if (!item) return;
+
+            const card = document.getElementById('deadlock-readout-card');
+            if (card) {
+                card.innerHTML = `
+                    <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                        ${item.tag}
+                    </div>
+                    <h3 style="font-family:var(--font-serif);font-size:1.22rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                        ${item.title}
+                    </h3>
+                    <p style="font-size:0.88rem;color:var(--ink-charcoal);line-height:1.54;margin-bottom:0.75rem;">
+                        ${item.body}
+                    </p>
+                    <div class="stretch-callout" style="font-size:0.83rem;">
+                        ${item.note}
+                    </div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.chart-yr-group').forEach(group => {
+            const idx = Number(group.getAttribute('data-cyr'));
+            group.addEventListener('click', () => selectDeadlockCol(idx));
+            group.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    selectDeadlockCol(idx);
+                }
+            });
+        });
+
+        /* ======================================================================
+           3. PART II: 'BACKSTAIRS INTRIGUE' 4-STEP WALKTHROUGH & ACTOR NOTES
+           ====================================================================== */
+        const intrigueSteps = [
+            {
+                eyebrow: "Step 1 of 4 • May 1932",
+                title: "Fall of Brüning & Rise of Franz von Papen's 'Cabinet of Barons'",
+                body: "In May 1932, ambitious army general <strong>Kurt von Schleicher</strong> persuaded Hindenburg to sack Brüning—claiming Brüning's plans to break up bankrupt Junker estates in East Prussia were 'agrarian Bolshevism'. Schleicher handpicked wealthy Catholic aristocrat <strong>Franz von Papen</strong> as Chancellor on 30 May 1932. Papen formed an aristocratic 'Cabinet of Barons' with almost zero Reichstag support and lifted the ban on the SA and SS in June 1932 to curry favour with Hitler.",
+                keyFact: "Miscalculation: Lifting the SA ban unleashed bloody summer street violence without persuading Hitler to support Papen's government."
+            },
+            {
+                eyebrow: "Step 2 of 4 • July – November 1932",
+                title: "Papen's Parliamentary Humiliation & Sacking",
+                body: "In July 1932, Papen illegally deposed the democratic SPD state government of Prussia (the <em>Preussenschlag</em>), then suffered a catastrophic <strong>512-to-42 vote of no confidence</strong> in the Reichstag in September 1932. After the November 1932 election failed to produce a majority, Papen proposed abolishing the Reichstag altogether and ruling by military force. General Schleicher warned Hindenburg that the army could not fight both the SA and KPD in a civil war—forcing Hindenburg to sack Papen on 17 November.",
+                keyFact: "Turning Point: Though sacked as Chancellor, Papen remained Hindenburg's personal favourite and plotted revenge against Schleicher."
+            },
+            {
+                eyebrow: "Step 3 of 4 • December 1932",
+                title: "Schleicher's 57-Day Chancellorship & Failed Split of the NSDAP",
+                body: "Appointed Chancellor on 2 December 1932, General Schleicher tried to build a cross-party coalition (<em>Querfront</em>) by offering trade unions public works and secretly offering Nazi second-in-command <strong>Gregor Strasser</strong> the post of Vice-Chancellor. Hitler furiously crushed Strasser's revolt, forcing Strasser to resign all party offices. Meanwhile, Schleicher's talks with unions and hints at land reform alienated big industrialists and East Prussian Junker landlords.",
+                keyFact: "Isolation: By mid-January 1933, Schleicher had lost the support of the Reichstag, big business, the Junkers, and President Hindenburg."
+            },
+            {
+                eyebrow: "Step 4 of 4 • 4–30 January 1933",
+                title: "The Secret Cologne Meeting & Hitler's Appointment on 30 January",
+                body: "On <strong>4 January 1933</strong>, Franz von Papen met Hitler secretly at the home of Cologne banker Kurt von Schröder. They agreed that Hitler would become Chancellor of a nationalist coalition, with Papen as Vice-Chancellor. Papen recruited Hindenburg's son Oskar, state secretary Otto Meissner, and industrialists (Krupp, Thyssen) to lobby the reluctant President. When Hindenburg refused Schleicher's request for emergency martial law on 28 January, Schleicher resigned—and on <strong>30 January 1933</strong>, Hindenburg appointed Adolf Hitler Chancellor of Germany.",
+                keyFact: "Final Irony: Hitler entered office constitutionally through the backstairs intrigue of conservative elites who believed they had hired him."
+            }
+        ];
+
+        let currentIntrigueIdx = 0;
+
+        function renderIntrigueStep(idx) {
+            currentIntrigueIdx = idx;
+            const st = intrigueSteps[idx];
+
+            document.querySelectorAll('.intrigue-pill-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const card = document.getElementById('intrigue-content-card');
+            if (card) {
+                card.innerHTML = `
+                    <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                        ${st.eyebrow}
+                    </div>
+                    <h3 style="font-family:var(--font-serif);font-size:1.3rem;font-weight:900;line-height:1.2;margin-bottom:0.55rem;">
+                        ${st.title}
+                    </h3>
+                    <p style="font-size:0.91rem;color:var(--ink-charcoal);line-height:1.58;margin-bottom:0.75rem;">
+                        ${st.body}
+                    </p>
+                    <div style="background:var(--bg-card);border:1px solid var(--rule-light);border-left:4px solid var(--accent-gold);border-radius:0 6px 6px 0;padding:0.65rem 0.85rem;font-size:0.84rem;color:var(--ink-muted);">
+                        ${st.keyFact}
+                    </div>
+                    <div class="step-nav-controls">
+                        <button class="step-nav-btn" id="prev-int-btn" ${idx === 0 ? 'disabled' : ''}>&larr; Previous Step</button>
+                        <span style="font-family:var(--font-mono);font-size:0.71rem;font-weight:700;color:var(--ink-muted);">Step ${idx + 1} of 4</span>
+                        <button class="step-nav-btn" id="next-int-btn" ${idx === 3 ? 'disabled' : ''}>Next Step &rarr;</button>
+                    </div>
+                `;
+
+                const prev = document.getElementById('prev-int-btn');
+                const next = document.getElementById('next-int-btn');
+                if (prev) prev.addEventListener('click', () => renderIntrigueStep(Math.max(0, currentIntrigueIdx - 1)));
+                if (next) next.addEventListener('click', () => renderIntrigueStep(Math.min(3, currentIntrigueIdx + 1)));
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.intrigue-pill-btn').forEach(btn => {
+            btn.addEventListener('click', () => renderIntrigueStep(Number(btn.getAttribute('data-int'))));
+        });
+
+        const actorNotes = {
+            hindenburg: "<strong>President Paul von Hindenburg:</strong> Because the Reichstag was deadlocked, Article 48 made the 84-year-old President the sole constitutional gatekeeper who could appoint or dismiss Chancellors. He resisted Hitler until January 1933, when Oskar von Hindenburg and Papen convinced him Hitler would be boxed in.",
+            papen: "<strong>Franz von Papen:</strong> Chancellor from May to November 1932 with almost no Reichstag support. After Schleicher engineered his removal, Papen struck the secret 4 January 1933 Cologne pact with Hitler to regain influence as Vice-Chancellor.",
+            schleicher: "<strong>General Kurt von Schleicher:</strong> Head of the army's political office who made and unmade Brüning and Papen before becoming Chancellor in December 1932. His attempts to split the Nazis via Strasser and woo trade unions alienated elites and led to his fall on 28 January 1933.",
+            hitler: "<strong>Adolf Hitler:</strong> Leader of Germany's largest Reichstag party (230 seats in July; 196 in November 1932). By stubbornly refusing Vice-Chancellor twice, Hitler forced desperate conservative elites to offer him the Chancellorship on 30 January 1933."
+        };
+
+        document.querySelectorAll('.triangle-node').forEach(node => {
+            const showActor = () => {
+                const key = node.getAttribute('data-actor');
+                const box = document.getElementById('actor-note-box');
+                if (box && actorNotes[key]) {
+                    box.innerHTML = actorNotes[key];
+                }
+                notifyIframeHeight();
+            };
+            node.addEventListener('click', showActor);
+            node.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    showActor();
+                }
+            });
+        });
+
+        /* ======================================================================
+           4. PART III: MISCALCULATIONS FILTER & EXPANDABLE CARDS
+           ====================================================================== */
+        document.querySelectorAll('.miscalc-card').forEach(card => {
+            const toggleCard = () => {
+                const expanded = card.classList.toggle('expanded');
+                card.querySelector('.misc-icon').textContent = expanded ? '−' : '+';
+                notifyIframeHeight();
+            };
+            card.addEventListener('click', toggleCard);
+            card.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    toggleCard();
+                }
+            });
+        });
+
+        document.querySelectorAll('.filter-btn[data-misc]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn[data-misc]').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const type = btn.getAttribute('data-misc');
+                document.querySelectorAll('.miscalc-card').forEach(card => {
+                    const mtype = card.getAttribute('data-mtype');
+                    card.style.display = (type === 'all' || type === mtype) ? 'flex' : 'none';
+                });
+                notifyIframeHeight();
+            });
+        });
+
+        /* ======================================================================
+           5. PART IV: CAUSAL TIMESCALE FILTER & 1932–1933 CHRONOLOGY
+           ====================================================================== */
+        document.querySelectorAll('.filter-btn[data-cau]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn[data-cau]').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const val = btn.getAttribute('data-cau');
+                ['long', 'medium', 'short'].forEach(key => {
+                    const col = document.getElementById(`cau-${key}`);
+                    if (col) {
+                        col.classList.toggle('dimmed', val !== 'all' && val !== key);
+                    }
+                });
+                notifyIframeHeight();
+            });
+        });
+
+        const timelineNodes = [
+            {
+                badge: "13 March & 10 April 1932 • Presidential Elections",
+                title: "Mar–Apr 1932: Hindenburg Re-Elected; Hitler Wins 13.4m Votes",
+                copy: "Hindenburg defeats Hitler in the runoff (53.0% to 36.8%), yet Hitler's 'Hitler Over Germany' flight campaign demonstrates immense nationwide support and establishes him as the dominant leader of the German right.",
+                exam: "Use this to show that even before the July Reichstag election, Hitler had proven his mass electoral reach."
+            },
+            {
+                badge: "30 May 1932 • Presidential Intrigue",
+                title: "May 1932: Schleicher & Hindenburg Replace Brüning with Von Papen",
+                copy: "General von Schleicher persuades Hindenburg to dismiss Brüning and appoint Franz von Papen to head an aristocratic 'Cabinet of Barons' with almost no parliamentary backing. Papen lifts the ban on the SA and calls fresh elections.",
+                exam: "Marks the shift from semi-constitutional rule under Brüning to open backstairs intrigue by Hindenburg's unelected camarilla."
+            },
+            {
+                badge: "31 July & 13 August 1932 • Peak Nazi Vote",
+                title: "July 1932: NSDAP Wins 230 Seats (37.3%), Yet Hindenburg Refuses Hitler",
+                copy: "The NSDAP becomes Germany's largest Reichstag party with 230 seats. However, on 13 August 1932, Hindenburg refuses Hitler's demand to be Chancellor—offering only Vice-Chancellor, which Hitler rejects.",
+                exam: "Crucial proof that electoral popularity alone did not give Hitler power; Hindenburg's presidential gatekeeping blocked him."
+            },
+            {
+                badge: "6 November 1932 • Nazi Setback & Polarisation",
+                title: "Nov 1932: NSDAP Drops to 196 Seats (33.1%); KPD Surges to 100 Seats",
+                copy: "Following Papen's 512–42 vote of no confidence, fresh elections see Nazi support fall by 2 million votes to 196 seats, leaving the party short of funds—while the Communist KPD climbs to 100 seats.",
+                exam: "Top Grade 8/9 point: shows both that Nazi momentum was stalling AND that KPD growth intensified elite panic."
+            },
+            {
+                badge: "2 December 1932 – 28 January 1933 • Schleicher's Failure",
+                title: "Dec 1932: Schleicher Becomes Chancellor & Fails to Split the Nazis",
+                copy: "Schleicher replaces Papen, tries to lure Gregor Strasser into breaking away from Hitler, and courts trade unions. Hitler crushes Strasser's rebellion, while Junkers and industrialists turn against Schleicher.",
+                exam: "Explains why Hindenburg ran out of conservative alternatives by late January 1933."
+            },
+            {
+                badge: "4 January & 30 January 1933 • The Cologne Pact & Appointment",
+                title: "30 Jan 1933: Secret Cologne Deal Leads to Hitler's Appointment",
+                copy: "Following Papen and Hitler's secret meeting in Cologne on 4 January 1933, Oskar von Hindenburg and Papen persuade President Hindenburg to appoint Hitler Chancellor on 30 January 1933—with Papen as Vice-Chancellor and only 3 Nazis in a 12-man Cabinet.",
+                exam: "Conclude your essay here: Hitler became Chancellor through the intersection of long-term Weimar flaws, the Depression, Nazi mass support, and elite miscalculation."
+            }
+        ];
+
+        function renderTimelineNode(idx) {
+            const item = timelineNodes[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.tl-node-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const grid = document.getElementById('tl-detail-grid');
+            if (grid) {
+                grid.innerHTML = `
+                    <div>
+                        <span class="grade-badge" style="margin-bottom:0.45rem;">${item.badge}</span>
+                        <h3 style="font-family:var(--font-serif);font-size:1.36rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                            ${item.title}
+                        </h3>
+                        <p style="font-size:0.92rem;color:var(--ink-charcoal);line-height:1.58;">
+                            ${item.copy}
+                        </p>
+                    </div>
+                    <aside class="gcse-exam-box">
+                        <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-forest);margin-bottom:0.35rem;">
+                            Edexcel Paper 31 &bull; Grade 8/9 Application
+                        </div>
+                        <p style="font-size:0.88rem;color:var(--ink-charcoal);line-height:1.52;">
+                            ${item.exam}
+                        </p>
+                    </aside>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.tl-node-btn').forEach(btn => {
+            btn.addEventListener('click', () => renderTimelineNode(Number(btn.getAttribute('data-tl'))));
+        });
+
+        /* ======================================================================
+           6. GOOGLE SITES IFRAME HEIGHT SAFEGUARD (ResizeObserver + postMessage)
+           ====================================================================== */
+        function notifyIframeHeight() {
+            try {
+                if (window.parent && window.parent !== window) {
+                    const height = Math.ceil(document.documentElement.scrollHeight);
+                    window.parent.postMessage({ type: 'setHeight', height: height }, '*');
+                }
+            } catch (e) {
+                // Silently ignore cross-origin parent restrictions
+            }
+        }
+
+        if (typeof ResizeObserver !== 'undefined') {
+            const observer = new ResizeObserver(() => notifyIframeHeight());
+            if (document.body) {
+                observer.observe(document.body);
+            }
+        }
+        window.addEventListener('load', notifyIframeHeight);
+
+        // Initialize Default Interactive States
+        selectElectionEvent(0);
+        selectDeadlockCol(2);
+        renderIntrigueStep(0);
+        renderTimelineNode(0);
+    </script>
+</body>
+</html>

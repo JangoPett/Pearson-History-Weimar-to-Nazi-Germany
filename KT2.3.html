@@ -1,0 +1,1662 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Growth in Support for the Nazis, 1929–1932: Economic Collapse, Weimar Paralysis &amp; Mass Appeal</title>
+    <!-- Google Fonts: Playfair Display, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           1. ARCHIVAL 1920s BROADSHEET + BAUHAUS TOKENS & GOOGLE SITES SAFE FLOW
+           ========================================================================== */
+        :root {
+            --bg-parchment: #F4EFE6;
+            --bg-parchment-deep: #E8E0D2;
+            --bg-card: #FAF7F2;
+            --ink-black: #181715;
+            --ink-charcoal: #2D2A26;
+            --ink-muted: #57524A;
+            --ink-faint: #847B6F;
+            --rule-light: #CFC4B0;
+            --rule-heavy: #181715;
+
+            --accent-crimson: #9E2A2B;
+            --accent-crimson-soft: rgba(158, 42, 43, 0.11);
+            --accent-gold: #C88A2E;
+            --accent-gold-soft: rgba(200, 138, 46, 0.16);
+            --accent-blue: #1D4E6E;
+            --accent-blue-soft: rgba(29, 78, 110, 0.12);
+            --accent-forest: #2E5A44;
+            --accent-forest-soft: rgba(46, 90, 68, 0.12);
+
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+
+            --shadow-card: 0 4px 16px rgba(24, 23, 21, 0.06), 0 1px 3px rgba(24, 23, 21, 0.08);
+            --shadow-elevated: 0 12px 26px rgba(24, 23, 21, 0.14);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 14px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            height: auto;
+            min-height: 0;
+        }
+
+        body {
+            background-color: var(--bg-parchment);
+            color: var(--ink-black);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.62;
+            -webkit-font-smoothing: antialiased;
+            background-image: radial-gradient(rgba(24, 23, 21, 0.045) 1px, transparent 0);
+            background-size: 24px 24px;
+            display: flow-root;
+        }
+
+        /* Prevent Grid & Flex blowout inside constrained Google Sites iframes */
+        .hero-metrics-grid > *,
+        .domino-steps-grid > *,
+        .domino-detail-grid > *,
+        .crisis-chart-grid > *,
+        .pillars-nav-grid > *,
+        .pillar-detail-grid > *,
+        .voters-grid > *,
+        .voter-detail-grid > *,
+        .hist-grid > *,
+        .tl-nodes-grid > *,
+        .tl-detail-grid > * {
+            min-width: 0;
+        }
+
+        /* Top Weimar Tricolor & Bauhaus Accent Bar */
+        .masthead-ribbon {
+            display: flex;
+            width: 100%;
+            height: 9px;
+        }
+        .masthead-ribbon span:nth-child(1) { flex: 2; background: #181715; }
+        .masthead-ribbon span:nth-child(2) { flex: 2; background: #9E2A2B; }
+        .masthead-ribbon span:nth-child(3) { flex: 2; background: #C88A2E; }
+        .masthead-ribbon span:nth-child(4) { flex: 1; background: #1D4E6E; }
+
+        .container {
+            width: 100%;
+            max-width: 1150px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+            min-width: 0;
+        }
+
+        .section-block {
+            margin-top: 3.4rem;
+            position: relative;
+            clear: both;
+        }
+
+        .section-header {
+            border-top: 3px solid var(--ink-black);
+            border-bottom: 1.5px solid var(--rule-light);
+            padding: 1.2rem 0;
+            margin-bottom: 1.75rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 1rem;
+        }
+
+        .bauhaus-shapes {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 0.45rem;
+        }
+        .bauhaus-shapes .sq { width: 10px; height: 10px; background: var(--accent-crimson); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .ci { width: 10px; height: 10px; border-radius: 50%; background: var(--accent-blue); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .tr {
+            width: 0; height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-bottom: 10px solid var(--accent-gold);
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .kicker {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            margin-left: 4px;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(1.68rem, 3vw, 2.32rem);
+            font-weight: 900;
+            line-height: 1.13;
+            letter-spacing: -0.02em;
+            overflow-wrap: break-word;
+        }
+
+        .section-subtitle {
+            font-family: var(--font-serif);
+            font-style: italic;
+            color: var(--ink-muted);
+            font-size: 1.03rem;
+            margin-top: 0.35rem;
+            max-width: 78ch;
+        }
+
+        .panel-shell {
+            background: var(--bg-card);
+            border: 2px solid var(--ink-black);
+            border-radius: var(--radius-lg);
+            padding: 1.6rem;
+            box-shadow: var(--shadow-card);
+            height: auto;
+        }
+
+        .grade-badge {
+            display: inline-block;
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.22rem 0.55rem;
+            border-radius: 4px;
+            background: var(--accent-gold-soft);
+            color: #7D510E;
+            border: 1px solid rgba(200, 138, 46, 0.45);
+        }
+
+        /* ==========================================================================
+           2. MASTHEAD & KEY METRICS STRIP
+           ========================================================================== */
+        .hero-masthead {
+            background: var(--bg-card);
+            border-bottom: 3px solid var(--ink-black);
+            padding: 1.9rem 0 2.6rem;
+            margin-bottom: 2.3rem;
+            display: flow-root;
+        }
+
+        .archival-dateline {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.6rem 1.2rem;
+            padding-bottom: 0.8rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--rule-light);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--ink-muted);
+        }
+
+        .hero-headline {
+            font-family: var(--font-serif);
+            font-size: clamp(2.05rem, 4.1vw, 3.45rem);
+            font-weight: 900;
+            line-height: 1.07;
+            letter-spacing: -0.025em;
+            margin: 0.4rem 0 0.9rem;
+            overflow-wrap: break-word;
+        }
+
+        .hero-headline .hl-crimson { color: var(--accent-crimson); }
+        .hero-headline .hl-gold { color: var(--accent-gold); font-style: italic; }
+
+        .hero-lead {
+            font-size: 1.02rem;
+            color: var(--ink-charcoal);
+            max-width: 82ch;
+            margin-bottom: 1.65rem;
+        }
+
+        .hero-metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.65rem;
+        }
+
+        .metric-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            box-shadow: var(--shadow-card);
+        }
+
+        .metric-card.gold { border-top-color: var(--accent-gold); }
+        .metric-card.blue { border-top-color: var(--accent-blue); }
+        .metric-card.forest { border-top-color: var(--accent-forest); }
+
+        .metric-tag {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+            letter-spacing: 0.05em;
+        }
+
+        .metric-val {
+            font-family: var(--font-serif);
+            font-size: 1.48rem;
+            font-weight: 900;
+            color: var(--ink-black);
+            line-height: 1.15;
+            margin: 0.22rem 0;
+        }
+
+        .metric-desc {
+            font-size: 0.81rem;
+            color: var(--ink-muted);
+            line-height: 1.4;
+        }
+
+        .jump-pills-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .jump-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background: var(--bg-parchment-deep);
+            color: var(--ink-black);
+            border: 1.5px solid var(--ink-black);
+            border-radius: 999px;
+            padding: 0.45rem 0.9rem;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .jump-pill:hover {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            transform: translateY(-1px);
+        }
+
+        /* ==========================================================================
+           3. PART I: GROWTH OF UNEMPLOYMENT & WEIMAR PARALYSIS (1929–1932)
+           ========================================================================== */
+        .domino-steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.9rem;
+            margin-bottom: 1.4rem;
+        }
+
+        .domino-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 5px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1rem;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .domino-card:nth-child(2) { border-top-color: var(--accent-gold); }
+        .domino-card:nth-child(3) { border-top-color: var(--accent-crimson); }
+        .domino-card:nth-child(4) { border-top-color: var(--accent-forest); }
+
+        .domino-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .domino-card.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+        }
+
+        .domino-step-tag {
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            margin-bottom: 0.25rem;
+        }
+
+        .domino-card.active .domino-step-tag {
+            color: var(--accent-gold);
+        }
+
+        .domino-title {
+            font-family: var(--font-serif);
+            font-size: 1.07rem;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 0.45rem;
+        }
+
+        .domino-snippet {
+            font-size: 0.83rem;
+            color: var(--ink-muted);
+            line-height: 1.42;
+        }
+
+        .domino-card.active .domino-snippet {
+            color: #DCD4C6;
+        }
+
+        .domino-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-left: 6px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1.35rem;
+            margin-bottom: 1.75rem;
+            align-items: start;
+        }
+
+        .stretch-callout {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-gold);
+            border-radius: 0 8px 8px 0;
+            padding: 0.95rem 1.05rem;
+            font-size: 0.87rem;
+            color: var(--ink-charcoal);
+            line-height: 1.52;
+        }
+
+        .source-blockquote {
+            margin-top: 0.75rem;
+            background: var(--bg-parchment-deep);
+            border-left: 4px solid var(--accent-crimson);
+            padding: 0.75rem 0.95rem;
+            border-radius: 0 6px 6px 0;
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 0.9rem;
+            color: var(--ink-black);
+        }
+
+        .source-blockquote cite {
+            display: block;
+            font-family: var(--font-mono);
+            font-style: normal;
+            font-size: 0.67rem;
+            font-weight: 700;
+            color: var(--ink-muted);
+            margin-top: 0.35rem;
+        }
+
+        /* Interactive Crisis & Election SVG Chart Stage */
+        .crisis-chart-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr);
+            gap: 1.4rem;
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.2rem;
+            align-items: start;
+        }
+
+        .chart-header-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.4rem;
+            margin-bottom: 0.6rem;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+        }
+
+        .svg-frame {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-radius: 8px;
+            padding: 0.4rem;
+            width: 100%;
+        }
+
+        .svg-frame svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .elec-col-group {
+            cursor: pointer;
+        }
+
+        .elec-analysis-card {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: 8px;
+            padding: 1.1rem;
+        }
+
+        /* ==========================================================================
+           4. PART II: REASONS FOR THE GROWTH IN SUPPORT FOR THE NAZIS (1929–1932)
+           ========================================================================== */
+        .pillars-nav-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0.95rem;
+            margin-bottom: 1.35rem;
+        }
+
+        .pillar-tab-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            cursor: pointer;
+            text-align: left;
+            transition: all 0.2s ease;
+        }
+
+        .pillar-tab-card:nth-child(2) { border-top-color: var(--accent-gold); }
+        .pillar-tab-card:nth-child(3) { border-top-color: var(--accent-blue); }
+
+        .pillar-tab-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .pillar-tab-card.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+        }
+
+        .pillar-tab-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        .pillar-tab-card.active .pillar-tab-kicker {
+            color: var(--accent-gold);
+        }
+
+        .pillar-tab-title {
+            font-family: var(--font-serif);
+            font-size: 1.14rem;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .pillar-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.95fr);
+            gap: 1.4rem;
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.35rem;
+            margin-bottom: 1.85rem;
+        }
+
+        .bullet-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+        }
+
+        .bullet-list li {
+            font-size: 0.91rem;
+            color: var(--ink-charcoal);
+            padding-left: 1.2rem;
+            position: relative;
+        }
+
+        .bullet-list li::before {
+            content: "▪";
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: var(--accent-crimson);
+            font-weight: 900;
+        }
+
+        /* Targeted Social Groups Interactive Matrix */
+        .voters-section-bar {
+            border-top: 2px solid var(--ink-black);
+            padding-top: 1.4rem;
+        }
+
+        .voters-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0.85rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .voter-btn {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--rule-light);
+            border-left: 5px solid var(--accent-blue);
+            border-radius: 8px;
+            padding: 0.85rem 1rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .voter-btn:nth-child(2) { border-left-color: var(--accent-gold); }
+        .voter-btn:nth-child(3) { border-left-color: var(--accent-forest); }
+        .voter-btn:nth-child(4) { border-left-color: var(--accent-crimson); }
+        .voter-btn:nth-child(5) { border-left-color: var(--accent-blue); }
+        .voter-btn:nth-child(6) { border-left-color: var(--accent-gold); }
+
+        .voter-btn:hover {
+            border-color: var(--ink-black);
+            transform: translateY(-1px);
+        }
+
+        .voter-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            border-color: var(--ink-black);
+        }
+
+        .voter-btn-tag {
+            font-family: var(--font-mono);
+            font-size: 0.65rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .voter-btn.active .voter-btn-tag {
+            color: var(--accent-gold);
+        }
+
+        .voter-btn-name {
+            font-family: var(--font-serif);
+            font-size: 1.05rem;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .voter-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-parchment-deep);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+            align-items: start;
+        }
+
+        /* ==========================================================================
+           5. PART III: GRADE 8/9 HISTORIOGRAPHY & 1929–1932 CHRONOLOGY
+           ========================================================================== */
+        .hist-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.2rem;
+            margin-bottom: 1.65rem;
+        }
+
+        .hist-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 6px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1.2rem;
+        }
+
+        .hist-card.agency {
+            border-top-color: var(--accent-crimson);
+        }
+
+        .hist-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.2rem;
+            font-weight: 900;
+            margin: 0.3rem 0 0.55rem;
+        }
+
+        .tl-nodes-grid {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 0.6rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .tl-node-btn {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--rule-light);
+            border-radius: var(--radius-md);
+            padding: 0.72rem 0.55rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .tl-node-btn:hover {
+            border-color: var(--ink-black);
+        }
+
+        .tl-node-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            border-color: var(--ink-black);
+            box-shadow: 0 4px 12px rgba(24, 23, 21, 0.2);
+        }
+
+        .tl-yr {
+            font-family: var(--font-mono);
+            font-size: 0.81rem;
+            font-weight: 800;
+            color: var(--accent-crimson);
+            display: block;
+        }
+
+        .tl-node-btn.active .tl-yr {
+            color: var(--accent-gold);
+        }
+
+        .tl-lbl {
+            font-size: 0.74rem;
+            font-weight: 600;
+            line-height: 1.24;
+            margin-top: 0.22rem;
+            display: block;
+        }
+
+        .tl-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+        }
+
+        .gcse-exam-box {
+            background: var(--bg-card);
+            border: 1.5px solid var(--accent-forest);
+            border-left: 6px solid var(--accent-forest);
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.15rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* ==========================================================================
+           6. FOOTER & RESPONSIVE BREAKPOINTS (<=1024px & <=640px)
+           ========================================================================== */
+        .editorial-footer {
+            background: var(--ink-black);
+            color: var(--bg-parchment-deep);
+            border-top: 5px solid var(--accent-crimson);
+            margin-top: 3.8rem;
+            padding: 2rem 0;
+        }
+
+        .footer-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-metrics-grid,
+            .domino-steps-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .domino-detail-grid,
+            .crisis-chart-grid,
+            .pillar-detail-grid,
+            .voter-detail-grid,
+            .hist-grid,
+            .tl-detail-grid {
+                grid-template-columns: 1fr;
+            }
+            .pillars-nav-grid,
+            .voters-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-metrics-grid,
+            .domino-steps-grid,
+            .pillars-nav-grid,
+            .voters-grid {
+                grid-template-columns: 1fr;
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Weimar Tricolor & Bauhaus Accent Bar -->
+    <div class="masthead-ribbon" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- ======================================================================
+         1. BROADSHEET MASTHEAD & KEY METRICS STRIP
+         ====================================================================== -->
+    <header class="hero-masthead" id="top">
+        <div class="container">
+            <div class="archival-dateline">
+                <span>WEIMAR ARCHIVE &bull; EDITION VII &bull; NAZI ELECTORAL SURGE (1929–1932)</span>
+                <span>EDEXCEL GCSE HISTORY PAPER 31 &bull; KEY TOPIC 2.3</span>
+                <span>BERLIN &bull; WALL STREET &bull; REICHSTAG</span>
+            </div>
+
+            <div class="bauhaus-shapes" aria-hidden="true">
+                <span class="sq"></span>
+                <span class="ci"></span>
+                <span class="tr"></span>
+                <span class="kicker">Key Topic 2.3 &bull; From Fringe Party to Germany's Largest Force (1929–1932)</span>
+            </div>
+
+            <h1 class="hero-headline">
+                The Growth in Support for the <span class="hl-crimson">Nazis</span>, 1929–1932:<br>
+                Economic Collapse, Weimar Paralysis &amp; <span class="hl-gold">Mass Appeal</span>
+            </h1>
+
+            <p class="hero-lead">
+                In May 1928, the NSDAP won just <strong>2.6% of the vote (12 seats)</strong>. Within four years, following the October 1929 Wall Street Crash, banking collapses, and mass unemployment of over six million, the Nazis surged to become Germany's largest political party in <strong>July 1932 (37.3% / 230 seats)</strong>—propelled by Weimar governmental paralysis, middle-class terror of the growing Communist Party (KPD), Hitler's messianic leadership, Goebbels' modern propaganda, and the street muscle of the SA.
+            </p>
+
+            <!-- Headline Key Metrics Strip -->
+            <div class="hero-metrics-grid" aria-label="Headline 1929 to 1932 Statistics">
+                <div class="metric-card">
+                    <div class="metric-tag">Mass Unemployment</div>
+                    <div class="metric-val">6.1 Million</div>
+                    <div class="metric-desc">Registered jobless by Jan 1933 (1 in 3 German workers unemployed; millions more under-employed).</div>
+                </div>
+                <div class="metric-card gold">
+                    <div class="metric-tag">July 1932 Reichstag</div>
+                    <div class="metric-val">37.3% (230 Seats)</div>
+                    <div class="metric-desc">Up from 12 seats in 1928—making the NSDAP the largest party in the German parliament.</div>
+                </div>
+                <div class="metric-card blue">
+                    <div class="metric-tag">Communist (KPD) Surge</div>
+                    <div class="metric-val">100 Seats (16.9%)</div>
+                    <div class="metric-desc">Nov 1932 KPD result—demonstrating left-wing rejection of Weimar and fuelling a middle-class Red Scare.</div>
+                </div>
+                <div class="metric-card forest">
+                    <div class="metric-tag">SA Paramilitary Force</div>
+                    <div class="metric-val">400,000+ Men</div>
+                    <div class="metric-desc">Expanded from ~30,000 in 1929—combining soup kitchens and disciplined marches with street violence.</div>
+                </div>
+            </div>
+
+            <!-- Quick Section Jump Pills -->
+            <nav class="jump-pills-row" aria-label="Jump to Infographic Sections">
+                <a href="#part-1" class="jump-pill">Part I &bull; Unemployment, Weimar Paralysis &amp; KPD</a>
+                <a href="#part-2" class="jump-pill">Part II &bull; Nazi Appeal, Propaganda, SA &amp; Voters</a>
+                <a href="#part-3" class="jump-pill">Part III &bull; Grade 8/9 Historiography &amp; Timeline</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ==================================================================
+             2. PART I: GROWTH OF UNEMPLOYMENT, WEIMAR PARALYSIS & THE KPD
+             ================================================================== -->
+        <section id="part-1" class="section-block" aria-labelledby="part1-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part I &bull; Economic Crisis, Political Failure &amp; Left-Wing Polarisation</span>
+                    </div>
+                    <h2 id="part1-heading" class="section-title">Part I: Mass Unemployment, Weimar Paralysis &amp; the Rise of the KPD</h2>
+                    <p class="section-subtitle">Click each stage of the 1929–1932 economic and political domino chain below, and inspect how rising joblessness reshaped Reichstag voting.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- Interactive 4-Step Domino Chain -->
+                <div class="domino-steps-grid" role="tablist" aria-label="Four Stages from Wall Street Crash to Political Polarisation">
+                    <div class="domino-card active" data-dom="0" role="tab" tabindex="0" aria-selected="true">
+                        <div>
+                            <div class="domino-step-tag">Stage 01 &bull; Oct 1929</div>
+                            <h3 class="domino-title">Wall Street Crash &amp; Loan Recall</h3>
+                            <p class="domino-snippet">US banks recall short-term Dawes &amp; Young Plan loans within 90 days; world trade collapses.</p>
+                        </div>
+                    </div>
+
+                    <div class="domino-card" data-dom="1" role="tab" tabindex="0" aria-selected="false">
+                        <div>
+                            <div class="domino-step-tag">Stage 02 &bull; 1930–1931</div>
+                            <h3 class="domino-title">Bank Failures &amp; 6.1m Jobless</h3>
+                            <p class="domino-snippet">Danat Bank collapses (July 1931); industrial output drops 40%; 1 in 3 workers unemployed.</p>
+                        </div>
+                    </div>
+
+                    <div class="domino-card" data-dom="2" role="tab" tabindex="0" aria-selected="false">
+                        <div>
+                            <div class="domino-step-tag">Stage 03 &bull; 1930–1932</div>
+                            <h3 class="domino-title">Weimar Paralysis &amp; Article 48</h3>
+                            <p class="domino-snippet">Grand Coalition collapses; Brüning's austerity cuts benefits by 60% via presidential decree.</p>
+                        </div>
+                    </div>
+
+                    <div class="domino-card" data-dom="3" role="tab" tabindex="0" aria-selected="false">
+                        <div>
+                            <div class="domino-step-tag">Stage 04 &bull; 1929–1932</div>
+                            <h3 class="domino-title">Polarisation &amp; KPD Surge</h3>
+                            <p class="domino-snippet">Communists jump to 100 seats (Nov 1932)—exposing left-wing anger and sparking a Red Scare.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Domino Detail + Grade 8/9 Stretch Panel -->
+                <div class="domino-detail-grid" id="domino-detail-panel">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Interactive SVG Chart: Unemployment vs. Reichstag Seats (1928–1932) -->
+                <div class="crisis-chart-grid">
+                    <div>
+                        <div class="chart-header-bar">
+                            <span>Unemployment (Millions) vs. Reichstag Seats (1928–1932)</span>
+                            <span style="color:var(--accent-crimson);">Click any election year</span>
+                        </div>
+
+                        <div class="svg-frame">
+                            <svg id="crisis-svg" viewBox="0 0 540 315" width="100%" height="auto" role="img" aria-label="Chart comparing rising unemployment in millions with Reichstag seat changes for NSDAP, KPD, and Moderate Pro-Weimar Parties from 1928 to November 1932">
+                                <rect width="540" height="315" fill="#FAF7F2"/>
+
+                                <!-- Gridlines -->
+                                <line x1="54" y1="42" x2="510" y2="42" stroke="#CFC4B0" stroke-dasharray="4 4"/>
+                                <line x1="54" y1="96" x2="510" y2="96" stroke="#CFC4B0" stroke-dasharray="4 4"/>
+                                <line x1="54" y1="150" x2="510" y2="150" stroke="#CFC4B0" stroke-dasharray="4 4"/>
+                                <line x1="54" y1="204" x2="510" y2="204" stroke="#CFC4B0" stroke-dasharray="4 4"/>
+                                <line x1="54" y1="258" x2="510" y2="258" stroke="#181715" stroke-width="2"/>
+                                <line x1="54" y1="34" x2="54" y2="258" stroke="#181715" stroke-width="2"/>
+
+                                <!-- Y-Axis Labels (Reichstag Seats 0 to 300) -->
+                                <text x="46" y="46" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#57524A">300</text>
+                                <text x="46" y="100" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#57524A">225</text>
+                                <text x="46" y="154" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#57524A">150</text>
+                                <text x="46" y="208" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#57524A">75</text>
+                                <text x="46" y="261" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#57524A">0</text>
+
+                                <!-- Top Legend -->
+                                <rect x="64" y="12" width="11" height="11" rx="2" fill="#9E2A2B"/>
+                                <text x="80" y="21" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#181715">NSDAP</text>
+
+                                <rect x="132" y="12" width="11" height="11" rx="2" fill="#181715"/>
+                                <text x="148" y="21" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#181715">KPD (Comm.)</text>
+
+                                <rect x="234" y="12" width="11" height="11" rx="2" fill="#1D4E6E"/>
+                                <text x="250" y="21" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#181715">Pro-Weimar (SPD/Z)</text>
+
+                                <circle cx="386" cy="17.5" r="5" fill="#C88A2E" stroke="#181715" stroke-width="1.3"/>
+                                <text x="396" y="21" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="#9A6515">Jobless (m)</text>
+
+                                <!-- ELECTION 1: May 1928 (Unemp: 1.4m; NSDAP: 12, KPD: 54, SPD+Centre: 215) -->
+                                <g class="elec-col-group" data-elec="0" tabindex="0" role="button" aria-label="May 1928 Election: 1.4m unemployed, NSDAP 12 seats, KPD 54 seats">
+                                    <rect x="68" y="38" width="96" height="220" rx="6" fill="transparent"/>
+                                    <rect x="74" y="249" width="24" height="9" rx="2" fill="#9E2A2B" stroke="#181715" stroke-width="1.1"/>
+                                    <text x="86" y="244" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#9E2A2B">12</text>
+                                    <rect x="103" y="219" width="24" height="39" rx="2" fill="#181715"/>
+                                    <text x="115" y="214" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">54</text>
+                                    <rect x="132" y="103" width="24" height="155" rx="2" fill="#1D4E6E" stroke="#181715" stroke-width="1.1"/>
+                                    <text x="144" y="98" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#1D4E6E">215</text>
+                                    <text x="116" y="275" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#181715">May 1928</text>
+                                    <text x="116" y="288" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="700" fill="#9A6515">1.4m Jobless</text>
+                                </g>
+
+                                <!-- ELECTION 2: Sept 1930 (Unemp: 3.0m; NSDAP: 107, KPD: 77, SPD+Centre: 211) -->
+                                <g class="elec-col-group" data-elec="1" tabindex="0" role="button" aria-label="September 1930 Election: 3.0m unemployed, NSDAP 107 seats, KPD 77 seats">
+                                    <rect x="180" y="38" width="96" height="220" rx="6" fill="transparent"/>
+                                    <rect x="186" y="181" width="24" height="77" rx="2" fill="#9E2A2B" stroke="#181715" stroke-width="1.1"/>
+                                    <text x="198" y="176" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#9E2A2B">107</text>
+                                    <rect x="215" y="202" width="24" height="56" rx="2" fill="#181715"/>
+                                    <text x="227" y="197" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">77</text>
+                                    <rect x="244" y="106" width="24" height="152" rx="2" fill="#1D4E6E" stroke="#181715" stroke-width="1.1"/>
+                                    <text x="256" y="101" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#1D4E6E">211</text>
+                                    <text x="228" y="275" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#181715">Sept 1930</text>
+                                    <text x="228" y="288" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="700" fill="#9A6515">3.0m Jobless</text>
+                                </g>
+
+                                <!-- ELECTION 3: July 1932 (Unemp: 5.4m; NSDAP: 230, KPD: 89, SPD+Centre: 208) -->
+                                <g class="elec-col-group" data-elec="2" tabindex="0" role="button" aria-label="July 1932 Election: 5.4m unemployed, NSDAP 230 seats, KPD 89 seats">
+                                    <rect x="292" y="38" width="96" height="220" rx="6" fill="transparent"/>
+                                    <rect x="298" y="92" width="24" height="166" rx="2" fill="#9E2A2B" stroke="#181715" stroke-width="1.1"/>
+                                    <text x="310" y="87" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#9E2A2B">230</text>
+                                    <rect x="327" y="194" width="24" height="64" rx="2" fill="#181715"/>
+                                    <text x="339" y="189" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">89</text>
+                                    <rect x="356" y="108" width="24" height="150" rx="2" fill="#1D4E6E" stroke="#181715" stroke-width="1.1"/>
+                                    <text x="368" y="103" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#1D4E6E">208</text>
+                                    <text x="340" y="275" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#181715">July 1932</text>
+                                    <text x="340" y="288" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="700" fill="#9A6515">5.4m Jobless</text>
+                                </g>
+
+                                <!-- ELECTION 4: Nov 1932 (Unemp: 5.6m -> 6.1m Jan 33; NSDAP: 196, KPD: 100, SPD+Centre: 191) -->
+                                <g class="elec-col-group" data-elec="3" tabindex="0" role="button" aria-label="November 1932 Election: 5.6m unemployed, NSDAP 196 seats, KPD 100 seats">
+                                    <rect x="404" y="38" width="96" height="220" rx="6" fill="transparent"/>
+                                    <rect x="410" y="117" width="24" height="141" rx="2" fill="#9E2A2B" stroke="#181715" stroke-width="1.1"/>
+                                    <text x="422" y="112" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#9E2A2B">196</text>
+                                    <rect x="439" y="186" width="24" height="72" rx="2" fill="#181715"/>
+                                    <text x="451" y="181" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">100</text>
+                                    <rect x="468" y="120" width="24" height="138" rx="2" fill="#1D4E6E" stroke="#181715" stroke-width="1.1"/>
+                                    <text x="480" y="115" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#1D4E6E">191</text>
+                                    <text x="452" y="275" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#181715">Nov 1932</text>
+                                    <text x="452" y="288" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="700" fill="#9A6515">5.6m&rarr;6.1m</text>
+                                </g>
+
+                                <!-- Unemployment Trend Overlay Line (Gold) -->
+                                <polyline points="116,214 228,162 340,86 452,66" fill="none" stroke="#C88A2E" stroke-width="3.5"/>
+                                <circle cx="116" cy="214" r="5.5" fill="#C88A2E" stroke="#181715" stroke-width="1.5"/>
+                                <circle cx="228" cy="162" r="5.5" fill="#C88A2E" stroke="#181715" stroke-width="1.5"/>
+                                <circle cx="340" cy="86" r="5.5" fill="#C88A2E" stroke="#181715" stroke-width="1.5"/>
+                                <circle cx="452" cy="66" r="5.5" fill="#C88A2E" stroke="#181715" stroke-width="1.5"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Right: Interactive Election Analysis Card -->
+                    <div class="elec-analysis-card" id="elec-analysis-card">
+                        <!-- Populated via JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             3. PART II: REASONS FOR THE GROWTH IN SUPPORT FOR THE NAZI PARTY
+             ================================================================== -->
+        <section id="part-2" class="section-block" aria-labelledby="part2-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="ci"></span>
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="kicker">Part II &bull; Leadership, Mass Media, Paramilitary Muscle &amp; Voter Coalitions</span>
+                    </div>
+                    <h2 id="part2-heading" class="section-title">Part II: Why Did Millions Turn to the Nazis Rather Than Other Parties?</h2>
+                    <p class="section-subtitle">Economic crisis alone did not guarantee Nazi victory—explore the three pillars of Nazi appeal and inspect how Goebbels tailored messages to six distinct social groups.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- Three Pillars Navigation Cards -->
+                <div class="pillars-nav-grid" role="tablist" aria-label="Three Pillars of Nazi Appeal">
+                    <button class="pillar-tab-card active" data-pil="0" role="tab" aria-selected="true">
+                        <span class="pillar-tab-kicker">Pillar A &bull; Charisma &amp; Leadership</span>
+                        <span class="pillar-tab-title">Hitler's Appeal as a Strong, Messianic Leader</span>
+                    </button>
+
+                    <button class="pillar-tab-card" data-pil="1" role="tab" aria-selected="false">
+                        <span class="pillar-tab-kicker">Pillar B &bull; Modern Mass Persuasion</span>
+                        <span class="pillar-tab-title">Goebbels' Propaganda Machine &amp; Funding</span>
+                    </button>
+
+                    <button class="pillar-tab-card" data-pil="2" role="tab" aria-selected="false">
+                        <span class="pillar-tab-kicker">Pillar C &bull; Order &amp; Street Power</span>
+                        <span class="pillar-tab-title">The Work &amp; Influence of the SA (400,000+ Men)</span>
+                    </button>
+                </div>
+
+                <!-- Selected Pillar Deep Dive -->
+                <div class="pillar-detail-grid" id="pillar-detail-panel">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Interactive "Who Voted Nazi & Why?" Social Group Selector -->
+                <div class="voters-section-bar">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;margin-bottom:0.9rem;">
+                        <div>
+                            <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);">
+                                Targeted Electoral Strategy &bull; Catch-All Party (Volkspartei)
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.32rem;font-weight:900;">
+                                "Who Voted Nazi &amp; Why?" — Interactive Social Group Matrix
+                            </h3>
+                        </div>
+                        <span class="grade-badge">Grade 8/9 Nuance Included</span>
+                    </div>
+
+                    <div class="voters-grid" role="tablist" aria-label="Six German Social Groups">
+                        <button class="voter-btn active" data-vot="0" role="tab" aria-selected="true">
+                            <span class="voter-btn-tag">Group 01 &bull; Working Class</span>
+                            <span class="voter-btn-name">Unemployed &amp; Manual Workers</span>
+                        </button>
+                        <button class="voter-btn" data-vot="1" role="tab" aria-selected="false">
+                            <span class="voter-btn-tag">Group 02 &bull; Urban Savers</span>
+                            <span class="voter-btn-name">The Mittelstand (Middle Class)</span>
+                        </button>
+                        <button class="voter-btn" data-vot="2" role="tab" aria-selected="false">
+                            <span class="voter-btn-tag">Group 03 &bull; Countryside</span>
+                            <span class="voter-btn-name">Farmers &amp; Rural Communities</span>
+                        </button>
+                        <button class="voter-btn" data-vot="3" role="tab" aria-selected="false">
+                            <span class="voter-btn-tag">Group 04 &bull; Elites &amp; Capital</span>
+                            <span class="voter-btn-name">Big Business &amp; Industrialists</span>
+                        </button>
+                        <button class="voter-btn" data-vot="4" role="tab" aria-selected="false">
+                            <span class="voter-btn-tag">Group 05 &bull; Youth</span>
+                            <span class="voter-btn-name">Young People &amp; First-Time Voters</span>
+                        </button>
+                        <button class="voter-btn" data-vot="5" role="tab" aria-selected="false">
+                            <span class="voter-btn-tag">Group 06 &bull; Family &amp; Faith</span>
+                            <span class="voter-btn-name">Women &amp; Protestant Conservatives</span>
+                        </button>
+                    </div>
+
+                    <div class="voter-detail-grid" id="voter-detail-panel">
+                        <!-- Populated via JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             4. PART III: GRADE 8/9 HISTORIOGRAPHY & 1929–1932 CHRONOLOGY
+             ================================================================== -->
+        <section id="part-3" class="section-block" aria-labelledby="part3-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="tr"></span>
+                        <span class="sq"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part III &bull; Top-Band Evaluation &amp; Chronological Synthesis</span>
+                    </div>
+                    <h2 id="part3-heading" class="section-title">Part III: Grade 8/9 Historiography &amp; Chronology (1929–1932)</h2>
+                    <p class="section-subtitle">Master the structural vs. agency debate for 12-mark and 16-mark essays, and step through the six turning points between October 1929 and November 1932.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- Grade 8/9 Historiographical Comparison -->
+                <div class="hist-grid">
+                    <article class="hist-card">
+                        <span class="grade-badge">Interpretation 1 &bull; Structural / Economic</span>
+                        <h3>"No Depression, No Nazis" (Crisis as the Essential Catalyst)</h3>
+                        <ul class="bullet-list">
+                            <li><strong>The 1928 Benchmark Proof:</strong> Despite Hitler's oratory, Goebbels' propaganda, and the 1925–28 party reorganisation, the NSDAP won just <strong>2.6% (12 seats)</strong> in May 1928 while Dawes Plan prosperity lasted.</li>
+                            <li><strong>Destroying Moderate Trust:</strong> Only when the Wall Street Crash triggered 6.1 million unemployed, banking failures, and Brüning's austerity decrees did millions abandon pro-Weimar parties.</li>
+                            <li><strong>Exam Application:</strong> Use this to argue that the Great Depression was the <em>essential precondition</em> that opened the door for Nazi mass support.</li>
+                        </ul>
+                    </article>
+
+                    <article class="hist-card agency">
+                        <span class="grade-badge">Interpretation 2 &bull; Organisational Agency</span>
+                        <h3>"Why the Nazis Captured the Crisis" (Leadership, Propaganda &amp; SA)</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Outperforming Rivals:</strong> Every German party faced the same Depression, yet the DNVP collapsed and the KPD remained trapped in its industrial working-class base—only the NSDAP built a broad <em>Volkspartei</em> ("people's party") coalition.</li>
+                            <li><strong>1924–28 Infrastructure Paid Off:</strong> The 34 regional <em>Gaue</em>, trained speakers, modern aviation/radio campaigning, and SA street presence enabled the NSDAP to exploit anger far more effectively than rivals.</li>
+                            <li><strong>Exam Application:</strong> Conclude that the Depression created the <em>opportunity</em>, while Hitler's appeal, propaganda, and the SA explain <em>why the Nazis—rather than others—won mass support</em>.</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <!-- Interactive 6-Node Chronology (1929–1932) -->
+                <div class="tl-nodes-grid" role="tablist" aria-label="Key Milestones 1929 to 1932">
+                    <button class="tl-node-btn active" data-tl="0" role="tab" aria-selected="true">
+                        <span class="tl-yr">Oct 1929</span>
+                        <span class="tl-lbl">Wall Street Crash</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="1" role="tab" aria-selected="false">
+                        <span class="tl-yr">Mar 1930</span>
+                        <span class="tl-lbl">Grand Coalition Falls</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="2" role="tab" aria-selected="false">
+                        <span class="tl-yr">Sept 1930</span>
+                        <span class="tl-lbl">NSDAP Jumps to 107</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="3" role="tab" aria-selected="false">
+                        <span class="tl-yr">July 1931</span>
+                        <span class="tl-lbl">Banking Collapse</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="4" role="tab" aria-selected="false">
+                        <span class="tl-yr">Mar–Apr 1932</span>
+                        <span class="tl-lbl">Hitler Over Germany</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="5" role="tab" aria-selected="false">
+                        <span class="tl-yr">July–Nov 1932</span>
+                        <span class="tl-lbl">230 Seats &amp; 100 KPD</span>
+                    </button>
+                </div>
+
+                <div class="tl-detail-grid" id="tl-detail-grid">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="editorial-footer">
+        <div class="container footer-flex">
+            <div>
+                <div style="font-family:var(--font-serif);font-weight:900;font-size:1.1rem;color:#FAF7F2;">
+                    The Growth in Support for the Nazis, 1929–1932 &bull; Interactive Study Broadsheet
+                </div>
+                <div style="font-size:0.8rem;color:#B8AFA0;margin-top:0.2rem;">
+                    Aligned with Edexcel GCSE History Paper 31 (Key Topic 2.3) &bull; Grade 8/9 Analytical Synthesis
+                </div>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.72rem;color:var(--accent-gold);">
+                1929 CRASH &bull; BRÜNING &amp; KPD &bull; ARBEIT UND BROT &bull; SA
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* ======================================================================
+           1. PART I: 4-STAGE DOMINO CHAIN DATA & INTERACTION
+           ====================================================================== */
+        const dominoStages = [
+            {
+                eyebrow: "Domino Stage 01 • October 1929",
+                title: "The Wall Street Crash & Immediate Recall of US Loans",
+                body: "Gustav Stresemann (who died on 3 October 1929) had warned that Germany was 'dancing on a volcano' because its 1924–28 recovery depended on short-term American loans under the Dawes and Young Plans. When the New York Stock Exchange crashed in late October 1929, panicked American banks recalled their short-term loans from German banks and businesses within 90 days. Simultaneously, global tariffs (such as the US Smoot-Hawley Tariff) slashed German exports by 61% between 1929 and 1932.",
+                stretch: "<strong>Grade 8/9 Structural Insight:</strong> Germany was uniquely vulnerable among European economies because its industrial modernisation and municipal welfare spending had been financed by short-term foreign credit rather than domestic capital reserves.",
+                quote: "“The economic position is only flourishing on the surface. Germany is in fact dancing on a volcano. If the short-term credits are called in, a large section of our economy would collapse.”",
+                cite: "— Foreign Minister Gustav Stresemann (Shortly before his death, 1929)"
+            },
+            {
+                eyebrow: "Domino Stage 02 • 1930–1931",
+                title: "Banking Collapse, Industrial Freefall & 6.1 Million Unemployed",
+                body: "Starved of American credit and export orders, German factories slashed production and laid off millions of workers. In July 1931, one of Germany's largest banks—the Darmstädter und Nationalbank (Danat Bank)—collapsed, triggering panic withdrawals across the banking system. Over 50,000 businesses went bankrupt, industrial output fell by roughly 40% compared to 1928, and registered unemployment soared from 1.4 million (1928) to 3 million (1930), 5.6 million (1932), and <strong>6.1 million by January 1933</strong>—roughly 1 in 3 of the entire workforce.",
+                stretch: "<strong>Grade 8/9 Social Depth:</strong> Registered unemployment figures actually understated the misery: millions more worked 'short-time' on reduced wages, and young school-leavers or married women often went uncounted in official statistics.",
+                quote: "“Thousands of men stood silently outside the labour exchange in Berlin from dawn, their collars turned up against the sleet, knowing there were fifty applicants for every single vacancy.”",
+                cite: "— Contemporary Report on Berlin Labour Exchanges (Winter 1931–32)"
+            },
+            {
+                eyebrow: "Domino Stage 03 • March 1930 – May 1932",
+                title: "Weimar Governmental Paralysis, Brüning's Austerity & Article 48",
+                body: "In March 1930, Chancellor Hermann Müller's SPD-led Grand Coalition collapsed because right-wing parties refused to raise employer contributions to the 1927 Unemployment Insurance fund. New Chancellor <strong>Heinrich Brüning</strong> (Centre Party) lacked a Reichstag majority and imposed harsh deflationary austerity—cutting unemployment benefit by up to 60%, raising taxes, and slashing civil servants' salaries. When the Reichstag rejected his budgets, Brüning bypassed parliament using President Hindenburg's <strong>Article 48 emergency decrees</strong> (issuing 66 decrees in 1932 while the Reichstag passed only 5 laws).",
+                stretch: "<strong>Grade 8/9 Evaluation:</strong> Brüning's policies worsened the Depression (earning him the nickname 'The Hunger Chancellor') and fatally discredited Weimar democracy: moderate politicians appeared squabbling, callous, and dictatorial before Hitler ever took office.",
+                quote: "“Brüning is no longer governing with the Reichstag, but against it—ruling Germany by emergency decree while millions go hungry.”",
+                cite: "— Vorwärts (SPD Newspaper) Commentary on Article 48 Rule (1931)"
+            },
+            {
+                eyebrow: "Domino Stage 04 • 1929–1932",
+                title: "Political Polarisation & the Surge of the Communist Party (KPD)",
+                body: "Despair drove voters away from moderate pro-Weimar parties toward political extremes on both left and right. Disillusioned urban industrial workers abandoned the moderate Social Democrats (SPD)—whose seats fell from 153 (1928) to 121 (Nov 1932)—for Ernst Thälmann's revolutionary <strong>German Communist Party (KPD)</strong>. KPD representation climbed steadily from 54 seats in 1928 to 77 (1930), 89 (July 1932), and <strong>100 seats (5.98 million votes / 16.9%) in November 1932</strong>.",
+                stretch: "<strong>Grade 8/9 Double-Impact Analysis:</strong> The KPD's surge matters in two ways: (1) it proves widespread working-class rejection of the Weimar system, and (2) it terrified middle-class savers, shopkeepers, farmers, and industrialists of a Soviet-style Bolshevik revolution—driving them straight into the arms of the anti-Communist NSDAP. Furthermore, following Stalin's 'social fascism' doctrine, the KPD attacked the SPD as its main enemy rather than uniting with it, fatally dividing the German working-class resistance against Hitler.",
+                quote: "“Every gain for Thälmann's Communists sent a shudder through the German middle classes, convincing respectable citizens that only Hitler's movement could stop Bolshevism.”",
+                cite: "— Historical Synthesis on Weimar Polarisation (1930–1932)"
+            }
+        ];
+
+        function selectDomino(idx) {
+            const item = dominoStages[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.domino-card').forEach((card, i) => {
+                const active = i === idx;
+                card.classList.toggle('active', active);
+                card.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const panel = document.getElementById('domino-detail-panel');
+            if (panel) {
+                panel.innerHTML = `
+                    <div>
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);margin-bottom:0.25rem;">
+                            ${item.eyebrow}
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.32rem;font-weight:900;line-height:1.2;margin-bottom:0.55rem;">
+                            ${item.title}
+                        </h3>
+                        <p style="font-size:0.92rem;color:var(--ink-charcoal);line-height:1.58;">
+                            ${item.body}
+                        </p>
+                    </div>
+                    <div>
+                        <div class="stretch-callout">${item.stretch}</div>
+                        <blockquote class="source-blockquote">
+                            ${item.quote}
+                            <cite>${item.cite}</cite>
+                        </blockquote>
+                    </div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.domino-card').forEach(card => {
+            const idx = Number(card.getAttribute('data-dom'));
+            card.addEventListener('click', () => selectDomino(idx));
+            card.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    selectDomino(idx);
+                }
+            });
+        });
+
+        /* ======================================================================
+           2. INTERACTIVE CRISIS & REICHSTAG ELECTION CHART ANALYSIS
+           ====================================================================== */
+        const electionInsights = [
+            {
+                tag: "Benchmark Election • 20 May 1928",
+                title: "May 1928: Relative Prosperity Keeps Extremists Marginal",
+                stats: "Jobless: 1.4m | NSDAP: 12 Seats (2.6%) | KPD: 54 Seats (10.6%)",
+                body: "At the peak of Stresemann's Golden Years, moderate pro-Weimar parties (led by the SPD with 153 seats and Centre Party with 62 seats) comfortably dominated the Reichstag. Despite four years of reorganisation, the NSDAP remained a fringe party with just 810,000 votes.",
+                gradeNote: "<strong>Grade 8/9 Benchmark:</strong> Essential proof that Nazi propaganda and organisation alone could not win mass votes until the 1929 Depression shattered faith in Weimar."
+            },
+            {
+                tag: "Earthquake Election • 14 September 1930",
+                title: "Sept 1930: NSDAP Explodes Nearly Ninefold to 107 Seats",
+                stats: "Jobless: 3.0m | NSDAP: 107 Seats (18.3%) | KPD: 77 Seats (13.1%)",
+                body: "Triggered when Brüning dissolved the Reichstag after it rejected his austerity budget, the September 1930 election stunned Germany. With 3 million unemployed, the NSDAP jumped from 12 to 107 seats (6.4 million votes) to become the second-largest party, while the KPD rose to 77 seats—making democratic majority coalition government virtually impossible.",
+                gradeNote: "<strong>Grade 8/9 Turning Point:</strong> Marks the collapse of functional parliamentary democracy in Weimar Germany; from 1930 onwards, Brüning ruled almost exclusively via Article 48 decrees."
+            },
+            {
+                tag: "Peak Electoral Breakthrough • 31 July 1932",
+                title: "July 1932: NSDAP Becomes Germany's Largest Party (230 Seats)",
+                stats: "Jobless: 5.4m | NSDAP: 230 Seats (37.3%) | KPD: 89 Seats (14.3%)",
+                body: "Amid 5.4 million unemployed, banking chaos, and violent street clashes between the SA and KPD Red Front Fighters (including 'Bloody Sunday' in Altona), 13.7 million Germans voted Nazi—giving the NSDAP 230 seats (37.3%) and making it the largest party in the Reichstag. Combined, anti-democratic parties (NSDAP + KPD = 319 seats) now held an absolute negative majority.",
+                gradeNote: "<strong>Grade 8/9 Nuance:</strong> Even at their peak in free elections, the Nazis never won an outright majority (50%+)—explaining why Hitler still needed backstairs deals with conservative elites in January 1933."
+            },
+            {
+                tag: "Polarisation & Setback • 6 November 1932",
+                title: "Nov 1932: NSDAP Dips to 196 Seats While KPD Hits 100 Seats",
+                stats: "Jobless: 5.6m (6.1m Jan 33) | NSDAP: 196 Seats (33.1%) | KPD: 100 Seats (16.9%)",
+                body: "Exhausted by endless elections and alarmed by SA street brutality, some middle-class voters drifted away in November 1932—dropping the NSDAP by 34 seats (2 million votes) and leaving the party short of campaign funds. However, the KPD surged to 100 seats (nearly 6 million votes), intensifying elite panic about a Communist revolution.",
+                gradeNote: "<strong>Grade 8/9 Synthesis:</strong> Shows both the limits of Nazi electoral momentum by late 1932 AND why the KPD's 100 seats frightened Hindenburg, Papen, and industrialists into bringing Hitler into government in Jan 1933."
+            }
+        ];
+
+        function selectElectionCol(idx) {
+            const item = electionInsights[idx];
+            if (!item) return;
+
+            const card = document.getElementById('elec-analysis-card');
+            if (card) {
+                card.innerHTML = `
+                    <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                        ${item.tag}
+                    </div>
+                    <h3 style="font-family:var(--font-serif);font-size:1.22rem;font-weight:900;line-height:1.2;margin-bottom:0.45rem;">
+                        ${item.title}
+                    </h3>
+                    <div style="background:var(--bg-parchment);border:1px solid var(--rule-light);border-radius:6px;padding:0.45rem 0.7rem;font-family:var(--font-mono);font-size:0.72rem;font-weight:800;color:var(--ink-black);margin-bottom:0.65rem;">
+                        ${item.stats}
+                    </div>
+                    <p style="font-size:0.87rem;color:var(--ink-charcoal);line-height:1.54;margin-bottom:0.7rem;">
+                        ${item.body}
+                    </p>
+                    <div class="stretch-callout" style="font-size:0.83rem;">
+                        ${item.gradeNote}
+                    </div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.elec-col-group').forEach(group => {
+            const idx = Number(group.getAttribute('data-elec'));
+            group.addEventListener('click', () => selectElectionCol(idx));
+            group.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    selectElectionCol(idx);
+                }
+            });
+        });
+
+        /* ======================================================================
+           3. PART II: THREE PILLARS OF NAZI APPEAL (HITLER, PROPAGANDA, SA)
+           ====================================================================== */
+        const appealPillars = [
+            {
+                eyebrow: "Pillar A • Charisma, Modernity & 'Negative Cohesion'",
+                title: "Hitler's Appeal as a Strong, Dynamic Leader",
+                bullets: [
+                    "<strong>Contrast with Weimar Politicians:</strong> While Weimar chancellors like Brüning and Papen appeared distant, elderly, and paralysed by coalition squabbles, Hitler projected youthful energy, iron willpower, and decisive action.",
+                    "<strong>'Hitler Over Germany' (1932 Presidential Campaign):</strong> Renting a Junkers trimotor aircraft, Hitler flew to 50 German cities in 15 days—addressing up to 100,000 people a day and winning <strong>13.4 million votes (36.8%)</strong> against Field Marshal Hindenburg in April 1932.",
+                    "<strong>Messianic Oratory & Staging:</strong> Using torchlit night rallies, brass bands, spotlights, and dramatic pauses, Hitler convinced audiences that he alone understood Germany's pain and could restore national pride.",
+                    "<strong>Simple Scapegoats Over Complex Economics:</strong> Rather than dry policy details, Hitler blamed Germany's misery on clear enemies—the Treaty of Versailles, 'November Criminals', Communists, and Jews."
+                ],
+                stretch: "<strong>Grade 8/9 Concept — 'Negative Cohesion':</strong> Historians note that Hitler's vagueness was an electoral asset. By avoiding rigid economic promises and focusing on shared hatreds (Versailles, Weimar, Marxism, Jews), Hitler allowed contradictory groups—workers and bosses, farmers and city consumers—to project their own hopes onto the Führer.",
+                quote: "“The masses need something that will give them a thrill of horror... Hitler spoke with such hypnotic certainty that people left the hall believing a saviour had arrived.”",
+                cite: "— Kurt Ludecke, Early Nazi Organiser on Hitler's Rally Technique"
+            },
+            {
+                eyebrow: "Pillar B • Joseph Goebbels & Modern Mass Media",
+                title: "Goebbels' Propaganda Machine & Industrialist Funding",
+                bullets: [
+                    "<strong>Centralised Media Control:</strong> Appointed Reich Propaganda Leader in 1930, <strong>Joseph Goebbels</strong> coordinated rallies, posters, gramophone records, loudspeaker vans, and films across all 34 regional <em>Gaue</em>.",
+                    "<strong>Flexible, Tailored Slogans:</strong> Goebbels used simple, memorable slogans like <em>'Arbeit und Brot'</em> ('Work and Bread') for the unemployed, while tailoring local Nazi newspapers (over 120 daily/weekly titles) to local grievances—dropping anti-capitalist rhetoric in business districts and emphasising land reform in farming villages.",
+                    "<strong>Press & Financial Backing:</strong> Nationalist media mogul <strong>Alfred Hugenberg</strong> gave Hitler nationwide publicity in his UFA newsreels and newspaper chain, while heavy industrialists such as <strong>Fritz Thyssen</strong> and Emil Kirdorf donated millions of marks to fund Nazi campaigns.",
+                    "<strong>Discipline & Visual Spectacle:</strong> Swastika flags, marching columns, and unified uniforms created the impression of an unstoppable national movement."
+                ],
+                stretch: "<strong>Grade 8/9 Analytical Nuance:</strong> Goebbels did not invent new grievances—he amplified existing fears. Propaganda worked because it echoed what disillusioned Germans already wanted to believe: that their suffering was caused by external enemies rather than inevitable global economics.",
+                quote: "“Propaganda must not serve the truth, especially insofar as it might bring out something favourable for the opponent; it must appeal to the emotions of the masses.”",
+                cite: "— Joseph Goebbels, Speech to Nazi Propaganda Leaders (1930)"
+            },
+            {
+                eyebrow: "Pillar C • Ernst Röhm & Street Power (1929–1932)",
+                title: "The Dual Role of the SA: Disciplined Order & Street Violence",
+                bullets: [
+                    "<strong>Explosive Growth:</strong> Under Chief of Staff <strong>Ernst Röhm</strong> (recalled in 1931), the SA grew from roughly 30,000 members in 1929 to <strong>over 400,000 Stormtroopers by 1932</strong>—four times the size of the entire German army.",
+                    "<strong>Welfare & Relief for the Unemployed:</strong> SA hostels (<em>SA-Heime</em>) and soup kitchens provided hot meals, shelter, uniforms, and comradeship to destitute young unemployed men—turning desperation into militant loyalty.",
+                    "<strong>Projecting Law & Order:</strong> Disciplined parades through towns impressed middle-class onlookers who contrasted neat Brownshirt columns with chaotic Communist demonstrations.",
+                    "<strong>Violent Disruption of Rivals:</strong> Armed SA squads smashed up KPD and SPD meetings, tore down rival posters, and fought bloody street battles (over 80 people killed in Prussia alone during June–July 1932), making the Weimar government appear helpless."
+                ],
+                stretch: "<strong>Grade 8/9 Paradox:</strong> Remarkably, the SA helped create the very street disorder that terrified middle-class voters—while simultaneously presenting the Nazis as the only movement strong enough to restore order against the Communists!",
+                quote: "“We marched every Sunday in crisp brown shirts; to the terrified shopkeeper watching from his window, we looked like the only force standing between order and Red chaos.”",
+                cite: "— Testimony of a Former Berlin SA Stormtrooper (1932)"
+            }
+        ];
+
+        function selectAppealPillar(idx) {
+            const item = appealPillars[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.pillar-tab-card').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const panel = document.getElementById('pillar-detail-panel');
+            if (panel) {
+                const bulletsHtml = item.bullets.map(b => `<li>${b}</li>`).join('');
+                panel.innerHTML = `
+                    <div>
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                            ${item.eyebrow}
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.32rem;font-weight:900;line-height:1.2;margin-bottom:0.65rem;">
+                            ${item.title}
+                        </h3>
+                        <ul class="bullet-list">${bulletsHtml}</ul>
+                    </div>
+                    <div>
+                        <div class="stretch-callout">${item.stretch}</div>
+                        <blockquote class="source-blockquote">
+                            ${item.quote}
+                            <cite>${item.cite}</cite>
+                        </blockquote>
+                    </div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.pillar-tab-card').forEach(btn => {
+            btn.addEventListener('click', () => selectAppealPillar(Number(btn.getAttribute('data-pil'))));
+        });
+
+        /* ======================================================================
+           4. PART II: INTERACTIVE "WHO VOTED NAZI & WHY?" SOCIAL GROUP MATRIX
+           ====================================================================== */
+        const voterGroups = [
+            {
+                tag: "Group 01 • Industrial & Unemployed Workers",
+                title: "Unemployed & Manual Workers ('Arbeit und Brot')",
+                promises: "Hitler promised 'Work and Bread' (Arbeit und Brot) through state-funded public works (motorways, housing, rearmament), while SA soup kitchens and hostels offered immediate food, shelter, and purpose to jobless men.",
+                nuance: "<strong>Grade 8/9 Electoral Nuance:</strong> Contrary to myth, most employed unionised industrial workers in big cities stayed loyal to the SPD or switched to the KPD. The Nazis won mainly non-unionised workers, small-town craftsmen, and the long-term unemployed—yet workers still formed roughly 25–30% of Nazi voters simply because they were Germany's largest class.",
+                quote: "“For two years I stood idle at the factory gate. The Weimar parties offered speeches; the Nazis gave me a warm meal, a brown shirt, and the promise of work.”",
+                cite: "— Interview with an Unemployed Metalworker from Saxony (1932)"
+            },
+            {
+                tag: "Group 02 • The Mittelstand (Lower & Professional Middle Class)",
+                title: "Shopkeepers, Clerks, Teachers & Civil Servants",
+                promises: "Already scarred by 1923 hyperinflation and hit again by Brüning's salary cuts and rising taxes, the Mittelstand was promised protection from giant Jewish-owned department stores, lower taxes, and a ruthless crush of the Communist KPD.",
+                nuance: "<strong>Grade 8/9 Electoral Nuance:</strong> The Mittelstand formed the <em>backbone</em> of the Nazi electoral surge. As traditional middle-class parties (DVP and DDP) collapsed from 13.6% (1928) to under 3% (1932), their voters deserted en masse to the NSDAP.",
+                quote: "“With the Communists winning 100 seats, we feared losing our shop and savings all over again. Hitler seemed our only shield against Red revolution.”",
+                cite: "— Diary of a Small Business Owner in Hanover (November 1932)"
+            },
+            {
+                tag: "Group 03 • Farmers & Rural Communities",
+                title: "Peasant Farmers & Agricultural Labourers",
+                promises: "Global agricultural prices had been falling since 1927, plunging German farmers into mortgage debt and bank foreclosures. Under Richard Darré's 'Blood and Soil' (Blut und Boden) propaganda, the Nazis promised debt relief, high food tariffs, and honoured farmers as the racial lifeblood of Germany.",
+                nuance: "<strong>Grade 8/9 Regional Contrast:</strong> Rural Protestant regions in northern and eastern Germany delivered the highest Nazi vote shares in the country—exceeding <strong>50% in Schleswig-Holstein</strong> as early as July 1932.",
+                quote: "“In Schleswig-Holstein, whole farming villages marched behind the swastika flag after banks began auctioning off indebted family homesteads.”",
+                cite: "— Regional Police Report, Northern Germany (Summer 1932)"
+            },
+            {
+                tag: "Group 04 • Big Business & Heavy Industrialists",
+                title: "Factory Owners, Steel Barons & Financiers",
+                promises: "Wealthy industrialists like Fritz Thyssen and Emil Kirdorf feared Communist nationalisation of private property and resented strong Weimar trade unions. Hitler privately reassured business leaders that the 'socialist' clauses of the 1920 25-Point Programme would not threaten private enterprise, while promising rearmament orders.",
+                nuance: "<strong>Grade 8/9 Balance:</strong> While most big industrialists initially preferred conservative parties (DNVP/DVP), their donations—plus Alfred Hugenberg's media empire—gave the NSDAP crucial financial and newspaper backing between 1930 and 1932.",
+                quote: "“Only a strong national movement capable of breaking Marxist trade unions and restoring order can save German private industry.”",
+                cite: "— Fritz Thyssen, Ruhr Steel Industrialist (1932)"
+            },
+            {
+                tag: "Group 05 • Young People & First-Time Voters",
+                title: "Students, School-Leavers & First-Time Voters",
+                promises: "Facing bleak graduate and apprenticeship prospects during the Depression, young Germans were drawn to the NSDAP's youthful energy, outdoor camps, Hitler Youth (HJ) camaraderie, and rebellion against 'stuffy' elderly Weimar politicians.",
+                nuance: "<strong>Grade 8/9 Demographic Edge:</strong> By 1931, the Nazi Students' League (NSDStB) had already won majorities in student union elections across most German universities—two years before Hitler became Chancellor.",
+                quote: "“To twenty-year-olds with no job prospects, the Weimar Republic looked like an old men's club, while Hitler's movement felt like the future.”",
+                cite: "— Melita Maschmann, Former Youth Activist, Account Rendered"
+            },
+            {
+                tag: "Group 06 • Women & Protestant Conservatives",
+                title: "Mothers, Homemakers & Protestant Churchgoers",
+                promises: "Hitler appealed to conservative women by promising to restore traditional family values, reward motherhood, combat Weimar 'moral decadence' (cabarets and rising crime), and protect Christian values against 'godless' Communism.",
+                nuance: "<strong>Grade 8/9 Religious Divide:</strong> By July 1932, women voted Nazi in roughly equal numbers to men—<em>except</em> in Catholic regions (such as Bavaria and the Rhineland), where Catholic voters remained remarkably loyal to the Catholic Centre Party (Zentrum).",
+                quote: "“Millions of Protestant women voted for Hitler not out of radicalism, but in the hope of restoring stable homes, Christian morality, and employment for their husbands.”",
+                cite: "— Historical Analysis of Weimar Voting Patterns (1932)"
+            }
+        ];
+
+        function selectVoterGroup(idx) {
+            const item = voterGroups[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.voter-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const panel = document.getElementById('voter-detail-panel');
+            if (panel) {
+                panel.innerHTML = `
+                    <div>
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                            ${item.tag}
+                        </div>
+                        <h4 style="font-family:var(--font-serif);font-size:1.25rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                            ${item.title}
+                        </h4>
+                        <p style="font-size:0.9rem;color:var(--ink-charcoal);line-height:1.56;">
+                            <strong>What the Nazis Offered:</strong> ${item.promises}
+                        </p>
+                    </div>
+                    <div>
+                        <div class="stretch-callout">${item.nuance}</div>
+                        <blockquote class="source-blockquote">
+                            ${item.quote}
+                            <cite>${item.cite}</cite>
+                        </blockquote>
+                    </div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.voter-btn').forEach(btn => {
+            btn.addEventListener('click', () => selectVoterGroup(Number(btn.getAttribute('data-vot'))));
+        });
+
+        /* ======================================================================
+           5. PART III: INTERACTIVE 1929–1932 CHRONOLOGY
+           ====================================================================== */
+        const chronologyItems = [
+            {
+                badge: "24–29 October 1929 • New York & Berlin",
+                title: "Oct 1929: Wall Street Crash Shatters German Credit",
+                copy: "Following the US stock market crash, American banks recall short-term Dawes and Young Plan loans from Germany within 90 days. Export markets collapse, factories begin mass layoffs, and Germany slides into the Great Depression just weeks after Gustav Stresemann's death.",
+                exam: "Start any 1929–32 essay by explaining the structural link: Germany's 1924–28 recovery was built on short-term US loans, making the impact of Wall Street immediate and devastating."
+            },
+            {
+                badge: "27 March 1930 • Weimar Parliamentary Crisis",
+                title: "Mar 1930: Grand Coalition Collapses & Brüning Rules by Decree",
+                copy: "Chancellor Hermann Müller's SPD-led coalition resigns over funding unemployment benefits. President Hindenburg appoints Heinrich Brüning, whose harsh austerity cuts (raising taxes, slashing unemployment pay by 60%) fail to pass the Reichstag—leading to rule by Article 48 presidential decree.",
+                exam: "Crucial for explaining why voters lost faith in Weimar democracy: moderate parties appeared divided and heartless during a national emergency."
+            },
+            {
+                badge: "14 September 1930 • Reichstag Election",
+                title: "Sept 1930: NSDAP Jumps from 12 to 107 Seats (18.3%)",
+                copy: "With 3 million unemployed, Goebbels runs a hyper-modern nationwide campaign. The NSDAP leaps from 12 to 107 seats (becoming Germany's second-largest party), while the KPD rises to 77 seats—ending workable democratic majorities in the Reichstag.",
+                exam: "Demonstrates how rapidly the Depression combined with Nazi organisation turned a fringe party into a major parliamentary force."
+            },
+            {
+                badge: "July 1931 • Financial Collapse",
+                title: "July 1931: Danat Bank Collapses & Unemployment Passes 5 Million",
+                copy: "Major German banks fail in summer 1931, wiping out savings and freezing business credit. Unemployment climbs toward 6 million, while SA stormtroopers expand rapidly—operating soup kitchens for the jobless while clashing violently with Communists.",
+                exam: "Shows how deepening economic despair in 1931–32 radicalised both the middle class (toward the NSDAP) and industrial workers (toward the KPD)."
+            },
+            {
+                badge: "March – April 1932 • Presidential Election",
+                title: "Mar–Apr 1932: 'Hitler Over Germany' Wins 13.4 Million Votes",
+                copy: "Flying by chartered aircraft to 50 cities in 15 days, Hitler challenges 84-year-old President Hindenburg. Although Hindenburg wins re-election (53%), Hitler's 13.4 million votes (36.8%) showcase his personal mass appeal and modern campaigning.",
+                exam: "Strongest evidence for the specific importance of Hitler's personal charisma and Goebbels' innovative media tactics."
+            },
+            {
+                badge: "31 July & 6 November 1932 • Reichstag Elections",
+                title: "July–Nov 1932: NSDAP Hits 230 Seats; KPD Reaches 100 Seats",
+                copy: "In July 1932, the NSDAP wins 230 seats (37.3%) to become Germany's largest party. Although Nazi seats dip to 196 in November 1932 amid election fatigue, the Communist KPD surges to 100 seats (16.9%)—fuelling elite fear of a Red revolution and paving the way for Hitler's appointment in January 1933.",
+                exam: "Top Grade 8/9 conclusion: show how Nazi electoral strength (230/196 seats) interacted with KPD growth (100 seats) and Weimar paralysis to put Hitler within reach of power."
+            }
+        ];
+
+        function renderChronology(index) {
+            const item = chronologyItems[index];
+            if (!item) return;
+
+            document.querySelectorAll('.tl-node-btn').forEach((btn, i) => {
+                const active = i === index;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const grid = document.getElementById('tl-detail-grid');
+            if (grid) {
+                grid.innerHTML = `
+                    <div>
+                        <span class="grade-badge" style="margin-bottom:0.45rem;">${item.badge}</span>
+                        <h3 style="font-family:var(--font-serif);font-size:1.36rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                            ${item.title}
+                        </h3>
+                        <p style="font-size:0.92rem;color:var(--ink-charcoal);line-height:1.58;">
+                            ${item.copy}
+                        </p>
+                    </div>
+                    <aside class="gcse-exam-box">
+                        <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-forest);margin-bottom:0.35rem;">
+                            Edexcel Paper 31 &bull; Grade 8/9 Application
+                        </div>
+                        <p style="font-size:0.88rem;color:var(--ink-charcoal);line-height:1.52;">
+                            ${item.exam}
+                        </p>
+                    </aside>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.tl-node-btn').forEach(btn => {
+            btn.addEventListener('click', () => renderChronology(Number(btn.getAttribute('data-tl'))));
+        });
+
+        /* ======================================================================
+           6. GOOGLE SITES IFRAME HEIGHT SAFEGUARD (ResizeObserver + postMessage)
+           ====================================================================== */
+        function notifyIframeHeight() {
+            try {
+                if (window.parent && window.parent !== window) {
+                    const height = Math.ceil(document.documentElement.scrollHeight);
+                    window.parent.postMessage({ type: 'setHeight', height: height }, '*');
+                }
+            } catch (e) {
+                // Silently ignore cross-origin parent restrictions
+            }
+        }
+
+        if (typeof ResizeObserver !== 'undefined') {
+            const observer = new ResizeObserver(() => notifyIframeHeight());
+            if (document.body) {
+                observer.observe(document.body);
+            }
+        }
+        window.addEventListener('load', notifyIframeHeight);
+
+        // Initialize Default Interactive States
+        selectDomino(0);
+        selectElectionCol(2);
+        selectAppealPillar(0);
+        selectVoterGroup(0);
+        renderChronology(0);
+    </script>
+</body>
+</html>

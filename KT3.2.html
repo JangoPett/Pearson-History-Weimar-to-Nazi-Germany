@@ -1,0 +1,1670 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Nazi Police State, 1933–1939: Terror, Surveillance &amp; Control of the Law</title>
+    <!-- Google Fonts: Playfair Display, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           1. ARCHIVAL 1920s BROADSHEET + BAUHAUS TOKENS & GOOGLE SITES SAFE FLOW
+           ========================================================================== */
+        :root {
+            --bg-parchment: #F4EFE6;
+            --bg-parchment-deep: #E8E0D2;
+            --bg-card: #FAF7F2;
+            --ink-black: #181715;
+            --ink-charcoal: #2D2A26;
+            --ink-muted: #57524A;
+            --ink-faint: #847B6F;
+            --rule-light: #CFC4B0;
+            --rule-heavy: #181715;
+
+            --accent-crimson: #9E2A2B;
+            --accent-crimson-soft: rgba(158, 42, 43, 0.11);
+            --accent-gold: #C88A2E;
+            --accent-gold-soft: rgba(200, 138, 46, 0.16);
+            --accent-blue: #1D4E6E;
+            --accent-blue-soft: rgba(29, 78, 110, 0.12);
+            --accent-forest: #2E5A44;
+            --accent-forest-soft: rgba(46, 90, 68, 0.12);
+
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+
+            --shadow-card: 0 4px 16px rgba(24, 23, 21, 0.06), 0 1px 3px rgba(24, 23, 21, 0.08);
+            --shadow-elevated: 0 12px 26px rgba(24, 23, 21, 0.14);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 14px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            height: auto;
+            min-height: 0;
+        }
+
+        body {
+            background-color: var(--bg-parchment);
+            color: var(--ink-black);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.62;
+            -webkit-font-smoothing: antialiased;
+            background-image: radial-gradient(rgba(24, 23, 21, 0.045) 1px, transparent 0);
+            background-size: 24px 24px;
+            display: flow-root;
+        }
+
+        /* Prevent Grid & Flex blowout inside constrained Google Sites iframes */
+        .hero-metrics-grid > *,
+        .terror-pillars-grid > *,
+        .terror-split-grid > *,
+        .legal-steps-grid > *,
+        .legal-matrix-grid > *,
+        .dual-pill-row > *,
+        .scenario-tabs-grid > *,
+        .scenario-flow-grid > *,
+        .hist-compare-grid > *,
+        .tl-nodes-grid > *,
+        .tl-detail-grid > * {
+            min-width: 0;
+        }
+
+        /* Top Weimar/Nazi Tricolor & Bauhaus Accent Bar */
+        .masthead-ribbon {
+            display: flex;
+            width: 100%;
+            height: 9px;
+        }
+        .masthead-ribbon span:nth-child(1) { flex: 2; background: #181715; }
+        .masthead-ribbon span:nth-child(2) { flex: 2; background: #9E2A2B; }
+        .masthead-ribbon span:nth-child(3) { flex: 2; background: #C88A2E; }
+        .masthead-ribbon span:nth-child(4) { flex: 1; background: #1D4E6E; }
+
+        .container {
+            width: 100%;
+            max-width: 1150px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+            min-width: 0;
+        }
+
+        .section-block {
+            margin-top: 3.4rem;
+            position: relative;
+            clear: both;
+        }
+
+        .section-header {
+            border-top: 3px solid var(--ink-black);
+            border-bottom: 1.5px solid var(--rule-light);
+            padding: 1.2rem 0;
+            margin-bottom: 1.75rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 1rem;
+        }
+
+        .bauhaus-shapes {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 0.45rem;
+        }
+        .bauhaus-shapes .sq { width: 10px; height: 10px; background: var(--accent-crimson); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .ci { width: 10px; height: 10px; border-radius: 50%; background: var(--accent-blue); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .tr {
+            width: 0; height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-bottom: 10px solid var(--accent-gold);
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .kicker {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            margin-left: 4px;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(1.68rem, 3vw, 2.32rem);
+            font-weight: 900;
+            line-height: 1.13;
+            letter-spacing: -0.02em;
+            overflow-wrap: break-word;
+        }
+
+        .section-subtitle {
+            font-family: var(--font-serif);
+            font-style: italic;
+            color: var(--ink-muted);
+            font-size: 1.03rem;
+            margin-top: 0.35rem;
+            max-width: 78ch;
+        }
+
+        .panel-shell {
+            background: var(--bg-card);
+            border: 2px solid var(--ink-black);
+            border-radius: var(--radius-lg);
+            padding: 1.6rem;
+            box-shadow: var(--shadow-card);
+            height: auto;
+        }
+
+        .grade-badge {
+            display: inline-block;
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.22rem 0.55rem;
+            border-radius: 4px;
+            background: var(--accent-gold-soft);
+            color: #7D510E;
+            border: 1px solid rgba(200, 138, 46, 0.45);
+        }
+
+        .stretch-callout {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-gold);
+            border-radius: 0 8px 8px 0;
+            padding: 0.9rem 1.05rem;
+            font-size: 0.86rem;
+            color: var(--ink-charcoal);
+            line-height: 1.52;
+        }
+
+        .source-blockquote {
+            margin-top: 0.75rem;
+            background: var(--bg-parchment-deep);
+            border-left: 4px solid var(--accent-crimson);
+            padding: 0.75rem 0.95rem;
+            border-radius: 0 6px 6px 0;
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 0.9rem;
+            color: var(--ink-black);
+        }
+
+        .source-blockquote cite {
+            display: block;
+            font-family: var(--font-mono);
+            font-style: normal;
+            font-size: 0.67rem;
+            font-weight: 700;
+            color: var(--ink-muted);
+            margin-top: 0.35rem;
+        }
+
+        .bullet-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .bullet-list li {
+            font-size: 0.89rem;
+            color: var(--ink-charcoal);
+            padding-left: 1.15rem;
+            position: relative;
+            line-height: 1.5;
+        }
+
+        .bullet-list li::before {
+            content: "▪";
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: var(--accent-crimson);
+            font-weight: 900;
+        }
+
+        /* ==========================================================================
+           2. BROADSHEET MASTHEAD & KEY METRICS STRIP
+           ========================================================================== */
+        .hero-masthead {
+            background: var(--bg-card);
+            border-bottom: 3px solid var(--ink-black);
+            padding: 1.9rem 0 2.6rem;
+            margin-bottom: 2.3rem;
+            display: flow-root;
+        }
+
+        .archival-dateline {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.6rem 1.2rem;
+            padding-bottom: 0.8rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--rule-light);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--ink-muted);
+        }
+
+        .hero-headline {
+            font-family: var(--font-serif);
+            font-size: clamp(2.05rem, 4.1vw, 3.45rem);
+            font-weight: 900;
+            line-height: 1.07;
+            letter-spacing: -0.025em;
+            margin: 0.4rem 0 0.9rem;
+            overflow-wrap: break-word;
+        }
+
+        .hero-headline .hl-crimson { color: var(--accent-crimson); }
+        .hero-headline .hl-gold { color: var(--accent-gold); font-style: italic; }
+
+        .hero-lead {
+            font-size: 1.02rem;
+            color: var(--ink-charcoal);
+            max-width: 82ch;
+            margin-bottom: 1.65rem;
+        }
+
+        .hero-metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.65rem;
+        }
+
+        .metric-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            box-shadow: var(--shadow-card);
+        }
+
+        .metric-card.gold { border-top-color: var(--accent-gold); }
+        .metric-card.blue { border-top-color: var(--accent-blue); }
+        .metric-card.forest { border-top-color: var(--accent-forest); }
+
+        .metric-tag {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+            letter-spacing: 0.05em;
+        }
+
+        .metric-val {
+            font-family: var(--font-serif);
+            font-size: 1.46rem;
+            font-weight: 900;
+            color: var(--ink-black);
+            line-height: 1.15;
+            margin: 0.22rem 0;
+        }
+
+        .metric-desc {
+            font-size: 0.81rem;
+            color: var(--ink-muted);
+            line-height: 1.4;
+        }
+
+        .jump-pills-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .jump-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background: var(--bg-parchment-deep);
+            color: var(--ink-black);
+            border: 1.5px solid var(--ink-black);
+            border-radius: 999px;
+            padding: 0.45rem 0.9rem;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .jump-pill:hover {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            transform: translateY(-1px);
+        }
+
+        /* ==========================================================================
+           3. PART I: APPARATUS OF TERROR — THE SS, GESTAPO & CONCENTRATION CAMPS
+           ========================================================================== */
+        .terror-pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0.95rem;
+            margin-bottom: 1.35rem;
+        }
+
+        .terror-tab-btn {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            cursor: pointer;
+            text-align: left;
+            transition: all 0.2s ease;
+        }
+
+        .terror-tab-btn:nth-child(2) { border-top-color: var(--accent-blue); }
+        .terror-tab-btn:nth-child(3) { border-top-color: var(--accent-gold); }
+
+        .terror-tab-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .terror-tab-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+        }
+
+        .terror-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        .terror-tab-btn.active .terror-kicker {
+            color: var(--accent-gold);
+        }
+
+        .terror-title {
+            font-family: var(--font-serif);
+            font-size: 1.12rem;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .terror-split-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.22fr) minmax(0, 1.03fr);
+            gap: 1.45rem;
+            align-items: start;
+        }
+
+        .terror-detail-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-left: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+        }
+
+        .svg-diagram-box {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.1rem;
+        }
+
+        .chart-header-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.4rem;
+            margin-bottom: 0.6rem;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+        }
+
+        .svg-frame {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-radius: 8px;
+            padding: 0.4rem;
+            width: 100%;
+        }
+
+        .svg-frame svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .svg-node-trigger {
+            cursor: pointer;
+        }
+
+        /* ==========================================================================
+           4. PART II: NAZI CONTROL OF THE LEGAL SYSTEM ("GLEICHSCHALTUNG" OF LAW)
+           ========================================================================== */
+        .legal-steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.85rem;
+            margin-bottom: 1.4rem;
+        }
+
+        .legal-step-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 5px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 0.95rem;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+        }
+
+        .legal-step-card:nth-child(2) { border-top-color: var(--accent-gold); }
+        .legal-step-card:nth-child(3) { border-top-color: var(--accent-crimson); }
+        .legal-step-card:nth-child(4) { border-top-color: var(--accent-forest); }
+
+        .legal-step-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .legal-step-card.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+        }
+
+        .legal-step-tag {
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            margin-bottom: 0.22rem;
+        }
+
+        .legal-step-card.active .legal-step-tag {
+            color: var(--accent-gold);
+        }
+
+        .legal-step-title {
+            font-family: var(--font-serif);
+            font-size: 1.03rem;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 0.35rem;
+        }
+
+        .legal-step-sub {
+            font-size: 0.81rem;
+            color: var(--ink-muted);
+            line-height: 1.4;
+        }
+
+        .legal-step-card.active .legal-step-sub {
+            color: #DCD4C6;
+        }
+
+        .legal-detail-banner {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-left: 6px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+            margin-bottom: 1.65rem;
+        }
+
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin: 0.85rem 0 1.25rem;
+        }
+
+        .filter-btn {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--rule-light);
+            border-radius: 999px;
+            padding: 0.46rem 0.92rem;
+            font-family: var(--font-mono);
+            font-size: 0.71rem;
+            font-weight: 700;
+            cursor: pointer;
+            color: var(--ink-black);
+            transition: all 0.2s ease;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--ink-black);
+        }
+
+        .filter-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            border-color: var(--ink-black);
+        }
+
+        .legal-matrix-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1rem;
+        }
+
+        .legal-comp-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        .dual-pill-row {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.6rem;
+        }
+
+        .weimar-box {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-blue);
+            border-radius: 0 6px 6px 0;
+            padding: 0.65rem 0.75rem;
+            font-size: 0.83rem;
+        }
+
+        .nazi-box {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-crimson);
+            border-radius: 0 6px 6px 0;
+            padding: 0.65rem 0.75rem;
+            font-size: 0.83rem;
+        }
+
+        /* ==========================================================================
+           5. PART III: INTERACTIVE CASE SCENARIOS & GRADE 8/9 HISTORIOGRAPHY
+           ========================================================================== */
+        .scenario-tabs-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.75rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .scen-btn {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--rule-light);
+            border-radius: 8px;
+            padding: 0.75rem 0.7rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .scen-btn:hover {
+            border-color: var(--ink-black);
+        }
+
+        .scen-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            border-color: var(--ink-black);
+        }
+
+        .scen-tag {
+            font-family: var(--font-mono);
+            font-size: 0.64rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .scen-btn.active .scen-tag {
+            color: var(--accent-gold);
+        }
+
+        .scen-title {
+            font-family: var(--font-serif);
+            font-size: 0.98rem;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .scenario-flow-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.85rem;
+            background: var(--bg-parchment-deep);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.15rem;
+            margin-bottom: 1.75rem;
+        }
+
+        .flow-step-card {
+            background: var(--bg-card);
+            border: 1.5px solid var(--ink-black);
+            border-top: 4px solid var(--accent-blue);
+            border-radius: 7px;
+            padding: 0.85rem;
+        }
+
+        .flow-step-card:nth-child(2) { border-top-color: var(--accent-crimson); }
+        .flow-step-card:nth-child(3) { border-top-color: var(--accent-gold); }
+        .flow-step-card:nth-child(4) { border-top-color: var(--accent-forest); }
+
+        .hist-compare-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.2rem;
+        }
+
+        .hist-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.2rem;
+        }
+
+        .hist-card.revisionist {
+            border-top-color: var(--accent-blue);
+        }
+
+        .hist-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.18rem;
+            font-weight: 900;
+            margin: 0.3rem 0 0.55rem;
+        }
+
+        /* ==========================================================================
+           6. PART IV: INTERACTIVE 1933–1939 CHRONOLOGY & EXAM APPLICATION
+           ========================================================================== */
+        .tl-nodes-grid {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 0.6rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .tl-node-btn {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--rule-light);
+            border-radius: var(--radius-md);
+            padding: 0.72rem 0.55rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .tl-node-btn:hover {
+            border-color: var(--ink-black);
+        }
+
+        .tl-node-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            border-color: var(--ink-black);
+            box-shadow: 0 4px 12px rgba(24, 23, 21, 0.2);
+        }
+
+        .tl-yr {
+            font-family: var(--font-mono);
+            font-size: 0.79rem;
+            font-weight: 800;
+            color: var(--accent-crimson);
+            display: block;
+        }
+
+        .tl-node-btn.active .tl-yr {
+            color: var(--accent-gold);
+        }
+
+        .tl-lbl {
+            font-size: 0.74rem;
+            font-weight: 600;
+            line-height: 1.24;
+            margin-top: 0.22rem;
+            display: block;
+        }
+
+        .tl-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+        }
+
+        .gcse-exam-box {
+            background: var(--bg-card);
+            border: 1.5px solid var(--accent-forest);
+            border-left: 6px solid var(--accent-forest);
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.15rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* ==========================================================================
+           7. FOOTER & RESPONSIVE BREAKPOINTS (<=1024px & <=640px)
+           ========================================================================== */
+        .editorial-footer {
+            background: var(--ink-black);
+            color: var(--bg-parchment-deep);
+            border-top: 5px solid var(--accent-crimson);
+            margin-top: 3.8rem;
+            padding: 2rem 0;
+        }
+
+        .footer-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-metrics-grid,
+            .legal-steps-grid,
+            .scenario-tabs-grid,
+            .scenario-flow-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .terror-split-grid,
+            .legal-matrix-grid,
+            .hist-compare-grid,
+            .tl-detail-grid {
+                grid-template-columns: 1fr;
+            }
+            .terror-pillars-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-metrics-grid,
+            .terror-pillars-grid,
+            .legal-steps-grid,
+            .dual-pill-row,
+            .scenario-tabs-grid,
+            .scenario-flow-grid {
+                grid-template-columns: 1fr;
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Weimar/Nazi Tricolor & Bauhaus Accent Bar -->
+    <div class="masthead-ribbon" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- ======================================================================
+         1. BROADSHEET MASTHEAD & KEY METRICS STRIP
+         ====================================================================== -->
+    <header class="hero-masthead" id="top">
+        <div class="container">
+            <div class="archival-dateline">
+                <span>ARCHIVAL DOSSIER // 1933–1939 &bull; KEY TOPIC 3.2: NAZI CONTROL &amp; DICTATORSHIP</span>
+                <span>EDEXCEL GCSE HISTORY PAPER 31 &bull; WEIMAR &amp; NAZI GERMANY, 1918–39</span>
+                <span>PRINZ-ALBRECHT-STRASSE &bull; DACHAU &bull; VOLKSGERICHTSHOF</span>
+            </div>
+
+            <div class="bauhaus-shapes" aria-hidden="true">
+                <span class="sq"></span>
+                <span class="ci"></span>
+                <span class="tr"></span>
+                <span class="kicker">Key Topic 3.2 &bull; SS-Gestapo Surveillance, Camps &amp; Nazified Justice</span>
+            </div>
+
+            <h1 class="hero-headline">
+                The Nazi <span class="hl-crimson">Police State</span>: Terror, Surveillance &amp; <span class="hl-gold">Control of the Law</span>
+            </h1>
+
+            <p class="hero-lead">
+                Between 1933 and 1939, Adolf Hitler and Reichsführer-SS <strong>Heinrich Himmler</strong> transformed Germany into a tightly policed totalitarian state where dissent carried lethal risk. By fusing the elite <strong>SS</strong>, the plainclothes <strong>Gestapo</strong>, an expanding network of <strong>concentration camps</strong>, and a thoroughly Nazified <strong>legal system</strong> capped by the notorious <strong>People's Court</strong>, the regime ensured that Germans were watched—and policed themselves—at every level of daily life.
+            </p>
+
+            <!-- Headline Key Metrics Strip -->
+            <div class="hero-metrics-grid" aria-label="Headline Nazi Police State Metrics">
+                <div class="metric-card">
+                    <div class="metric-tag">Heinrich Himmler's Elite</div>
+                    <div class="metric-val">240,000+ SS Men</div>
+                    <div class="metric-desc">Expanded from 52,000 (1933) to over 240,000 by 1939; bound by personal oath of loyalty to Hitler.</div>
+                </div>
+                <div class="metric-card blue">
+                    <div class="metric-tag">Secret State Police</div>
+                    <div class="metric-val">~30,000 Gestapo</div>
+                    <div class="metric-desc">Policed 65+ million Germans without uniforms or warrants by relying on networks of ordinary informers.</div>
+                </div>
+                <div class="metric-card gold">
+                    <div class="metric-tag">March 1933 &bull; First Camp</div>
+                    <div class="metric-val">Dachau Opened</div>
+                    <div class="metric-desc">Model camp run by SS Death's Head Units for political opponents, "undesirables", and Jews.</div>
+                </div>
+                <div class="metric-card forest">
+                    <div class="metric-tag">April 1934 &bull; Nazi Justice</div>
+                    <div class="metric-val">People's Court</div>
+                    <div class="metric-desc"><em>Volksgerichtshof</em> tried treason in secret without juries or appeals; judges forced into NSRB.</div>
+                </div>
+            </div>
+
+            <!-- Quick-Jump Navigation Bar -->
+            <nav class="jump-pills-row" aria-label="Jump to Infographic Sections">
+                <a href="#part-1" class="jump-pill">Part I &bull; The SS, Gestapo &amp; Concentration Camps</a>
+                <a href="#part-2" class="jump-pill">Part II &bull; Nazi Control of the Legal System</a>
+                <a href="#part-3" class="jump-pill">Part III &bull; Case Scenarios &amp; Historiography</a>
+                <a href="#part-4" class="jump-pill">Part IV &bull; 1933–1939 Chronology</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ==================================================================
+             2. PART I: THE APPARATUS OF TERROR — SS, GESTAPO & CONCENTRATION CAMPS
+             ================================================================== -->
+        <section id="part-1" class="section-block" aria-labelledby="part1-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part I &bull; Himmler's Security Empire (1933–1939)</span>
+                    </div>
+                    <h2 id="part1-heading" class="section-title">Part I: The Apparatus of Terror — The SS, Gestapo &amp; Concentration Camps</h2>
+                    <p class="section-subtitle">Select each pillar of the Nazi terror apparatus below or click any branch in the Himmler command diagram to inspect how surveillance and detention operated.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- Three-Pillar Navigation Tabs -->
+                <div class="terror-pillars-grid" role="tablist" aria-label="Three Pillars of the Nazi Police State">
+                    <button class="terror-tab-btn active" data-ter="0" role="tab" aria-selected="true">
+                        <span class="terror-kicker">Pillar 01 &bull; Schutzstaffel</span>
+                        <span class="terror-title">The SS: Himmler's Loyal Elite &amp; Police Empire</span>
+                    </button>
+
+                    <button class="terror-tab-btn" data-ter="1" role="tab" aria-selected="false">
+                        <span class="terror-kicker">Pillar 02 &bull; Geheime Staatspolizei</span>
+                        <span class="terror-title">The Gestapo: Secret Surveillance &amp; Informers</span>
+                    </button>
+
+                    <button class="terror-tab-btn" data-ter="2" role="tab" aria-selected="false">
+                        <span class="terror-kicker">Pillar 03 &bull; Konzentrationslager</span>
+                        <span class="terror-title">Concentration Camps: Political &amp; "Undesirable" Detainees</span>
+                    </button>
+                </div>
+
+                <!-- Split Grid: Left Deep-Dive Content + Right Archival Hierarchy SVG -->
+                <div class="terror-split-grid">
+                    <div class="terror-detail-card" id="terror-detail-panel">
+                        <!-- Populated via JS -->
+                    </div>
+
+                    <div class="svg-diagram-box">
+                        <div class="chart-header-bar">
+                            <span>Centralisation of Nazi Terror Under Himmler</span>
+                            <span style="color:var(--accent-crimson);">Click any branch</span>
+                        </div>
+
+                        <div class="svg-frame">
+                            <svg id="police-hierarchy-svg" viewBox="0 0 520 350" width="100%" height="auto" role="img" aria-label="Command hierarchy showing Adolf Hitler at the top, Heinrich Himmler unifying the SS, Gestapo, and Concentration Camps">
+                                <rect width="520" height="350" fill="#FAF7F2"/>
+
+                                <!-- Vertical Spine: Hitler -> Himmler -->
+                                <line x1="260" y1="54" x2="260" y2="82" stroke="#181715" stroke-width="2.5"/>
+                                <polygon points="260,86 254,76 266,76" fill="#181715"/>
+
+                                <!-- Branching Lines: Himmler -> 3 Pillars -->
+                                <line x1="260" y1="146" x2="260" y2="168" stroke="#181715" stroke-width="2.2"/>
+                                <line x1="88" y1="168" x2="432" y2="168" stroke="#181715" stroke-width="2.2"/>
+                                <line x1="88" y1="168" x2="88" y2="190" stroke="#181715" stroke-width="2.2"/>
+                                <line x1="260" y1="168" x2="260" y2="190" stroke="#181715" stroke-width="2.2"/>
+                                <line x1="432" y1="168" x2="432" y2="190" stroke="#181715" stroke-width="2.2"/>
+
+                                <!-- Bottom Informer / Block Warden Base Bar -->
+                                <line x1="260" y1="274" x2="260" y2="294" stroke="#9E2A2B" stroke-width="2" stroke-dasharray="4 3"/>
+
+                                <!-- Top Box: Adolf Hitler -->
+                                <rect x="64" y="10" width="392" height="44" rx="7" fill="#181715"/>
+                                <text x="260" y="28" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#C88A2E">SUPREME AUTHORITY &bull; FÜHRERPRINZIP</text>
+                                <text x="260" y="44" text-anchor="middle" font-family="Playfair Display, serif" font-size="13.5" font-weight="900" fill="#FAF7F2">Adolf Hitler (Above All Written Law)</text>
+
+                                <!-- Level 2 Box: Heinrich Himmler -->
+                                <rect x="44" y="86" width="432" height="60" rx="8" fill="#9E2A2B" stroke="#181715" stroke-width="2"/>
+                                <text x="260" y="106" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#FAF7F2">REICHSFÜHRER-SS &amp; CHIEF OF GERMAN POLICE (JUNE 1936)</text>
+                                <text x="260" y="124" text-anchor="middle" font-family="Playfair Display, serif" font-size="14" font-weight="900" fill="#FAF7F2">Heinrich Himmler (RSHA Created Sept 1939)</text>
+                                <text x="260" y="138" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" fill="#F4EFE6">Merged Party SS with State Police Forces</text>
+
+                                <!-- Branch 1: The SS -->
+                                <g class="svg-node-trigger" data-ter="0" tabindex="0" role="button" aria-label="Select Pillar 1: The SS">
+                                    <rect x="14" y="190" width="148" height="84" rx="7" fill="#181715" stroke="#9E2A2B" stroke-width="2"/>
+                                    <text x="88" y="210" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#C88A2E">THE SS</text>
+                                    <text x="88" y="227" text-anchor="middle" font-family="Playfair Display, serif" font-size="12" font-weight="900" fill="#FAF7F2">240,000+ Men</text>
+                                    <text x="88" y="243" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" fill="#DCD4C6">SD Intelligence</text>
+                                    <text x="88" y="255" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" fill="#DCD4C6">Waffen-SS &amp; Racial</text>
+                                    <text x="88" y="267" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" fill="#DCD4C6">Purification</text>
+                                </g>
+
+                                <!-- Branch 2: The Gestapo -->
+                                <g class="svg-node-trigger" data-ter="1" tabindex="0" role="button" aria-label="Select Pillar 2: The Gestapo">
+                                    <rect x="186" y="190" width="148" height="84" rx="7" fill="#1D4E6E" stroke="#181715" stroke-width="2"/>
+                                    <text x="260" y="210" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#FAF7F2">THE GESTAPO</text>
+                                    <text x="260" y="227" text-anchor="middle" font-family="Playfair Display, serif" font-size="12" font-weight="900" fill="#FAF7F2">Secret Police</text>
+                                    <text x="260" y="243" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" fill="#DCE8F0">Göring &rarr; Heydrich</text>
+                                    <text x="260" y="255" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" fill="#DCE8F0">Schutzhaft (No Trial)</text>
+                                    <text x="260" y="267" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" fill="#DCE8F0">Phone &amp; Mail Taps</text>
+                                </g>
+
+                                <!-- Branch 3: Concentration Camps -->
+                                <g class="svg-node-trigger" data-ter="2" tabindex="0" role="button" aria-label="Select Pillar 3: Concentration Camps">
+                                    <rect x="358" y="190" width="148" height="84" rx="7" fill="#C88A2E" stroke="#181715" stroke-width="2"/>
+                                    <text x="432" y="210" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#181715">CAMPS (KL)</text>
+                                    <text x="432" y="227" text-anchor="middle" font-family="Playfair Display, serif" font-size="12" font-weight="900" fill="#181715">Dachau &amp; Beyond</text>
+                                    <text x="432" y="243" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" font-weight="700" fill="#181715">SS Death's Head Units</text>
+                                    <text x="432" y="255" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" font-weight="700" fill="#181715">Political Opponents</text>
+                                    <text x="432" y="267" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" font-weight="700" fill="#181715">&amp; "Undesirables"</text>
+                                </g>
+
+                                <!-- Grassroots Surveillance Foundation -->
+                                <rect x="28" y="294" width="464" height="44" rx="6" fill="#E8E0D2" stroke="#181715" stroke-width="1.5"/>
+                                <text x="260" y="313" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#9E2A2B">GRASSROOTS SURVEILLANCE NET</text>
+                                <text x="260" y="328" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="600" fill="#181715">Block Wardens (Blockleiter) &bull; Workplace Spies &bull; Civilian Denunciations</text>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             3. PART II: NAZI CONTROL OF THE LEGAL SYSTEM
+             ================================================================== -->
+        <section id="part-2" class="section-block" aria-labelledby="part2-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="ci"></span>
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="kicker">Part II &bull; Gleichschaltung of the Courts, Judges &amp; Lawyers</span>
+                    </div>
+                    <h2 id="part2-heading" class="section-title">Part II: Nazi Control of the Legal System (1933–1939)</h2>
+                    <p class="section-subtitle">Click each of the four methods by which the Nazis destroyed judicial independence, and compare Weimar justice with the Nazi legal system.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- 4-Card Legal Control Selector -->
+                <div class="legal-steps-grid" role="tablist" aria-label="Four Methods of Nazi Legal Control">
+                    <div class="legal-step-card active" data-leg="0" role="tab" tabindex="0" aria-selected="true">
+                        <div class="legal-step-tag">Method 01 &bull; Purges &amp; NSRB</div>
+                        <h3 class="legal-step-title">National Socialist League (NSRB)</h3>
+                        <p class="legal-step-sub">Judges and lawyers forced to join the Nazi legal league; Jewish &amp; democratic judges sacked.</p>
+                    </div>
+
+                    <div class="legal-step-card" data-leg="1" role="tab" tabindex="0" aria-selected="false">
+                        <div class="legal-step-tag">Method 02 &bull; Trial Rules</div>
+                        <h3 class="legal-step-title">Abolition of Juries &amp; Defence</h3>
+                        <p class="legal-step-sub">Trial by jury abolished; Nazi judges alone decided guilt, sentencing, and ideological loyalty.</p>
+                    </div>
+
+                    <div class="legal-step-card" data-leg="2" role="tab" tabindex="0" aria-selected="false">
+                        <div class="legal-step-tag">Method 03 &bull; April 1934</div>
+                        <h3 class="legal-step-title">The People's Court (Volksgerichtshof)</h3>
+                        <p class="legal-step-sub">Created after the Reichstag Fire acquittal to try treason in secret with no right of appeal.</p>
+                    </div>
+
+                    <div class="legal-step-card" data-leg="3" role="tab" tabindex="0" aria-selected="false">
+                        <div class="legal-step-tag">Method 04 &bull; Schutzhaft</div>
+                        <h3 class="legal-step-title">Gestapo Bypassing the Courts</h3>
+                        <p class="legal-step-sub">Even acquitted prisoners were re-arrested at the courtroom door under "protective custody".</p>
+                    </div>
+                </div>
+
+                <!-- Dynamic Legal Detail Banner -->
+                <div class="legal-detail-banner" id="legal-detail-banner">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Filterable Weimar vs. Nazi Justice Comparison Matrix -->
+                <div style="border-top:2px solid var(--ink-black);padding-top:1.35rem;">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;">
+                        <div>
+                            <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);">
+                                Constitutional &amp; Judicial Transformation
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;">
+                                Weimar Justice vs. The Nazi Legal System
+                            </h3>
+                        </div>
+                        <span class="grade-badge">Grade 8/9 Contrast</span>
+                    </div>
+
+                    <div class="filter-bar" role="group" aria-label="Filter Legal System Comparisons">
+                        <button class="filter-btn active" data-lfil="all">All 4 Dimensions</button>
+                        <button class="filter-btn" data-lfil="judges">Judges &amp; Lawyers</button>
+                        <button class="filter-btn" data-lfil="trials">Trial Procedure</button>
+                        <button class="filter-btn" data-lfil="treason">Political Offences</button>
+                        <button class="filter-btn" data-lfil="police">Police vs. Courts</button>
+                    </div>
+
+                    <div class="legal-matrix-grid">
+                        <!-- Card 1 -->
+                        <article class="legal-comp-card" data-ltype="judges">
+                            <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);">
+                                Dimension 01 &bull; Independence of the Judiciary
+                            </div>
+                            <h4 style="font-family:var(--font-serif);font-size:1.08rem;font-weight:900;">Judges, Lawyers &amp; Ideological Loyalty</h4>
+                            <div class="dual-pill-row">
+                                <div class="weimar-box">
+                                    <strong style="color:var(--accent-blue);display:block;font-size:0.73rem;text-transform:uppercase;">Weimar Republic</strong>
+                                    Judges were constitutionally independent and bound strictly to written statutes rather than political parties.
+                                </div>
+                                <div class="nazi-box">
+                                    <strong style="color:var(--accent-crimson);display:block;font-size:0.73rem;text-transform:uppercase;">Nazi Police State</strong>
+                                    All judges and lawyers had to join the <strong>NSRB</strong>; if written law clashed with Nazi ideology (<em>"healthy popular feeling"</em>), Nazi ideology won.
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Card 2 -->
+                        <article class="legal-comp-card" data-ltype="trials">
+                            <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-gold);">
+                                Dimension 02 &bull; Courtroom Procedure
+                            </div>
+                            <h4 style="font-family:var(--font-serif);font-size:1.08rem;font-weight:900;">Juries, Evidence &amp; Defence Rights</h4>
+                            <div class="dual-pill-row">
+                                <div class="weimar-box">
+                                    <strong style="color:var(--accent-blue);display:block;font-size:0.73rem;text-transform:uppercase;">Weimar Republic</strong>
+                                    Serious criminal trials used citizen juries; defendants had full rights to independent defence lawyers and public hearings.
+                                </div>
+                                <div class="nazi-box">
+                                    <strong style="color:var(--accent-crimson);display:block;font-size:0.73rem;text-transform:uppercase;">Nazi Police State</strong>
+                                    Trial by jury was abolished; Nazi-vetted judges decided verdicts alone, while defence lawyers were pressured to put state interests above clients.
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Card 3 -->
+                        <article class="legal-comp-card" data-ltype="treason">
+                            <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);">
+                                Dimension 03 &bull; Treason &amp; Political Crimes
+                            </div>
+                            <h4 style="font-family:var(--font-serif);font-size:1.08rem;font-weight:900;">The Supreme Court vs. The People's Court</h4>
+                            <div class="dual-pill-row">
+                                <div class="weimar-box">
+                                    <strong style="color:var(--accent-blue);display:block;font-size:0.73rem;text-transform:uppercase;">Weimar Republic</strong>
+                                    Treason trials were heard by the regular Supreme Court (<em>Reichsgericht</em>), which acquitted three Communists in the 1933 Reichstag Fire trial.
+                                </div>
+                                <div class="nazi-box">
+                                    <strong style="color:var(--accent-crimson);display:block;font-size:0.73rem;text-transform:uppercase;">Nazi Police State</strong>
+                                    Hitler created the <strong>People's Court (April 1934)</strong>: trials held in secret, verdicts rigged by Nazi judges, no appeals, and over 5,000 executions by 1945.
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Card 4 -->
+                        <article class="legal-comp-card" data-ltype="police">
+                            <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-forest);">
+                                Dimension 04 &bull; Arrest &amp; Imprisonment
+                            </div>
+                            <h4 style="font-family:var(--font-serif);font-size:1.08rem;font-weight:900;">Habeas Corpus vs. Protective Custody</h4>
+                            <div class="dual-pill-row">
+                                <div class="weimar-box">
+                                    <strong style="color:var(--accent-blue);display:block;font-size:0.73rem;text-transform:uppercase;">Weimar Republic</strong>
+                                    Police required judicial warrants and had to bring suspects before a magistrate promptly; acquittal meant release.
+                                </div>
+                                <div class="nazi-box">
+                                    <strong style="color:var(--accent-crimson);display:block;font-size:0.73rem;text-transform:uppercase;">Nazi Police State</strong>
+                                    Under <em>Schutzhaft</em> ("protective custody"), the Gestapo imprisoned suspects indefinitely without charge—even re-arresting people acquitted in court.
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             4. PART III: CASE SCENARIOS IN PRACTICE & GRADE 8/9 HISTORIOGRAPHY
+             ================================================================== -->
+        <section id="part-3" class="section-block" aria-labelledby="part3-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="tr"></span>
+                        <span class="sq"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part III &bull; How the Police State Worked in Daily Life &amp; Historiography</span>
+                    </div>
+                    <h2 id="part3-heading" class="section-title">Part III: The Police State in Action &amp; Grade 8/9 Historiography</h2>
+                    <p class="section-subtitle">Select one of four realistic 1930s scenarios to trace how informers, the Gestapo, Nazi courts, and concentration camps interlocked—then review the top-band historical debate.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- Interactive 4-Scenario Selector -->
+                <div class="scenario-tabs-grid" role="tablist" aria-label="Four 1930s Police State Case Scenarios">
+                    <button class="scen-btn active" data-scn="0" role="tab" aria-selected="true">
+                        <span class="scen-tag">Scenario 01 &bull; Everyday Speech</span>
+                        <span class="scen-title">An Anti-Hitler Joke in an Apartment Block</span>
+                    </button>
+                    <button class="scen-btn" data-scn="1" role="tab" aria-selected="false">
+                        <span class="scen-tag">Scenario 02 &bull; Political Past</span>
+                        <span class="scen-title">A Former SPD Trade Union Organiser</span>
+                    </button>
+                    <button class="scen-btn" data-scn="2" role="tab" aria-selected="false">
+                        <span class="scen-tag">Scenario 03 &bull; Courtroom</span>
+                        <span class="scen-title">A Judge Hearing an SA Street Assault</span>
+                    </button>
+                    <button class="scen-btn" data-scn="3" role="tab" aria-selected="false">
+                        <span class="scen-tag">Scenario 04 &bull; Religious Dissent</span>
+                        <span class="scen-title">A Pastor Criticising Nazi Racial Policy</span>
+                    </button>
+                </div>
+
+                <!-- 4-Step Pipeline Output -->
+                <div class="scenario-flow-grid" id="scenario-flow-grid">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Grade 8/9 Historiography Comparison -->
+                <div class="hist-compare-grid">
+                    <article class="hist-card">
+                        <span class="grade-badge">Interpretation 1 &bull; Classic Totalitarian View</span>
+                        <h3>An All-Seeing Police State Driven by Top-Down Terror</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Total Institutional Control:</strong> Himmler unified the SS, Gestapo, criminal police (<em>Kripo</em>), and concentration camps into a single machine answerable only to Hitler.</li>
+                            <li><strong>Climate of Fear:</strong> Because the Gestapo wore plain clothes, operated without warrants, and tortured suspects, ordinary Germans assumed spies were everywhere.</li>
+                            <li><strong>Deterrence Through Rumour:</strong> Survivors released from Dachau were warned to stay silent—spreading whispered terror that paralysed organised opposition.</li>
+                        </ul>
+                    </article>
+
+                    <article class="hist-card revisionist">
+                        <span class="grade-badge">Interpretation 2 &bull; Modern Archival Research (Gellately / Johnson)</span>
+                        <h3>A "Self-Policing Society" Reliant on Civilian Informers</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Small Gestapo Manpower:</strong> Surviving Gestapo records show there were only ~20,000–30,000 Gestapo officers for 65+ million Germans (e.g. just 28 officers for Düsseldorf's 500,000 residents).</li>
+                            <li><strong>Over 80% of Cases Started by Civilians:</strong> Most Gestapo investigations began not from secret agents, but from voluntary denunciations by neighbours, co-workers, or <em>Blockleiter</em> settling personal grudges or showing loyalty.</li>
+                            <li><strong>Grade 8/9 Synthesis:</strong> Conclude that terror and consent reinforced each other—fear of the camps deterred resistance, while public denunciations turned ordinary Germans into active agents of surveillance.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             5. PART IV: INTERACTIVE 1933–1939 CHRONOLOGY & EXAM APPLICATION
+             ================================================================== -->
+        <section id="part-4" class="section-block" aria-labelledby="part4-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part IV &bull; Chronological Synthesis &amp; Edexcel Paper 31 Revision</span>
+                    </div>
+                    <h2 id="part4-heading" class="section-title">Part IV: Key Milestones of the Nazi Police State (1933–1939)</h2>
+                    <p class="section-subtitle">Click each of the six chronological turning points below to review exact dates, institutions, and Grade 8/9 exam application.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <div class="tl-nodes-grid" role="tablist" aria-label="Police State Milestones 1933 to 1939">
+                    <button class="tl-node-btn active" data-tl="0" role="tab" aria-selected="true">
+                        <span class="tl-yr">Mar 1933</span>
+                        <span class="tl-lbl">Dachau Camp Opens</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="1" role="tab" aria-selected="false">
+                        <span class="tl-yr">Apr 1933</span>
+                        <span class="tl-lbl">Gestapo &amp; Court Purges</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="2" role="tab" aria-selected="false">
+                        <span class="tl-yr">Apr 1934</span>
+                        <span class="tl-lbl">People's Court &amp; Himmler</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="3" role="tab" aria-selected="false">
+                        <span class="tl-yr">June 1934</span>
+                        <span class="tl-lbl">SS Freed After Purge</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="4" role="tab" aria-selected="false">
+                        <span class="tl-yr">June 1936</span>
+                        <span class="tl-lbl">Chief of German Police</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="5" role="tab" aria-selected="false">
+                        <span class="tl-yr">1938–1939</span>
+                        <span class="tl-lbl">Mass Camps &amp; RSHA</span>
+                    </button>
+                </div>
+
+                <div class="tl-detail-grid" id="tl-detail-grid">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="editorial-footer">
+        <div class="container footer-flex">
+            <div>
+                <div style="font-family:var(--font-serif);font-weight:900;font-size:1.1rem;color:#FAF7F2;">
+                    The Nazi Police State, 1933–1939 &bull; Interactive Study Broadsheet
+                </div>
+                <div style="font-size:0.8rem;color:#B8AFA0;margin-top:0.2rem;">
+                    Aligned with Edexcel GCSE History Paper 31 (Key Topic 3.2) &bull; Grade 8/9 Analytical Synthesis
+                </div>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.72rem;color:var(--accent-gold);">
+                SS &bull; GESTAPO &bull; CONCENTRATION CAMPS &bull; PEOPLE'S COURT
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* ======================================================================
+           1. PART I: THREE PILLARS OF TERROR (SS, GESTAPO, CONCENTRATION CAMPS)
+           ====================================================================== */
+        const terrorPillars = [
+            {
+                eyebrow: "Pillar 01 • The SS (Schutzstaffel) Under Heinrich Himmler",
+                title: "Hitler's Racial & Ideological Elite Force (240,000+ Men)",
+                bullets: [
+                    "<strong>Origins & Rapid Expansion:</strong> Founded in 1925 as Hitler's personal bodyguard, the SS grew under <strong>Heinrich Himmler</strong> from 52,000 members in 1933 to <strong>over 240,000 by 1939</strong>.",
+                    "<strong>Strict Selection & Absolute Loyalty:</strong> Distinguished by black uniforms and death's-head insignia, SS recruits had to prove pure 'Aryan' ancestry, meet strict physical standards, and swear an oath of blind obedience to Hitler.",
+                    "<strong>Eliminating Opposition:</strong> The SS carried out the executions during the <strong>Night of the Long Knives (June 1934)</strong>, after which Hitler made the SS independent of the SA. By June 1936, Himmler became Chief of all German Police.",
+                    "<strong>Sub-Branches of Control:</strong> Included the <strong>SD</strong> (<em>Sicherheitsdienst</em>, intelligence service led by Reinhard Heydrich), the <strong>SS Death's Head Units</strong> (running concentration camps), and the armed <strong>Waffen-SS</strong>."
+                ],
+                stretch: "<strong>Grade 8/9 Structural Insight:</strong> Himmler fused Nazi Party institutions (the SS and SD) with state institutions (the Gestapo and criminal police), creating a 'dual state' where SS ideological orders overrode ordinary German law.",
+                quote: "“The SS man has only one principle: honesty, decency, loyalty, and comradeship must belong to our own blood and to nobody else.”",
+                cite: "— Heinrich Himmler, Reichsführer-SS"
+            },
+            {
+                eyebrow: "Pillar 02 • The Gestapo (Geheime Staatspolizei)",
+                title: "Secret State Police, 'Protective Custody' & Civilian Informers",
+                bullets: [
+                    "<strong>Leadership & Centralisation:</strong> Created by Hermann Göring in Prussia in April 1933, transferred to Heinrich Himmler and <strong>Reinhard Heydrich</strong> in April 1934, and absorbed into the Reich Main Security Office (RSHA) in 1939.",
+                    "<strong>Unlimited Powers Without Trial:</strong> Operating in plain clothes without uniforms or warrants, the Gestapo tapped phones, opened mail, used brutal interrogation, and issued <strong>Schutzhaft ('protective custody')</strong> orders—imprisoning suspects in concentration camps indefinitely without trial.",
+                    "<strong>Psychological Terror ('Panopticon Effect'):</strong> Because citizens could not tell who was a Gestapo agent, ordinary Germans assumed spies were listening in cafés, workplaces, and apartment blocks.",
+                    "<strong>Reliance on Informers:</strong> Aided by Nazi Party <strong>Block Wardens (Blockleiter)</strong>—each responsible for watching 40–60 households—and voluntary denunciations from ordinary citizens."
+                ],
+                stretch: "<strong>Grade 8/9 Historiographical Nuance:</strong> Contrary to popular myth, the Gestapo was relatively small (~20,000–30,000 officers for 65+ million Germans). It achieved pervasive control because ordinary Germans voluntarily denounced neighbours and colleagues.",
+                quote: "“In a small town, a single whispered complaint to the Block Warden was enough to bring a dawn knock on the door from plainclothes Gestapo officers.”",
+                cite: "— Archival Study of Everyday Surveillance in Nazi Germany"
+            },
+            {
+                eyebrow: "Pillar 03 • Concentration Camps (Konzentrationslager)",
+                title: "From Political Detention at Dachau (1933) to Mass Internment",
+                bullets: [
+                    "<strong>First Camp at Dachau (March 1933):</strong> Opened by Himmler near Munich just weeks after Hitler became Chancellor, initially run by the SA and then standardised by SS commander <strong>Theodor Eicke</strong> as the brutal model for Buchenwald, Sachsenhausen, and Ravensbrück.",
+                    "<strong>Early Prisoners (1933–34):</strong> Built primarily to isolate and break political opponents—Communists (KPD), Social Democrats (SPD), trade unionists, and outspoken church leaders such as Pastor <strong>Martin Niemöller</strong>.",
+                    "<strong>Expansion to 'Undesirables' (1935–39):</strong> Camps expanded to imprison groups deemed 'asocial' or racially/ideologically unfit: Jehovah's Witnesses, homosexuals, Roma and Sinti, habitual criminals, and 'work-shy' citizens.",
+                    "<strong>Escalation Against Jews (1938):</strong> Following <em>Kristallnacht</em> (November 1938), roughly <strong>30,000 Jewish men</strong> were arrested and sent to Dachau, Buchenwald, and Sachsenhausen to force Jewish emigration."
+                ],
+                stretch: "<strong>Grade 8/9 Distinction (1933–39 vs. Wartime):</strong> Before 1939, concentration camps were brutal forced-labour and 're-education' prisons where malnutrition, beatings, and arbitrary killings were common—distinct from the wartime extermination camps built in occupied Poland after 1941.",
+                quote: "“Tolerance means weakness. Those who show any sign of opposition will be struck down without mercy.”",
+                cite: "— Theodor Eicke, Commandant of Dachau Concentration Camp (1933)"
+            }
+        ];
+
+        function selectTerrorPillar(idx) {
+            const item = terrorPillars[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.terror-tab-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const panel = document.getElementById('terror-detail-panel');
+            if (panel) {
+                const bulletsHtml = item.bullets.map(b => `<li>${b}</li>`).join('');
+                panel.innerHTML = `
+                    <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                        ${item.eyebrow}
+                    </div>
+                    <h3 style="font-family:var(--font-serif);font-size:1.3rem;font-weight:900;line-height:1.2;margin-bottom:0.6rem;">
+                        ${item.title}
+                    </h3>
+                    <ul class="bullet-list" style="margin-bottom:0.85rem;">${bulletsHtml}</ul>
+                    <div class="stretch-callout">${item.stretch}</div>
+                    <blockquote class="source-blockquote">
+                        ${item.quote}
+                        <cite>${item.cite}</cite>
+                    </blockquote>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.terror-tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => selectTerrorPillar(Number(btn.getAttribute('data-ter'))));
+        });
+
+        document.querySelectorAll('.svg-node-trigger').forEach(node => {
+            const idx = Number(node.getAttribute('data-ter'));
+            node.addEventListener('click', () => selectTerrorPillar(idx));
+            node.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    selectTerrorPillar(idx);
+                }
+            });
+        });
+
+        /* ======================================================================
+           2. PART II: NAZI CONTROL OF THE LEGAL SYSTEM
+           ====================================================================== */
+        const legalMethods = [
+            {
+                tag: "Method 01 • Purges & Enforced Membership (1933–1936)",
+                title: "The National Socialist League for the Maintenance of the Law (NSRB)",
+                body: "Under the April 1933 <em>Law for the Restoration of the Professional Civil Service</em>, Jewish judges and lawyers alongside known democrats and socialists were dismissed. All remaining judges and lawyers were forced to join the <strong>National Socialist League for the Maintenance of the Law (NSRB)</strong>—totaling around 10,000 legal professionals by 1936. Judges who displeased the regime were denied promotion or dismissed, and every judge swore an oath of personal loyalty to Adolf Hitler.",
+                impact: "<strong>Grade 8/9 Legal Principle:</strong> Judges were explicitly instructed by Justice Minister Franz Gürtner and Hans Frank that if written Weimar statutes conflicted with Nazi ideology or 'healthy popular feeling' (<em>gesundes Volksempfinden</em>), Nazi ideology must always prevail."
+            },
+            {
+                tag: "Method 02 • Courtroom Restructuring (1933–1934)",
+                title: "Abolition of Trial by Jury & Subordination of Defence Lawyers",
+                body: "The Nazis abolished trial by jury so that ordinary citizens could never acquit political defendants. Instead, verdicts and sentences were decided solely by politically vetted Nazi judges. Defence lawyers were intimidated and regulated by the Nazi Lawyers' Association: lawyers who defended political prisoners too vigorously risked losing their licence or being placed in 'protective custody' themselves.",
+                impact: "<strong>Grade 8/9 Outcome:</strong> Between 1933 and 1939, the number of crimes punishable by death rose from just 3 (in Weimar Germany) to 46—including listening to foreign radio broadcasts or telling anti-Nazi jokes."
+            },
+            {
+                tag: "Method 03 • Established April 1934",
+                title: "The People's Court (Volksgerichtshof)",
+                body: "In late 1933, Hitler was enraged when Germany's traditional Supreme Court (<em>Reichsgericht</em>) acquitted three of the four Communist defendants accused of starting the Reichstag Fire. In response, Hitler created the <strong>People's Court (Volksgerichtshof) in April 1934</strong> to try treason and political offences. Trials were held in secret, staffed by two professional Nazi judges and five handpicked Nazi Party/SS officials, with <strong>no right of appeal</strong> against verdicts.",
+                impact: "<strong>Grade 8/9 Statistics:</strong> Between 1934 and 1945, the People's Court (later infamous under Judge Roland Freisler) sentenced over 5,000 people to death—turning the courtroom into an instrument of political terror."
+            },
+            {
+                tag: "Method 04 • Police Supremacy Over Courts",
+                title: "Gestapo 'Protective Custody' (Schutzhaft) Bypassing Justice",
+                body: "Even if a defendant managed to secure an acquittal or a light sentence in a regular German court, the judicial process offered no protection. Gestapo officers routinely waited outside courtroom doors to immediately re-arrest acquitted prisoners under <strong>Schutzhaft ('protective custody')</strong> and transport them straight to concentration camps without trial or judicial review.",
+                impact: "<strong>Grade 8/9 Synthesis:</strong> By 1936, German courts were formally forbidden from questioning or overturning Gestapo arrest orders—proving that Himmler's police state stood completely above the law."
+            }
+        ];
+
+        function selectLegalMethod(idx) {
+            const item = legalMethods[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.legal-step-card').forEach((card, i) => {
+                const active = i === idx;
+                card.classList.toggle('active', active);
+                card.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const banner = document.getElementById('legal-detail-banner');
+            if (banner) {
+                banner.innerHTML = `
+                    <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);margin-bottom:0.25rem;">
+                        ${item.tag}
+                    </div>
+                    <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                        ${item.title}
+                    </h3>
+                    <p style="font-size:0.91rem;color:var(--ink-charcoal);line-height:1.58;margin-bottom:0.75rem;">
+                        ${item.body}
+                    </p>
+                    <div class="stretch-callout">${item.impact}</div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.legal-step-card').forEach(card => {
+            const idx = Number(card.getAttribute('data-leg'));
+            card.addEventListener('click', () => selectLegalMethod(idx));
+            card.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    selectLegalMethod(idx);
+                }
+            });
+        });
+
+        document.querySelectorAll('.filter-btn[data-lfil]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn[data-lfil]').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-lfil');
+                document.querySelectorAll('.legal-comp-card').forEach(card => {
+                    const ltype = card.getAttribute('data-ltype');
+                    card.style.display = (filter === 'all' || filter === ltype) ? 'flex' : 'none';
+                });
+                notifyIframeHeight();
+            });
+        });
+
+        /* ======================================================================
+           3. PART III: CASE SCENARIOS IN PRACTICE
+           ====================================================================== */
+        const caseScenarios = [
+            [
+                { step: "1. Grassroots Informer", text: "A Berlin factory worker tells a joke mocking Hermann Göring's medals. A co-worker reports the remark to the local Nazi <em>Blockleiter</em> (Block Warden)." },
+                { step: "2. Gestapo Arrest", text: "Plainclothes Gestapo officers arrive at the worker's flat at 5:00 a.m. without a warrant, search his books, and take him to Prinz-Albrecht-Strasse headquarters." },
+                { step: "3. Nazified Court", text: "Under the 1934 <em>Treachery Act</em> against 'malicious gossip', a Special Court (<em>Sondergericht</em>) without a jury sentences him to 18 months' imprisonment." },
+                { step: "4. Camp Deterrence", text: "Upon completing his sentence, the Gestapo places him in <em>Schutzhaft</em> at Sachsenhausen for 6 more months—returning him broken and silent to terrify his neighbours." }
+            ],
+            [
+                { step: "1. Watchlist Surveillance", text: "A former Social Democrat (SPD) trade union secretary in Hamburg is already logged on Gestapo card indexes created after the May 1933 union ban." },
+                { step: "2. Mail & Phone Intercept", text: "The Gestapo intercepts letters from exiled SPD leaders in Prague and arrests him in a midnight sweep without judicial charge." },
+                { step: "3. People's Court Trial", text: "Charged with 'preparing high treason', he is tried in secret before the <strong>People's Court</strong> with a state-appointed Nazi lawyer and no right of appeal." },
+                { step: "4. Dachau Detention", text: "Sentenced to hard labour and transferred to Dachau under SS Death's Head guards—eliminating any potential working-class leadership." }
+            ],
+            [
+                { step: "1. Street Assault", text: "Three SA stormtroopers beat a Jewish shopkeeper in Munich in 1935; local police initially file an assault report." },
+                { step: "2. Party Pressure", text: "The local Nazi <em>Gauleiter</em> and NSRB legal officials contact the judge, reminding him of his oath to Hitler and 'healthy popular feeling'." },
+                { step: "3. Ideological Ruling", text: "Fearing dismissal or demotion, the judge acquits the SA men on grounds of 'political provocation' and fines the shopkeeper instead." },
+                { step: "4. Rule of Law Broken", text: "Citizens quickly learn that the courts protect Nazi perpetrators rather than victims—confirming that Party will overrides written statutes." }
+            ],
+            [
+                { step: "1. Pulpit Criticism", text: "A Confessing Church pastor criticises Nazi interference in church governance and racial ideology during a Sunday sermon." },
+                { step: "2. SD & Gestapo File", text: "SS Security Service (SD) informants sitting in the congregation transcribe his sermon and pass the dossier to the Gestapo." },
+                { step: "3. Courtroom Acquittal", text: "Even when a cautious regular court gives the pastor only a minor fine or acquits him in 1937, the regime refuses to release him." },
+                { step: "4. Protective Custody", text: "Gestapo officers re-arrest the pastor at the courtroom exit under <em>Schutzhaft</em> and imprison him in Sachsenhausen as 'Hitler's personal prisoner'." }
+            ]
+        ];
+
+        function selectScenario(idx) {
+            const steps = caseScenarios[idx];
+            if (!steps) return;
+
+            document.querySelectorAll('.scen-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const grid = document.getElementById('scenario-flow-grid');
+            if (grid) {
+                grid.innerHTML = steps.map(s => `
+                    <div class="flow-step-card">
+                        <div style="font-family:var(--font-mono);font-size:0.67rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.3rem;">
+                            ${s.step}
+                        </div>
+                        <p style="font-size:0.84rem;color:var(--ink-charcoal);line-height:1.48;">
+                            ${s.text}
+                        </p>
+                    </div>
+                `).join('');
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.scen-btn').forEach(btn => {
+            btn.addEventListener('click', () => selectScenario(Number(btn.getAttribute('data-scn'))));
+        });
+
+        /* ======================================================================
+           4. PART IV: INTERACTIVE 1933–1939 CHRONOLOGY & EXAM APPLICATION
+           ====================================================================== */
+        const policeTimeline = [
+            {
+                badge: "22 March 1933 • First Concentration Camp",
+                title: "Mar 1933: Himmler Opens Dachau Concentration Camp",
+                copy: "Just three weeks after the Reichstag Fire Decree suspended civil liberties, Heinrich Himmler opens Germany's first permanent concentration camp at Dachau near Munich—initially holding Communists, Social Democrats, and trade unionists.",
+                exam: "Use Dachau (March 1933) to show how rapidly the Nazis built an extra-legal detention system alongside formal parliamentary steps like the Enabling Act."
+            },
+            {
+                badge: "April 1933 • Secret Police & Judicial Purges",
+                title: "Apr 1933: Göring Establishes the Gestapo & Civil Service Law Purges Courts",
+                copy: "Hermann Göring forms the Prussian Secret State Police (Gestapo) in April 1933, while the Civil Service Law removes Jewish and democratic judges—followed by compulsory membership in the National Socialist League for the Maintenance of the Law (NSRB).",
+                exam: "Demonstrates how terror (Gestapo) and institutional co-ordination (judicial purges) worked hand in hand from spring 1933."
+            },
+            {
+                badge: "April 1934 • Centralising Terror & Rigging Treason Trials",
+                title: "Apr 1934: Himmler Gains Control of Gestapo; People's Court Created",
+                copy: "Himmler and Reinhard Heydrich take command of the Gestapo across Germany, while Hitler establishes the secret People's Court (Volksgerichtshof) after the regular Supreme Court acquitted three Communists in the Reichstag Fire trial.",
+                exam: "Crucial turning point: removes political trials from independent courts and places the Gestapo under SS leadership."
+            },
+            {
+                badge: "30 June 1934 • Night of the Long Knives",
+                title: "June 1934: SS Executes SA Leaders & Becomes an Independent Force",
+                copy: "Himmler's SS carries out the arrest and murder of Ernst Röhm and senior SA leaders. In reward, Hitler frees the SS from SA subordination—making Himmler's black-shirted elite the regime's primary instrument of internal terror.",
+                exam: "Marks the decisive shift from chaotic SA street violence to disciplined, systematic SS-Gestapo police control."
+            },
+            {
+                badge: "17 June 1936 • Unified Police Command",
+                title: "June 1936: Himmler Appointed Chief of All German Police",
+                copy: "Hitler names Heinrich Himmler Chief of the German Police—formally uniting all uniformed police (Orpo), criminal police (Kripo), and political police (Gestapo) under SS command and placing police actions beyond court review.",
+                exam: "Top Grade 8/9 detail: shows the complete fusion of Nazi Party paramilitary power (SS) with the German state police apparatus."
+            },
+            {
+                badge: "November 1938 – September 1939 • Escalation",
+                title: "1938–39: Post-Kristallnacht Mass Arrests & Creation of the RSHA",
+                copy: "Following Kristallnacht (Nov 1938), ~30,000 Jewish men are sent to Dachau, Buchenwald, and Sachsenhausen. In September 1939, Himmler merges the SS Security Service (SD), Gestapo, and Kripo into the Reich Main Security Office (RSHA) under Heydrich.",
+                exam: "Shows how the police state evolved from suppressing political rivals (1933–34) to mass racial persecution and wartime terror by 1939."
+            }
+        ];
+
+        function renderPoliceTimeline(idx) {
+            const item = policeTimeline[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.tl-node-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const grid = document.getElementById('tl-detail-grid');
+            if (grid) {
+                grid.innerHTML = `
+                    <div>
+                        <span class="grade-badge" style="margin-bottom:0.45rem;">${item.badge}</span>
+                        <h3 style="font-family:var(--font-serif);font-size:1.36rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                            ${item.title}
+                        </h3>
+                        <p style="font-size:0.92rem;color:var(--ink-charcoal);line-height:1.58;">
+                            ${item.copy}
+                        </p>
+                    </div>
+                    <aside class="gcse-exam-box">
+                        <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-forest);margin-bottom:0.35rem;">
+                            Edexcel Paper 31 &bull; Grade 8/9 Exam Application
+                        </div>
+                        <p style="font-size:0.88rem;color:var(--ink-charcoal);line-height:1.52;">
+                            ${item.exam}
+                        </p>
+                    </aside>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.tl-node-btn').forEach(btn => {
+            btn.addEventListener('click', () => renderPoliceTimeline(Number(btn.getAttribute('data-tl'))));
+        });
+
+        /* ======================================================================
+           5. GOOGLE SITES IFRAME HEIGHT SAFEGUARD (ResizeObserver + postMessage)
+           ====================================================================== */
+        function notifyIframeHeight() {
+            try {
+                if (window.parent && window.parent !== window) {
+                    const height = Math.ceil(document.documentElement.scrollHeight);
+                    window.parent.postMessage({ type: 'setHeight', height: height }, '*');
+                }
+            } catch (e) {
+                // Silently ignore cross-origin parent restrictions
+            }
+        }
+
+        if (typeof ResizeObserver !== 'undefined') {
+            const observer = new ResizeObserver(() => notifyIframeHeight());
+            if (document.body) {
+                observer.observe(document.body);
+            }
+        }
+        window.addEventListener('load', notifyIframeHeight);
+
+        // Initialize Default Interactive States
+        selectTerrorPillar(0);
+        selectLegalMethod(0);
+        selectScenario(0);
+        renderPoliceTimeline(0);
+    </script>
+</body>
+</html>

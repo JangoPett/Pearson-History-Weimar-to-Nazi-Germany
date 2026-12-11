@@ -1,0 +1,1719 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weimar and Nazi Germany, 1918–1939: Complete Specification Timeline — Edexcel GCSE Option 31</title>
+    <!-- Google Fonts: Playfair Display, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           1. ARCHIVAL 1920s BROADSHEET + BAUHAUS TOKENS & GOOGLE SITES SAFE FLOW
+           ========================================================================== */
+        :root {
+            --bg-paper: #F4EFE6;
+            --bg-paper-dark: #E8E0D2;
+            --bg-card: #FAF7F2;
+            --ink: #181715;
+            --ink-charcoal: #2D2A26;
+            --ink-muted: #57524A;
+            --ink-faint: #847B6F;
+            --rule-light: #CFC4B0;
+            --rule-heavy: #181715;
+
+            --accent-crimson: #9E2A2B;
+            --accent-crimson-soft: rgba(158, 42, 43, 0.11);
+            --accent-gold: #C88A2E;
+            --accent-gold-soft: rgba(200, 138, 46, 0.16);
+            --accent-blue: #1D4E6E;
+            --accent-blue-soft: rgba(29, 78, 110, 0.12);
+            --accent-green: #2E5A44;
+            --accent-green-soft: rgba(46, 90, 68, 0.12);
+
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+
+            --shadow-card: 0 4px 16px rgba(24, 23, 21, 0.06), 0 1px 3px rgba(24, 23, 21, 0.08);
+            --shadow-elevated: 0 12px 26px rgba(24, 23, 21, 0.14);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 14px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            height: auto;
+            min-height: 0;
+        }
+
+        body {
+            background-color: var(--bg-paper);
+            color: var(--ink);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            background-image: radial-gradient(rgba(24, 23, 21, 0.045) 1px, transparent 0);
+            background-size: 24px 24px;
+            display: flow-root;
+        }
+
+        /* Prevent Grid & Flex blowout inside constrained Google Sites iframes */
+        .kt-legend-grid > *,
+        .filter-controls-grid > *,
+        .comparator-grid > * {
+            min-width: 0;
+        }
+
+        /* Top Weimar/Nazi Tricolor & Bauhaus Accent Bar */
+        .masthead-ribbon {
+            display: flex;
+            width: 100%;
+            height: 9px;
+        }
+        .masthead-ribbon span:nth-child(1) { flex: 2; background: #181715; }
+        .masthead-ribbon span:nth-child(2) { flex: 2; background: #9E2A2B; }
+        .masthead-ribbon span:nth-child(3) { flex: 2; background: #C88A2E; }
+        .masthead-ribbon span:nth-child(4) { flex: 1; background: #1D4E6E; }
+
+        .container {
+            width: 100%;
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+            min-width: 0;
+        }
+
+        .section-block {
+            margin-top: 2.75rem;
+            position: relative;
+            clear: both;
+        }
+
+        .bauhaus-shapes {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 0.45rem;
+        }
+        .bauhaus-shapes .sq { width: 10px; height: 10px; background: var(--accent-crimson); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .ci { width: 10px; height: 10px; border-radius: 50%; background: var(--accent-blue); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .tr {
+            width: 0; height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-bottom: 10px solid var(--accent-gold);
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .kicker {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            margin-left: 4px;
+        }
+
+        .panel-shell {
+            background: var(--bg-card);
+            border: 2px solid var(--ink);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            box-shadow: var(--shadow-card);
+            height: auto;
+        }
+
+        .grade-badge {
+            display: inline-block;
+            font-family: var(--font-mono);
+            font-size: 0.65rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.22rem 0.55rem;
+            border-radius: 4px;
+            background: var(--accent-gold-soft);
+            color: #7D510E;
+            border: 1px solid rgba(200, 138, 46, 0.45);
+        }
+
+        /* ==========================================================================
+           2. MASTHEAD, KEY TOPIC LEGEND & QUICK-JUMP STRIP
+           ========================================================================== */
+        .hero-masthead {
+            background: var(--bg-card);
+            border-bottom: 3px solid var(--ink);
+            padding: 1.8rem 0 2.35rem;
+            margin-bottom: 2rem;
+            display: flow-root;
+        }
+
+        .archival-dateline {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem 1.2rem;
+            padding-bottom: 0.75rem;
+            margin-bottom: 1.35rem;
+            border-bottom: 1px solid var(--rule-light);
+            font-family: var(--font-mono);
+            font-size: 0.71rem;
+            font-weight: 600;
+            color: var(--ink-muted);
+        }
+
+        .hero-headline {
+            font-family: var(--font-serif);
+            font-size: clamp(2.05rem, 4.1vw, 3.4rem);
+            font-weight: 900;
+            line-height: 1.07;
+            letter-spacing: -0.025em;
+            margin: 0.35rem 0 0.85rem;
+            overflow-wrap: break-word;
+        }
+
+        .hero-headline .hl-crimson { color: var(--accent-crimson); }
+        .hero-headline .hl-gold { color: var(--accent-gold); font-style: italic; }
+
+        .hero-lead {
+            font-size: 1rem;
+            color: var(--ink-charcoal);
+            max-width: 82ch;
+            margin-bottom: 1.35rem;
+        }
+
+        /* Key Topic Colour Legend */
+        .kt-legend-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.85rem;
+            margin-bottom: 1.35rem;
+        }
+
+        .kt-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 0.85rem 0.95rem;
+            box-shadow: var(--shadow-card);
+        }
+
+        .kt-card.kt2 { border-left-color: var(--accent-gold); }
+        .kt-card.kt3 { border-left-color: var(--accent-crimson); }
+        .kt-card.kt4 { border-left-color: var(--accent-green); }
+
+        .kt-code {
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            letter-spacing: 0.05em;
+        }
+        .kt-card.kt2 .kt-code { color: #8A5A00; }
+        .kt-card.kt3 .kt-code { color: var(--accent-crimson); }
+        .kt-card.kt4 .kt-code { color: var(--accent-green); }
+
+        .kt-name {
+            font-family: var(--font-serif);
+            font-size: 1.02rem;
+            font-weight: 900;
+            color: var(--ink);
+            margin: 0.18rem 0;
+            line-height: 1.2;
+        }
+
+        .kt-years {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            color: var(--ink-muted);
+        }
+
+        .jump-pills-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .jump-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background: var(--bg-paper-dark);
+            color: var(--ink);
+            border: 1.5px solid var(--ink);
+            border-radius: 999px;
+            padding: 0.42rem 0.88rem;
+            font-family: var(--font-mono);
+            font-size: 0.71rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .jump-pill:hover {
+            background: var(--ink);
+            color: var(--bg-card);
+            transform: translateY(-1px);
+        }
+
+        /* ==========================================================================
+           3. INTERACTIVE SVG CHRONOLOGICAL SPAN & TURNING-POINT SCRUBBER (1918–39)
+           ========================================================================== */
+        .scrubber-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.6rem;
+            margin-bottom: 0.85rem;
+        }
+
+        .svg-frame {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-md);
+            padding: 0.65rem;
+            width: 100%;
+        }
+
+        .svg-frame svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .scrub-node {
+            cursor: pointer;
+        }
+
+        .scrub-node:hover circle {
+            r: 8.5;
+        }
+
+        /* ==========================================================================
+           4. FILTER BAR, KEYWORD SEARCH & EXPAND/COLLAPSE CONTROLS
+           ========================================================================== */
+        .filter-bar-shell {
+            background: var(--bg-card);
+            border: 2px solid var(--ink);
+            border-radius: var(--radius-lg);
+            padding: 1.2rem 1.4rem;
+            margin-top: 1.65rem;
+            box-shadow: var(--shadow-card);
+        }
+
+        .kt-pills-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin-bottom: 0.95rem;
+        }
+
+        .kt-filter-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: 999px;
+            padding: 0.45rem 0.9rem;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 800;
+            color: var(--ink);
+            cursor: pointer;
+            transition: all 0.18s ease;
+        }
+
+        .kt-filter-btn:hover {
+            background: var(--bg-paper-dark);
+        }
+
+        .kt-filter-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+        }
+
+        .filter-controls-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.4fr) auto auto;
+            gap: 0.7rem;
+            align-items: center;
+        }
+
+        .search-input {
+            width: 100%;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-sm);
+            padding: 0.55rem 0.85rem;
+            font-family: var(--font-sans);
+            font-size: 0.9rem;
+            color: var(--ink);
+        }
+
+        .search-input:focus {
+            outline: 2px solid var(--accent-blue);
+            outline-offset: 1px;
+        }
+
+        .action-btn {
+            background: var(--bg-paper-dark);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-sm);
+            padding: 0.55rem 0.9rem;
+            font-family: var(--font-mono);
+            font-size: 0.71rem;
+            font-weight: 800;
+            color: var(--ink);
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.18s ease;
+        }
+
+        .action-btn:hover {
+            background: var(--ink);
+            color: var(--bg-card);
+        }
+
+        .results-status-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 0.85rem;
+            padding-top: 0.7rem;
+            border-top: 1px solid var(--rule-light);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--ink-muted);
+        }
+
+        /* ==========================================================================
+           5. VERTICAL SPINE INTERACTIVE TIMELINE (1918–1939)
+           ========================================================================== */
+        .timeline-spine-wrapper {
+            position: relative;
+            margin-top: 1.85rem;
+            padding-left: 2.35rem;
+        }
+
+        /* Continuous Vertical Spine Line */
+        .timeline-spine-wrapper::before {
+            content: "";
+            position: absolute;
+            left: 13px;
+            top: 8px;
+            bottom: 8px;
+            width: 4px;
+            background: var(--ink);
+            border-radius: 2px;
+        }
+
+        .era-divider {
+            position: relative;
+            margin: 1.65rem 0 1rem;
+            background: var(--ink);
+            color: var(--bg-card);
+            border-radius: var(--radius-sm);
+            padding: 0.55rem 1rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .era-divider::before {
+            content: "";
+            position: absolute;
+            left: -2.02rem;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 14px;
+            height: 14px;
+            background: var(--accent-gold);
+            border: 2.5px solid var(--ink);
+        }
+
+        .era-divider-title {
+            font-family: var(--font-serif);
+            font-size: 1.05rem;
+            font-weight: 900;
+        }
+
+        .era-divider-tag {
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+            font-weight: 700;
+            color: var(--accent-gold);
+            text-transform: uppercase;
+        }
+
+        .tl-event-card {
+            position: relative;
+            background: var(--bg-card);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1.15rem 1.3rem;
+            margin-bottom: 1.05rem;
+            box-shadow: var(--shadow-card);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .tl-event-card:hover {
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .tl-event-card.kt2 { border-left-color: var(--accent-gold); }
+        .tl-event-card.kt3 { border-left-color: var(--accent-crimson); }
+        .tl-event-card.kt4 { border-left-color: var(--accent-green); }
+
+        .tl-event-card.highlight-pulse {
+            outline: 3px solid var(--accent-crimson);
+            outline-offset: 2px;
+        }
+
+        /* Circular Spine Marker Dot */
+        .tl-event-card::before {
+            content: "";
+            position: absolute;
+            left: -2.07rem;
+            top: 1.35rem;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background: var(--accent-blue);
+            border: 3px solid var(--bg-paper);
+            box-shadow: 0 0 0 2px var(--ink);
+        }
+
+        .tl-event-card.kt2::before { background: var(--accent-gold); }
+        .tl-event-card.kt3::before { background: var(--accent-crimson); }
+        .tl-event-card.kt4::before { background: var(--accent-green); }
+
+        .event-meta-top {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.45rem 0.65rem;
+            margin-bottom: 0.45rem;
+        }
+
+        .event-date-badge {
+            font-family: var(--font-mono);
+            font-size: 0.74rem;
+            font-weight: 800;
+            background: var(--ink);
+            color: var(--bg-card);
+            padding: 0.2rem 0.58rem;
+            border-radius: 4px;
+        }
+
+        .kt-pill-tag {
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            padding: 0.2rem 0.52rem;
+            border-radius: 4px;
+            background: var(--accent-blue-soft);
+            color: var(--accent-blue);
+            border: 1px solid rgba(29, 78, 110, 0.35);
+        }
+
+        .kt-pill-tag.kt2 {
+            background: var(--accent-gold-soft);
+            color: #7D510E;
+            border-color: rgba(200, 138, 46, 0.45);
+        }
+        .kt-pill-tag.kt3 {
+            background: var(--accent-crimson-soft);
+            color: var(--accent-crimson);
+            border-color: rgba(158, 42, 43, 0.4);
+        }
+        .kt-pill-tag.kt4 {
+            background: var(--accent-green-soft);
+            color: var(--accent-green);
+            border-color: rgba(46, 90, 68, 0.4);
+        }
+
+        .turning-point-flag {
+            font-family: var(--font-mono);
+            font-size: 0.65rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            padding: 0.2rem 0.52rem;
+            border-radius: 4px;
+            background: var(--accent-crimson);
+            color: #FAF7F2;
+            letter-spacing: 0.04em;
+        }
+
+        .event-title {
+            font-family: var(--font-serif);
+            font-size: 1.24rem;
+            font-weight: 900;
+            line-height: 1.22;
+            color: var(--ink);
+            margin-bottom: 0.55rem;
+        }
+
+        .event-bullets {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+            margin-bottom: 0.7rem;
+        }
+
+        .event-bullets li {
+            font-size: 0.9rem;
+            color: var(--ink-charcoal);
+            padding-left: 1.1rem;
+            position: relative;
+            line-height: 1.48;
+        }
+
+        .event-bullets li::before {
+            content: "▪";
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: var(--accent-crimson);
+            font-weight: 900;
+        }
+
+        .key-terms-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.38rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .key-terms-label {
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+            margin-right: 0.2rem;
+        }
+
+        .term-chip {
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+            font-weight: 700;
+            background: var(--bg-paper-dark);
+            color: var(--ink);
+            border: 1px solid var(--rule-light);
+            padding: 0.14rem 0.48rem;
+            border-radius: 4px;
+        }
+
+        .drawer-toggle-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-sm);
+            padding: 0.42rem 0.78rem;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 800;
+            color: var(--ink);
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            transition: all 0.18s ease;
+        }
+
+        .drawer-toggle-btn:hover {
+            background: var(--ink);
+            color: var(--bg-card);
+        }
+
+        .exam-drawer {
+            display: none;
+            margin-top: 0.8rem;
+            background: var(--bg-paper);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-gold);
+            border-radius: 0 8px 8px 0;
+            padding: 0.85rem 1rem;
+            font-size: 0.87rem;
+            color: var(--ink-charcoal);
+            line-height: 1.52;
+        }
+
+        .exam-drawer.open {
+            display: block;
+        }
+
+        .empty-search-state {
+            display: none;
+            background: var(--bg-card);
+            border: 2px dashed var(--ink);
+            border-radius: var(--radius-md);
+            padding: 2rem;
+            text-align: center;
+            margin-top: 1rem;
+        }
+
+        /* ==========================================================================
+           6. INTERACTIVE TURNING POINT COMPARATOR
+           ========================================================================== */
+        .comparator-selectors {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1rem;
+            margin: 1rem 0 1.25rem;
+        }
+
+        .comp-select-group label {
+            display: block;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+            margin-bottom: 0.3rem;
+        }
+
+        .comp-select {
+            width: 100%;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-sm);
+            padding: 0.55rem 0.75rem;
+            font-family: var(--font-sans);
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--ink);
+        }
+
+        .comparator-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.2rem;
+        }
+
+        .comp-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.2rem;
+        }
+
+        .comp-card.right {
+            border-top-color: var(--accent-blue);
+        }
+
+        /* ==========================================================================
+           7. FOOTER & RESPONSIVE BREAKPOINTS (<=1024px & <=640px)
+           ========================================================================== */
+        .editorial-footer {
+            background: var(--ink);
+            color: var(--bg-paper-dark);
+            border-top: 5px solid var(--accent-crimson);
+            margin-top: 3.5rem;
+            padding: 2rem 0;
+        }
+
+        .footer-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        @media (max-width: 1024px) {
+            .kt-legend-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .filter-controls-grid {
+                grid-template-columns: 1fr;
+            }
+            .comparator-selectors,
+            .comparator-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .kt-legend-grid {
+                grid-template-columns: 1fr;
+            }
+            .timeline-spine-wrapper {
+                padding-left: 1.75rem;
+            }
+            .timeline-spine-wrapper::before {
+                left: 8px;
+            }
+            .tl-event-card::before {
+                left: -1.62rem;
+                width: 13px;
+                height: 13px;
+            }
+            .era-divider::before {
+                left: -1.58rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Weimar/Nazi Tricolor & Bauhaus Accent Bar -->
+    <div class="masthead-ribbon" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- ======================================================================
+         1. BROADSHEET MASTHEAD & KEY TOPIC LEGEND
+         ====================================================================== -->
+    <header class="hero-masthead" id="top">
+        <div class="container">
+            <div class="archival-dateline">
+                <span>ARCHIVAL CHRONOLOGY // 1918–1939 &bull; ALL 21 SPECIFICATION MILESTONES</span>
+                <span>PEARSON EDEXCEL GCSE (9–1) HISTORY OPTION 31 &bull; WEIMAR &amp; NAZI GERMANY, 1918–39</span>
+                <span>SPECIFICATION BOUNDARY: ENDS SEPTEMBER 1939</span>
+            </div>
+
+            <div class="bauhaus-shapes" aria-hidden="true">
+                <span class="sq"></span>
+                <span class="ci"></span>
+                <span class="tr"></span>
+                <span class="kicker">Master Chronology &bull; Key Topics 1, 2, 3 &amp; 4 Integrated</span>
+            </div>
+
+            <h1 class="hero-headline">
+                Weimar and <span class="hl-crimson">Nazi Germany</span>, 1918–1939: <span class="hl-gold">Complete Specification</span> Timeline
+            </h1>
+
+            <p class="hero-lead">
+                An interactive chronological broadsheet mapping all key events from the <strong>Edexcel GCSE History Option 31 specification (1918–1939)</strong>—tracing Germany's turbulent journey from post-war revolution and Weimar democracy to the Great Depression, Hitler's dictatorship, and life under Nazi rule prior to the outbreak of the Second World War.
+            </p>
+
+            <!-- Four Key Topic Colour Legend Cards -->
+            <div class="kt-legend-grid" aria-label="Edexcel Option 31 Four Key Topics">
+                <div class="kt-card">
+                    <div class="kt-code">Key Topic 1 &bull; Weimar Blue</div>
+                    <div class="kt-name">The Weimar Republic</div>
+                    <div class="kt-years">1918–1929 &bull; Crisis &amp; Golden Years</div>
+                </div>
+                <div class="kt-card kt2">
+                    <div class="kt-code">Key Topic 2 &bull; Archival Gold</div>
+                    <div class="kt-name">Hitler's Rise to Power</div>
+                    <div class="kt-years">1919–1933 &bull; NSDAP, Slump &amp; Intrigue</div>
+                </div>
+                <div class="kt-card kt3">
+                    <div class="kt-code">Key Topic 3 &bull; Regime Crimson</div>
+                    <div class="kt-name">Nazi Control &amp; Dictatorship</div>
+                    <div class="kt-years">1933–1939 &bull; Police State &amp; Propaganda</div>
+                </div>
+                <div class="kt-card kt4">
+                    <div class="kt-code">Key Topic 4 &bull; Social Olive</div>
+                    <div class="kt-name">Life in Nazi Germany</div>
+                    <div class="kt-years">1933–1939 &bull; Women, Youth, Work &amp; Minorities</div>
+                </div>
+            </div>
+
+            <!-- Quick-Jump Navigation Pills -->
+            <nav class="jump-pills-row" aria-label="Jump to Page Sections">
+                <a href="#scrubber-section" class="jump-pill">1918–1939 Interactive Era Scrubber</a>
+                <a href="#filter-section" class="jump-pill">Filter by Key Topic &amp; Keyword Search</a>
+                <a href="#timeline-spine" class="jump-pill">All 21 Specification Milestones</a>
+                <a href="#comparator-section" class="jump-pill">Turning Point Side-by-Side Comparator</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ==================================================================
+             2. INTERACTIVE SVG CHRONOLOGICAL SPAN & TURNING-POINT SCRUBBER
+             ================================================================== -->
+        <section id="scrubber-section" class="section-block" aria-labelledby="scrubber-heading">
+            <div class="panel-shell">
+                <div class="scrubber-header">
+                    <div>
+                        <div class="bauhaus-shapes" aria-hidden="true">
+                            <span class="sq"></span>
+                            <span class="tr"></span>
+                            <span class="ci"></span>
+                            <span class="kicker">Interactive Chronological Scrubber &bull; 1918–1939</span>
+                        </div>
+                        <h2 id="scrubber-heading" style="font-family:var(--font-serif);font-size:1.35rem;font-weight:900;">
+                            Four Eras of Weimar &amp; Nazi Germany — Click Any Turning-Point Node to Jump
+                        </h2>
+                    </div>
+                    <span class="grade-badge">Click Any Year Dot</span>
+                </div>
+
+                <div class="svg-frame">
+                    <svg viewBox="0 0 960 175" width="100%" height="auto" role="img" aria-label="Interactive timeline bar from 1918 to 1939 divided into four eras: Crisis 1918–23, Golden and Lean Years 1924–29, Depression and Intrigue 1929–33, and Nazi Dictatorship 1933–39">
+                        <rect width="960" height="175" fill="#FAF7F2"/>
+
+                        <!-- Era Bands -->
+                        <rect x="24" y="18" width="215" height="32" rx="4" fill="#1D4E6E"/>
+                        <text x="131" y="38" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="800" fill="#FAF7F2">1. CRISIS &amp; TURMOIL (1918–23)</text>
+
+                        <rect x="245" y="18" width="225" height="32" rx="4" fill="#2E5A44"/>
+                        <text x="357" y="38" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="800" fill="#FAF7F2">2. GOLDEN / LEAN YEARS (1924–29)</text>
+
+                        <rect x="476" y="18" width="175" height="32" rx="4" fill="#C88A2E"/>
+                        <text x="563" y="38" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="800" fill="#181715">3. SLUMP &amp; INTRIGUE (1929–33)</text>
+
+                        <rect x="657" y="18" width="279" height="32" rx="4" fill="#9E2A2B"/>
+                        <text x="796" y="38" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="800" fill="#FAF7F2">4. NAZI DICTATORSHIP (1933–39)</text>
+
+                        <!-- Main Axis Line -->
+                        <line x1="36" y1="96" x2="924" y2="96" stroke="#181715" stroke-width="3.5"/>
+
+                        <!-- Interactive Scrubber Nodes -->
+                        <g class="scrub-node" data-jump="ev-0" tabindex="0" role="button" aria-label="Jump to November 1918">
+                            <circle cx="48" cy="96" r="7" fill="#1D4E6E" stroke="#181715" stroke-width="2"/>
+                            <text x="48" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#181715">1918</text>
+                            <text x="48" y="122" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#2D2A26">Armistice</text>
+                        </g>
+
+                        <g class="scrub-node" data-jump="ev-2" tabindex="0" role="button" aria-label="Jump to 1919 Versailles and Constitution">
+                            <circle cx="112" cy="96" r="7" fill="#1D4E6E" stroke="#181715" stroke-width="2"/>
+                            <text x="112" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#181715">1919</text>
+                            <text x="112" y="122" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#2D2A26">Versailles</text>
+                        </g>
+
+                        <g class="scrub-node" data-jump="ev-3" tabindex="0" role="button" aria-label="Jump to 1920 Kapp Putsch and 25-Point Programme">
+                            <circle cx="164" cy="96" r="6.5" fill="#C88A2E" stroke="#181715" stroke-width="2"/>
+                            <text x="164" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#181715">1920</text>
+                            <text x="164" y="122" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#2D2A26">Kapp / NSDAP</text>
+                        </g>
+
+                        <g class="scrub-node" data-jump="ev-5" tabindex="0" role="button" aria-label="Jump to 1923 Ruhr, Hyperinflation and Munich Putsch">
+                            <circle cx="224" cy="96" r="7.5" fill="#9E2A2B" stroke="#181715" stroke-width="2"/>
+                            <text x="224" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#9E2A2B">1923</text>
+                            <text x="224" y="122" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#2D2A26">Ruhr &amp; Putsch</text>
+                        </g>
+
+                        <g class="scrub-node" data-jump="ev-7" tabindex="0" role="button" aria-label="Jump to 1924 Dawes Plan">
+                            <circle cx="282" cy="96" r="6.5" fill="#2E5A44" stroke="#181715" stroke-width="2"/>
+                            <text x="282" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#181715">1924</text>
+                            <text x="282" y="122" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#2D2A26">Dawes Plan</text>
+                        </g>
+
+                        <g class="scrub-node" data-jump="ev-9" tabindex="0" role="button" aria-label="Jump to 1926 Bamberg and League of Nations">
+                            <circle cx="364" cy="96" r="6.5" fill="#2E5A44" stroke="#181715" stroke-width="2"/>
+                            <text x="364" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#181715">1926</text>
+                            <text x="364" y="122" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#2D2A26">League / Bamberg</text>
+                        </g>
+
+                        <g class="scrub-node" data-jump="ev-11" tabindex="0" role="button" aria-label="Jump to 1929 Wall Street Crash">
+                            <circle cx="464" cy="96" r="7.5" fill="#C88A2E" stroke="#181715" stroke-width="2"/>
+                            <text x="464" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#8A5A00">1929</text>
+                            <text x="464" y="122" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#2D2A26">Wall St Crash</text>
+                        </g>
+
+                        <g class="scrub-node" data-jump="ev-13" tabindex="0" role="button" aria-label="Jump to 1932 Elections">
+                            <circle cx="578" cy="96" r="7" fill="#C88A2E" stroke="#181715" stroke-width="2"/>
+                            <text x="578" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#181715">1932</text>
+                            <text x="578" y="122" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#2D2A26">1932 Elections</text>
+                        </g>
+
+                        <g class="scrub-node" data-jump="ev-14" tabindex="0" role="button" aria-label="Jump to 1933 Hitler Chancellor and Enabling Act">
+                            <circle cx="668" cy="96" r="8" fill="#9E2A2B" stroke="#181715" stroke-width="2"/>
+                            <text x="668" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#9E2A2B">1933</text>
+                            <text x="668" y="122" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#2D2A26">Enabling Act</text>
+                        </g>
+
+                        <g class="scrub-node" data-jump="ev-16" tabindex="0" role="button" aria-label="Jump to 1934 Night of the Long Knives and Führer">
+                            <circle cx="732" cy="96" r="7" fill="#9E2A2B" stroke="#181715" stroke-width="2"/>
+                            <text x="732" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#181715">1934</text>
+                            <text x="732" y="122" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#2D2A26">Führer</text>
+                        </g>
+
+                        <g class="scrub-node" data-jump="ev-17" tabindex="0" role="button" aria-label="Jump to 1935 Nuremberg Laws">
+                            <circle cx="792" cy="96" r="6.5" fill="#2E5A44" stroke="#181715" stroke-width="2"/>
+                            <text x="792" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#181715">1935</text>
+                            <text x="792" y="122" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#2D2A26">Nuremberg</text>
+                        </g>
+
+                        <g class="scrub-node" data-jump="ev-19" tabindex="0" role="button" aria-label="Jump to 1938 Kristallnacht">
+                            <circle cx="858" cy="96" r="7.5" fill="#9E2A2B" stroke="#181715" stroke-width="2"/>
+                            <text x="858" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#9E2A2B">1938</text>
+                            <text x="858" y="122" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#2D2A26">Kristallnacht</text>
+                        </g>
+
+                        <g class="scrub-node" data-jump="ev-20" tabindex="0" role="button" aria-label="Jump to 1939 Specification Boundary">
+                            <circle cx="916" cy="96" r="7" fill="#181715" stroke="#C88A2E" stroke-width="2.5"/>
+                            <text x="916" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#181715">1939</text>
+                            <text x="916" y="122" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#2D2A26">Eve of WWII</text>
+                        </g>
+
+                        <text x="480" y="156" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="700" fill="#57524A">
+                            EDEXCEL GCSE HISTORY PAPER 31 &bull; NOTE: POST-1939 WWII, HOLOCAUST &amp; WHITE ROSE FALL OUTSIDE SPECIFICATION
+                        </text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             3. FILTER BAR, KEYWORD SEARCH & EXPAND/COLLAPSE CONTROLS
+             ================================================================== -->
+        <section id="filter-section" aria-label="Filter and Search Timeline Events">
+            <div class="filter-bar-shell">
+                <div class="kt-pills-row" role="group" aria-label="Filter by Edexcel Key Topic">
+                    <button class="kt-filter-btn active" data-kt="all">All Events (1918–39)</button>
+                    <button class="kt-filter-btn" data-kt="kt1">KT1: Weimar Republic (1918–29)</button>
+                    <button class="kt-filter-btn" data-kt="kt2">KT2: Rise of Hitler (1919–33)</button>
+                    <button class="kt-filter-btn" data-kt="kt3">KT3: Nazi Dictatorship (1933–39)</button>
+                    <button class="kt-filter-btn" data-kt="kt4">KT4: Life in Nazi Germany (1933–39)</button>
+                    <button class="kt-filter-btn" data-kt="tp">Major Turning Points Only</button>
+                </div>
+
+                <div class="filter-controls-grid">
+                    <input type="search" id="timeline-search" class="search-input" placeholder="Search events, people, laws or key terms (e.g. Stresemann, Article 48, Enabling Act, Nuremberg, Kristallnacht)..." aria-label="Search specification events">
+                    <button type="button" id="expand-all-btn" class="action-btn">Expand All Exam Notes</button>
+                    <button type="button" id="collapse-all-btn" class="action-btn">Collapse All</button>
+                </div>
+
+                <div class="results-status-bar">
+                    <span id="results-counter">Showing all 21 specification milestones (1918–1939)</span>
+                    <span>Click "Grade 8/9 Analytical Link &amp; Exam Note" on any card for exam application</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             4. VERTICAL SPINE INTERACTIVE TIMELINE (ALL 21 SPECIFICATION EVENTS)
+             ================================================================== -->
+        <section id="timeline-spine" aria-label="Chronological Specification Timeline 1918 to 1939">
+            <div class="timeline-spine-wrapper" id="timeline-container">
+                <!-- Populated dynamically via JS -->
+            </div>
+
+            <div class="empty-search-state" id="empty-search-state">
+                <h3 style="font-family:var(--font-serif);font-size:1.25rem;font-weight:900;margin-bottom:0.4rem;">
+                    No Specification Milestones Match Your Search
+                </h3>
+                <p style="font-size:0.9rem;color:var(--ink-muted);margin-bottom:0.9rem;">
+                    Try clearing your search term or switching back to "All Events (1918–39)".
+                </p>
+                <button type="button" id="reset-filters-btn" class="action-btn">Reset All Filters</button>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             5. INTERACTIVE TURNING POINT COMPARATOR
+             ================================================================== -->
+        <section id="comparator-section" class="section-block" aria-labelledby="comparator-heading">
+            <div class="panel-shell">
+                <div class="bauhaus-shapes" aria-hidden="true">
+                    <span class="sq"></span>
+                    <span class="ci"></span>
+                    <span class="tr"></span>
+                    <span class="kicker">Paper 31 Causation &amp; Change Analysis &bull; Side-by-Side Comparison</span>
+                </div>
+                <h2 id="comparator-heading" style="font-family:var(--font-serif);font-size:1.45rem;font-weight:900;margin-bottom:0.35rem;">
+                    Turning Point Comparator — Compare Any Two Specification Events (1918–1939)
+                </h2>
+                <p style="font-size:0.92rem;color:var(--ink-muted);">
+                    Select any two milestones from the dropdown menus below to compare their dates, Key Topics, core facts, and Grade 8/9 exam significance side by side.
+                </p>
+
+                <div class="comparator-selectors">
+                    <div class="comp-select-group">
+                        <label for="comp-select-a">Milestone A (Left Column)</label>
+                        <select id="comp-select-a" class="comp-select"></select>
+                    </div>
+                    <div class="comp-select-group">
+                        <label for="comp-select-b">Milestone B (Right Column)</label>
+                        <select id="comp-select-b" class="comp-select"></select>
+                    </div>
+                </div>
+
+                <div class="comparator-grid" id="comparator-cards">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="editorial-footer">
+        <div class="container footer-flex">
+            <div>
+                <div style="font-family:var(--font-serif);font-weight:900;font-size:1.1rem;color:#FAF7F2;">
+                    Weimar and Nazi Germany, 1918–1939 &bull; Master Specification Timeline
+                </div>
+                <div style="font-size:0.8rem;color:#B8AFA0;margin-top:0.2rem;">
+                    Aligned with Pearson Edexcel GCSE (9–1) History Option 31 Topic Booklet &bull; Key Topics 1–4
+                </div>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.72rem;color:var(--accent-gold);">
+                1918 ARMISTICE &bull; 1923 CRISIS &bull; 1924–29 GOLDEN YEARS &bull; 1933–39 THIRD REICH
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* ======================================================================
+           1. COMPLETE SPECIFICATION TIMELINE DATASET (21 MILESTONES, 1918–1939)
+           ====================================================================== */
+        const timelineEvents = [
+            {
+                id: "ev-0",
+                era: "Era 1: Origins & Early Crises of the Weimar Republic (1918–1923)",
+                eraTag: "Key Topics 1 & 2",
+                date: "Nov 1918",
+                kt: "kt1",
+                ktLabel: "KT1: Weimar Republic",
+                turningPoint: true,
+                title: "Abdication of Kaiser Wilhelm II, German Revolution & Signing of the Armistice",
+                bullets: [
+                    "<strong>9 Nov 1918:</strong> Amid naval mutinies at Kiel, strikes, and widespread food shortages, Kaiser Wilhelm II abdicated and fled to Holland; SPD leader Friedrich Ebert became head of a new democratic republic.",
+                    "<strong>11 Nov 1918:</strong> German representatives signed the Armistice ending the First World War—leading right-wing nationalists to smear Weimar politicians as the <em>'November Criminals'</em> who 'stabbed the undefeated army in the back' (<em>Dolchstoßlegende</em>)."
+                ],
+                terms: ["Abdication", "Armistice", "German Revolution", "Stab in the Back"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> Because the Republic was born out of military defeat and signed the Armistice, millions of conservatives, soldiers, and judges never accepted democracy—poisoning Weimar politics from day one."
+            },
+            {
+                id: "ev-1",
+                era: "Era 1: Origins & Early Crises of the Weimar Republic (1918–1923)",
+                eraTag: "Key Topics 1 & 2",
+                date: "Jan 1919",
+                kt: "kt1",
+                ktLabel: "KT1: Weimar Republic",
+                turningPoint: false,
+                title: "The Spartacist Uprising (Left-Wing Communist Challenge)",
+                bullets: [
+                    "<strong>5–12 Jan 1919:</strong> Revolutionary communists led by Rosa Luxemburg and Karl Liebknecht seized newspaper offices and public buildings in Berlin to overthrow Ebert's moderate government and establish a Soviet-style republic.",
+                    "<strong>Crushed by the Freikorps:</strong> Lacking a reliable regular army, Ebert used anti-communist ex-soldiers (the <em>Freikorps</em>) to crush the rising brutally, executing Luxemburg and Liebknecht."
+                ],
+                terms: ["Spartacists", "Freikorps", "Left-Wing", "Communism"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> Relying on the right-wing <em>Freikorps</em> saved the Republic from communism in 1919, but left the government dependent on anti-democratic paramilitaries and permanently divided the German Left (SPD vs. KPD)."
+            },
+            {
+                id: "ev-2",
+                era: "Era 1: Origins & Early Crises of the Weimar Republic (1918–1923)",
+                eraTag: "Key Topics 1 & 2",
+                date: "June–Aug 1919",
+                kt: "kt1",
+                ktLabel: "KT1: Weimar Republic",
+                turningPoint: true,
+                title: "Treaty of Versailles (28 June) & Weimar Constitution (11 Aug)",
+                bullets: [
+                    "<strong>Treaty of Versailles (28 June 1919):</strong> Imposed as a <em>Diktat</em> ('dictated peace'): Article 231 War Guilt, £6.6 billion reparations (set in 1921), army capped at 100,000 men with no tanks, air force, or submarines, and loss of 13% of land (including Alsace-Lorraine and the Polish Corridor).",
+                    "<strong>Weimar Constitution (11 Aug 1919):</strong> Created a modern democracy with universal suffrage (men and women over 20) and a Bill of Rights, yet suffered from <strong>Proportional Representation</strong> (causing unstable coalition governments) and <strong>Article 48</strong> (allowing the President to rule by decree in emergencies)."
+                ],
+                terms: ["Treaty of Versailles", "Diktat", "Proportional Representation", "Article 48"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> Link the Treaty of Versailles directly to Weimar unpopularity—Germans blamed the new democratic constitution and politicians for national humiliation and economic burden."
+            },
+            {
+                id: "ev-3",
+                era: "Era 1: Origins & Early Crises of the Weimar Republic (1918–1923)",
+                eraTag: "Key Topics 1 & 2",
+                date: "Feb–Mar 1920",
+                kt: "kt2",
+                ktLabel: "KT2: Rise of Hitler",
+                turningPoint: false,
+                title: "25-Point Programme (NSDAP Formed) & The Kapp Putsch (Right-Wing Challenge)",
+                bullets: [
+                    "<strong>24 Feb 1920 (25-Point Programme):</strong> Adolf Hitler and Anton Drexler announced the German Workers' Party's 25-Point Programme—demanding abolition of Versailles, union of all Germans, <em>Lebensraum</em> ('living space'), and stripping Jews of citizenship—renaming the party the <strong>NSDAP (Nazi Party)</strong>.",
+                    "<strong>13–17 Mar 1920 (The Kapp Putsch):</strong> When the government tried to disband the <em>Freikorps</em>, Wolfgang Kapp and 5,000 Freikorps marched on Berlin; the army refused to fire on them, and the putsch collapsed only after Berlin workers staged a crippling <strong>general strike</strong>."
+                ],
+                terms: ["25-Point Programme", "NSDAP", "Kapp Putsch", "General Strike"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> The Kapp Putsch revealed that the regular army (<em>Reichswehr</em>) would not defend Weimar against right-wing rebels, even though working-class solidarity defeated Kapp."
+            },
+            {
+                id: "ev-4",
+                era: "Era 1: Origins & Early Crises of the Weimar Republic (1918–1923)",
+                eraTag: "Key Topics 1 & 2",
+                date: "July 1921",
+                kt: "kt2",
+                ktLabel: "KT2: Rise of Hitler",
+                turningPoint: false,
+                title: "Hitler Becomes Leader of the NSDAP & Establishes the SA",
+                bullets: [
+                    "<strong>29 July 1921 (Führerprinzip):</strong> Using his fiery public speaking to draw crowds in Munich beer halls, Hitler ousted Anton Drexler to become undisputed leader (<em>Führer</em>) of the Nazi Party.",
+                    "<strong>Formation of the SA ('Stormtroopers'):</strong> Hitler established the brown-shirted <em>Sturmabteilung</em> (SA) under Ernst Röhm to protect Nazi meetings and violently disrupt rival socialist and communist rallies."
+                ],
+                terms: ["Führer", "SA (Stormtroopers)", "Ernst Röhm", "Propaganda"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> Hitler's total control over party ideology and the street-fighting appeal of the SA transformed a tiny Munich fringe club into Bavaria's most militant nationalist movement."
+            },
+            {
+                id: "ev-5",
+                era: "Era 1: Origins & Early Crises of the Weimar Republic (1918–1923)",
+                eraTag: "Key Topics 1 & 2",
+                date: "Jan–Nov 1923",
+                kt: "kt1",
+                ktLabel: "KT1: Weimar Republic",
+                turningPoint: true,
+                title: "French Occupation of the Ruhr & Hyperinflation Crisis",
+                bullets: [
+                    "<strong>Jan 1923 (Ruhr Invasion):</strong> When Germany defaulted on reparations, 60,000 French and Belgian troops occupied the industrial Ruhr to seize coal and goods; the Weimar government ordered <strong>passive resistance</strong> (strikes).",
+                    "<strong>1923 Hyperinflation:</strong> Printing paper money to pay striking workers while production collapsed destroyed the German mark (a loaf of bread cost 200 billion marks by Nov 1923)—wiping out middle-class savings and pensioners while benefiting debtors."
+                ],
+                terms: ["Ruhr Occupation", "Passive Resistance", "Reparations", "Hyperinflation"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> Hyperinflation inflicted lasting psychological trauma on the German middle classes (<em>Mittelstand</em>), leaving them deeply distrustful of Weimar democracy when crisis returned in 1929."
+            },
+            {
+                id: "ev-6",
+                era: "Era 1: Origins & Early Crises of the Weimar Republic (1918–1923)",
+                eraTag: "Key Topics 1 & 2",
+                date: "Aug–Nov 1923",
+                kt: "kt2",
+                ktLabel: "KT2: Rise of Hitler",
+                turningPoint: true,
+                title: "Stresemann Appointed & The Munich (Beer Hall) Putsch (8–9 Nov)",
+                bullets: [
+                    "<strong>Aug–Nov 1923 (Stresemann's Rescue):</strong> Gustav Stresemann became Chancellor, ended passive resistance in the Ruhr, and introduced the temporary <strong>Rentenmark</strong> in November 1923 to stabilise the currency.",
+                    "<strong>8–9 Nov 1923 (Munich Putsch):</strong> Believing hyperinflation made Weimar ripe for overthrow, Hitler and 600 SA seized a Munich beer hall; the next day armed police crushed their march (killing 16 Nazis), banning the NSDAP and arresting Hitler."
+                ],
+                terms: ["Stresemann", "Rentenmark", "Munich Putsch", "Putsch"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> Although a military fiasco in the short term, the Munich Putsch convinced Hitler that power had to be won legally through the ballot box rather than armed revolution."
+            },
+            {
+                id: "ev-7",
+                era: "Era 2: The 'Golden Years' & Nazi 'Lean Years' (1924–1929)",
+                eraTag: "Key Topics 1 & 2",
+                date: "1924",
+                kt: "kt1",
+                ktLabel: "KT1: Weimar Republic",
+                turningPoint: false,
+                title: "The Dawes Plan & Hitler's Treason Trial / Writing Mein Kampf",
+                bullets: [
+                    "<strong>Aug 1924 (The Dawes Plan):</strong> Negotiated by Foreign Minister Stresemann, the Dawes Plan temporarily reduced annual reparations payments to affordable levels and secured <strong>800 million gold marks in US loans</strong> to rebuild German industry—leading to French withdrawal from the Ruhr in 1925.",
+                    "<strong>Feb–Dec 1924 (Hitler's Trial &amp; Landsberg Prison):</strong> Sympathetic judges allowed Hitler to turn his treason trial into a national propaganda platform, sentencing him to just 5 years (serving 9 months in comfort), during which he dictated <em>Mein Kampf</em>."
+                ],
+                terms: ["Dawes Plan", "US Loans", "Mein Kampf", "Landsberg Prison"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> Stresemann's critics rightly warned that German recovery under the Dawes Plan was dangerously dependent on short-term American loans that could be recalled at any moment."
+            },
+            {
+                id: "ev-8",
+                era: "Era 2: The 'Golden Years' & Nazi 'Lean Years' (1924–1929)",
+                eraTag: "Key Topics 1 & 2",
+                date: "1925",
+                kt: "kt2",
+                ktLabel: "KT2: Rise of Hitler",
+                turningPoint: false,
+                title: "Mein Kampf Published, NSDAP Relaunched (SS Formed) & The Locarno Pact",
+                bullets: [
+                    "<strong>Feb–July 1925 (NSDAP Relaunch &amp; Mein Kampf):</strong> Released from prison, Hitler relaunched the NSDAP in Feb 1925, created the loyal black-shirted <strong>SS (Schutzstaffel)</strong> as his personal bodyguard, and published <em>Mein Kampf</em> ('My Struggle') setting out his goals of racial purity, anti-Semitism, and <em>Lebensraum</em>.",
+                    "<strong>Oct 1925 (The Locarno Pact):</strong> Germany voluntarily accepted its western borders with France and Belgium—improving international trust and paving the way for League of Nations entry."
+                ],
+                terms: ["Mein Kampf", "SS (Schutzstaffel)", "Locarno Pact", "Lebensraum"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> 1925 illustrates the sharp contrast of the mid-1920s: Stresemann's international reconciliation won broad support, keeping Hitler's newly reorganised NSDAP on the political fringes."
+            },
+            {
+                id: "ev-9",
+                era: "Era 2: The 'Golden Years' & Nazi 'Lean Years' (1924–1929)",
+                eraTag: "Key Topics 1 & 2",
+                date: "1926",
+                kt: "kt1",
+                ktLabel: "KT1: Weimar Republic",
+                turningPoint: false,
+                title: "The Bamberg Conference (14 Feb) & Germany Joins the League of Nations (Sept)",
+                bullets: [
+                    "<strong>14 Feb 1926 (Bamberg Conference):</strong> Hitler reasserted absolute control over northern Nazi socialists (such as Gregor Strasser), cementing the <em>Führerprinzip</em> and building a nationwide network of regional party branches (<em>Gaue</em>).",
+                    "<strong>Sept 1926 (League of Nations):</strong> Germany was admitted to the League of Nations with a permanent Council seat—symbolising Germany's return as an accepted European Great Power."
+                ],
+                terms: ["Bamberg Conference", "Führerprinzip", "League of Nations", "Gauleiter"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> Even during the Nazi 'Lean Years' (1924–28), the Bamberg Conference built the disciplined nationwide party machine that enabled rapid Nazi expansion once the Depression hit."
+            },
+            {
+                id: "ev-10",
+                era: "Era 2: The 'Golden Years' & Nazi 'Lean Years' (1924–1929)",
+                eraTag: "Key Topics 1 & 2",
+                date: "1927–1928",
+                kt: "kt1",
+                ktLabel: "KT1: Weimar Republic",
+                turningPoint: false,
+                title: "Weimar Cultural 'Golden Years' (Metropolis) & May 1928 Reichstag Election",
+                bullets: [
+                    "<strong>1927–28 (Social &amp; Cultural Flourishing):</strong> Real wages rose, unemployment insurance (1927) was introduced, women enjoyed greater work and voting freedoms, and avant-garde culture thrived—exemplified by <strong>Fritz Lang's film <em>Metropolis</em> (1927)</strong>, Bauhaus design, Otto Dix, and cabaret.",
+                    "<strong>May 1928 Reichstag Election:</strong> Prosperity crushed political extremism; moderate pro-Weimar parties dominated while the NSDAP won just <strong>12 seats (2.6% of the vote)</strong>."
+                ],
+                terms: ["Golden Years", "Bauhaus", "Metropolis", "Lean Years"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> The May 1928 result (2.6%) proves that Nazi propaganda and organisation alone could not win mass support while Weimar's economy remained stable."
+            },
+            {
+                id: "ev-11",
+                era: "Era 3: Great Depression & Political Intrigue (1929–1933)",
+                eraTag: "Key Topics 1 & 2",
+                date: "Aug–Oct 1929",
+                kt: "kt2",
+                ktLabel: "KT2: Rise of Hitler",
+                turningPoint: true,
+                title: "The Young Plan & The Wall Street Crash (Oct 1929)",
+                bullets: [
+                    "<strong>Aug 1929 (The Young Plan):</strong> Reduced total reparations by 20% and stretched payments to 1988, though nationalists campaigned fiercely against paying anything.",
+                    "<strong>Oct 1929 (Death of Stresemann &amp; Wall Street Crash):</strong> Weeks after Stresemann's sudden death (3 Oct), the US stock market crashed (24–29 Oct 1929); American banks recalled their Dawes Plan loans, triggering banking collapse and mass unemployment across Germany."
+                ],
+                terms: ["Young Plan", "Wall Street Crash", "Depression", "Loan Recall"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> The Wall Street Crash was the single decisive catalyst that shattered Weimar stability and gave Hitler's NSDAP the crisis conditions it needed to become a mass party."
+            },
+            {
+                id: "ev-12",
+                era: "Era 3: Great Depression & Political Intrigue (1929–1933)",
+                eraTag: "Key Topics 1 & 2",
+                date: "1930–1931",
+                kt: "kt2",
+                ktLabel: "KT2: Rise of Hitler",
+                turningPoint: false,
+                title: "Great Depression (6m Unemployed), Article 48 Rule & Rising NSDAP/KPD Support",
+                bullets: [
+                    "<strong>Economic Collapse &amp; Parliamentary Paralysis:</strong> Industrial production halved and unemployment surged toward <strong>6 million</strong>; Chancellor Heinrich Brüning cut unemployment pay and ruled via <strong>President Hindenburg's Article 48 emergency decrees</strong> after the Reichstag deadlocked.",
+                    "<strong>Surge in Extremism (Sept 1930 Election):</strong> Desperate voters abandoned moderate parties; the Communist Party (KPD) gained votes among industrial workers while the NSDAP leaped from 12 to <strong>107 seats</strong>."
+                ],
+                terms: ["Great Depression", "Brüning", "Article 48", "Communist Party (KPD)"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> Rule by Article 48 decrees between 1930 and 1932 meant German democracy was already breaking down before Hitler ever became Chancellor."
+            },
+            {
+                id: "ev-13",
+                era: "Era 3: Great Depression & Political Intrigue (1929–1933)",
+                eraTag: "Key Topics 1 & 2",
+                date: "Mar–Nov 1932",
+                kt: "kt2",
+                ktLabel: "KT2: Rise of Hitler",
+                turningPoint: true,
+                title: "1932 Presidential Elections & July / November Reichstag Elections",
+                bullets: [
+                    "<strong>Mar–Apr 1932 (Presidential Election):</strong> Hitler lost to Field Marshal Hindenburg in the run-off, yet won an impressive <strong>13.4 million votes (36.8%)</strong> through modern air-travel campaigning ('Hitler Over Germany').",
+                    "<strong>July &amp; Nov 1932 (Reichstag Elections):</strong> In July 1932 the NSDAP became the <strong>largest party in the Reichstag (230 seats / 37.3%)</strong>; although Nazi seats dipped to <strong>196 (33.1%)</strong> in Nov 1932 amid financial strain, the NSDAP remained the largest party while Chancellors von Papen and von Schleicher failed to govern."
+                ],
+                terms: ["Hindenburg", "Von Papen", "Reichstag Elections", "SA Street Violence"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> Note the crucial November 1932 nuance—Nazi electoral support had actually peaked in July 1932, meaning Hitler needed elite 'backstairs intrigue' to enter office."
+            },
+            {
+                id: "ev-14",
+                era: "Era 4: Nazi Dictatorship & Life in the Third Reich (1933–1939)",
+                eraTag: "Key Topics 3 & 4",
+                date: "Jan–Mar 1933",
+                kt: "kt3",
+                ktLabel: "KT3: Nazi Dictatorship",
+                turningPoint: true,
+                title: "Hitler Appointed Chancellor (30 Jan), Reichstag Fire (27 Feb) & Enabling Act (23 Mar)",
+                bullets: [
+                    "<strong>30 Jan 1933 (Hitler Appointed Chancellor):</strong> President Hindenburg appointed Hitler Chancellor in a coalition cabinet where Vice-Chancellor von Papen boasted he had 'hired' and boxed Hitler in.",
+                    "<strong>27 Feb &amp; 5 Mar 1933 (Reichstag Fire &amp; Elections):</strong> Blaming Dutch communist van der Lubbe for burning the Reichstag, Hitler used the <strong>Reichstag Fire Decree</strong> to suspend civil liberties and arrest 4,000 communists; yet in the 5 March election the NSDAP still failed to win an overall majority (winning 43.9%).",
+                    "<strong>23 Mar 1933 (The Enabling Act):</strong> With communists banned and SA stormtroopers intimidating deputies at the Kroll Opera House, the Reichstag passed the Enabling Act (444–94)—allowing Hitler to make laws for 4 years without Reichstag or Presidential approval."
+                ],
+                terms: ["Chancellor", "Reichstag Fire", "Enabling Act", "Dictatorship"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> The Enabling Act was the legal foundation of the Nazi dictatorship—destroying Weimar parliamentary democracy from within using constitutional forms."
+            },
+            {
+                id: "ev-15",
+                era: "Era 4: Nazi Dictatorship & Life in the Third Reich (1933–1939)",
+                eraTag: "Key Topics 3 & 4",
+                date: "Mar–July 1933",
+                kt: "kt3",
+                ktLabel: "KT3: Nazi Dictatorship",
+                turningPoint: false,
+                title: "Dachau Camp, Gestapo Set Up, April Jewish Boycott, Party Bans & Concordat",
+                bullets: [
+                    "<strong>Police State &amp; Persecution Begins (Mar–Apr 1933):</strong> Himmler opened the first concentration camp at <strong>Dachau</strong> (March), Göring created the <strong>Gestapo</strong> secret police (April), and the SA staged the <strong>1 April boycott of Jewish shops</strong> followed by Civil Service purges and the July Compulsory Sterilisation Law.",
+                    "<strong>One-Party State &amp; Churches (May–July 1933):</strong> Hitler banned trade unions (2 May, creating the <strong>DAF</strong>), outlawed all rival political parties (14 July), signed the <strong>Concordat</strong> with the Catholic Church (20 July), and established the Nazi-led Protestant <strong>Reich Church</strong>."
+                ],
+                terms: ["Dachau", "Gestapo", "Shop Boycott", "DAF", "Concordat", "Reich Church"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> Within six months of taking office, <em>Gleichschaltung</em> ('co-ordination') combined terror, legal bans, and tactical deals with the Churches to eliminate all rival institutions."
+            },
+            {
+                id: "ev-16",
+                era: "Era 4: Nazi Dictatorship & Life in the Third Reich (1933–1939)",
+                eraTag: "Key Topics 3 & 4",
+                date: "June–Aug 1934",
+                kt: "kt3",
+                ktLabel: "KT3: Nazi Dictatorship",
+                turningPoint: true,
+                title: "Night of the Long Knives (30 June), Death of Hindenburg (2 Aug) & Hitler Becomes Führer",
+                bullets: [
+                    "<strong>30 June 1934 (Night of the Long Knives):</strong> Ernst Röhm's 3-million-strong SA demanded a 'second revolution' and absorption of the regular army; to win over the army generals and industrialists, Hitler ordered the SS to arrest and murder Röhm and ~85–200 SA leaders and rivals (including von Schleicher).",
+                    "<strong>2 Aug 1934 (Death of Hindenburg &amp; Army Oath):</strong> When President Hindenburg died, Hitler merged the offices of Chancellor and President to become supreme <strong>Führer</strong>, and every soldier swore a personal oath of unconditional obedience to Adolf Hitler."
+                ],
+                terms: ["Night of the Long Knives", "Ernst Röhm", "SS", "Führer", "Army Oath"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> By August 1934, Hitler had removed both internal SA opposition and the last constitutional check (Hindenburg), securing the loyalty of the armed forces."
+            },
+            {
+                id: "ev-17",
+                era: "Era 4: Nazi Dictatorship & Life in the Third Reich (1933–1939)",
+                eraTag: "Key Topics 3 & 4",
+                date: "Sept 1935",
+                kt: "kt4",
+                ktLabel: "KT4: Life in Nazi Germany",
+                turningPoint: true,
+                title: "The Nuremberg Laws (Citizenship & Blood Protection) & Triumph of the Will",
+                bullets: [
+                    "<strong>15 Sept 1935 (The Nuremberg Laws):</strong> The <em>Reich Citizenship Law</em> stripped German Jews (and subsequently Roma and Sinti) of citizenship and voting rights; the <em>Law for the Protection of German Blood and Honour</em> banned marriage or sexual relations between Jews and 'Aryans'.",
+                    "<strong>1935 (Triumph of the Will &amp; Conscription):</strong> Leni Riefenstahl's propaganda film <em>Triumph of the Will</em> glorified Hitler at the Nuremberg Rally, while military conscription (March) and compulsory RAD labour service (June) slashed unemployment."
+                ],
+                terms: ["Nuremberg Laws", "Antisemitism", "Triumph of the Will", "RAD"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> 1935 marked the institutionalisation of Nazi racial ideology into permanent law alongside open rearmament and mass propaganda."
+            },
+            {
+                id: "ev-18",
+                era: "Era 4: Nazi Dictatorship & Life in the Third Reich (1933–1939)",
+                eraTag: "Key Topics 3 & 4",
+                date: "Aug–Dec 1936",
+                kt: "kt4",
+                ktLabel: "KT4: Life in Nazi Germany",
+                turningPoint: false,
+                title: "The Berlin Olympics (Aug) & First Hitler Youth Law (Dec)",
+                bullets: [
+                    "<strong>Aug 1936 (The Berlin Olympics):</strong> Goebbels used the Games to showcase a peaceful, modern, prosperous Germany (winning 33 gold medals), temporarily removing anti-Jewish street signs while interning Berlin's Roma and Sinti at Marzahn.",
+                    "<strong>Dec 1936 (Hitler Youth Law):</strong> Elevated the Hitler Youth (HJ) and League of German Maidens (BDM) to state education bodies alongside home and school, moving youth membership toward compulsion—reinforced in schools by NSLB teachers, Race Studies, and ~15% PE."
+                ],
+                terms: ["Berlin Olympics", "Propaganda", "Hitler Youth", "BDM", "Indoctrination"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> 1936 shows how the regime balanced international image management during the Olympics with tightening ideological control over German youth."
+            },
+            {
+                id: "ev-19",
+                era: "Era 4: Nazi Dictatorship & Life in the Third Reich (1933–1939)",
+                eraTag: "Key Topics 3 & 4",
+                date: "Nov 1938",
+                kt: "kt4",
+                ktLabel: "KT4: Life in Nazi Germany",
+                turningPoint: true,
+                title: "Kristallnacht / 'Night of Broken Glass' (9–10 Nov November Pogrom)",
+                bullets: [
+                    "<strong>9–10 Nov 1938 (State-Orchestrated Pogrom):</strong> Following the shooting of German diplomat Ernst vom Rath in Paris by Herschel Grynszpan, Goebbels and Heydrich unleashed SA and SS gangs to destroy <strong>over 7,500 Jewish shops</strong>, burn <strong>over 1,400 synagogues</strong>, murder ~91–100+ Jews, and send <strong>30,000 Jewish men</strong> to concentration camps.",
+                    "<strong>Aftermath &amp; Economic Ruin:</strong> Göring fined the Jewish community <strong>1 billion Reichsmarks</strong>, banned Jewish-owned businesses ('Aryanisation'), and expelled remaining Jewish children from state schools."
+                ],
+                terms: ["Kristallnacht", "November Pogrom", "Persecution", "Aryanisation"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> <em>Kristallnacht</em> marks the decisive escalation from legal discrimination to nationwide physical terror and total economic exclusion."
+            },
+            {
+                id: "ev-20",
+                era: "Era 4: Nazi Dictatorship & Life in the Third Reich (1933–1939)",
+                eraTag: "Key Topics 3 & 4",
+                date: "1939",
+                kt: "kt4",
+                ktLabel: "KT4: Life in Nazi Germany",
+                turningPoint: false,
+                title: "Compulsory Youth Service (March) & Eve of WWII (Specification Boundary)",
+                bullets: [
+                    "<strong>Mar–Sept 1939 (Total Mobilisation Before War):</strong> Membership of the Hitler Youth and BDM became legally compulsory for all 10–18-year-olds (~88% enrolled); official unemployment stood at just 0.3 million (aided by rearmament and ~1.5 million 'invisible unemployed'); ~300,000 Jews had emigrated; and non-conformist youths (Edelweiss Pirates, Swing Youth) and church critics (Pastor Niemöller) faced suppression.",
+                    "<strong>Edexcel Specification Boundary (Sept 1939):</strong> The Edexcel Option 31 study ends in 1939 with the outbreak of the Second World War; wartime events such as the <strong>Holocaust</strong> and the <strong>White Rose group (1942–43)</strong> fall outside the specification."
+                ],
+                terms: ["Compulsory Youth", "Rearmament", "Invisible Unemployment", "Conformity"],
+                examNote: "<strong>Grade 8/9 Analytical Link:</strong> Always stop your Paper 31 essays in 1939—do not credit post-1939 Holocaust extermination camps or wartime White Rose resistance."
+            }
+        ];
+
+        /* ======================================================================
+           2. RENDER VERTICAL SPINE TIMELINE & FILTER / SEARCH LOGIC
+           ====================================================================== */
+        let activeKtFilter = "all";
+        let currentSearchQuery = "";
+
+        function renderTimeline() {
+            const container = document.getElementById("timeline-container");
+            const emptyState = document.getElementById("empty-search-state");
+            const counter = document.getElementById("results-counter");
+            if (!container) return;
+
+            const query = currentSearchQuery.trim().toLowerCase();
+
+            const filtered = timelineEvents.filter(ev => {
+                const matchesKt =
+                    activeKtFilter === "all" ||
+                    (activeKtFilter === "tp" && ev.turningPoint) ||
+                    ev.kt === activeKtFilter;
+
+                if (!matchesKt) return false;
+                if (!query) return true;
+
+                const haystack = [
+                    ev.date,
+                    ev.title,
+                    ev.ktLabel,
+                    ev.era,
+                    ...ev.bullets,
+                    ...ev.terms,
+                    ev.examNote
+                ].join(" ").toLowerCase();
+
+                return haystack.includes(query);
+            });
+
+            if (counter) {
+                counter.textContent = `Showing ${filtered.length} of ${timelineEvents.length} specification milestones (1918–1939)`;
+            }
+
+            if (filtered.length === 0) {
+                container.innerHTML = "";
+                if (emptyState) emptyState.style.display = "block";
+                notifyIframeHeight();
+                return;
+            }
+
+            if (emptyState) emptyState.style.display = "none";
+
+            let html = "";
+            let lastEra = "";
+
+            filtered.forEach(ev => {
+                if (ev.era !== lastEra) {
+                    lastEra = ev.era;
+                    html += `
+                        <div class="era-divider">
+                            <span class="era-divider-title">${ev.era}</span>
+                            <span class="era-divider-tag">${ev.eraTag}</span>
+                        </div>
+                    `;
+                }
+
+                const bulletsHtml = ev.bullets.map(b => `<li>${b}</li>`).join("");
+                const termsHtml = ev.terms.map(t => `<span class="term-chip">${t}</span>`).join("");
+                const tpBadge = ev.turningPoint
+                    ? `<span class="turning-point-flag">Turning Point</span>`
+                    : "";
+
+                html += `
+                    <article id="${ev.id}" class="tl-event-card ${ev.kt}">
+                        <div class="event-meta-top">
+                            <span class="event-date-badge">${ev.date}</span>
+                            <span class="kt-pill-tag ${ev.kt}">${ev.ktLabel}</span>
+                            ${tpBadge}
+                        </div>
+                        <h3 class="event-title">${ev.title}</h3>
+                        <ul class="event-bullets">${bulletsHtml}</ul>
+                        <div class="key-terms-row">
+                            <span class="key-terms-label">Key Terms:</span>
+                            ${termsHtml}
+                        </div>
+                        <button type="button" class="drawer-toggle-btn" data-drawer-btn="${ev.id}" aria-expanded="false">
+                            + Grade 8/9 Analytical Link &amp; Exam Note
+                        </button>
+                        <div class="exam-drawer" id="drawer-${ev.id}">
+                            ${ev.examNote}
+                        </div>
+                    </article>
+                `;
+            });
+
+            container.innerHTML = html;
+
+            // Attach individual drawer toggle listeners
+            container.querySelectorAll(".drawer-toggle-btn").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    const evId = btn.getAttribute("data-drawer-btn");
+                    const drawer = document.getElementById(`drawer-${evId}`);
+                    if (!drawer) return;
+                    const isOpen = drawer.classList.toggle("open");
+                    btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+                    btn.textContent = isOpen
+                        ? "− Hide Grade 8/9 Analytical Link & Exam Note"
+                        : "+ Grade 8/9 Analytical Link & Exam Note";
+                    notifyIframeHeight();
+                });
+            });
+
+            notifyIframeHeight();
+        }
+
+        // Key Topic Filter Buttons
+        document.querySelectorAll(".kt-filter-btn").forEach(btn => {
+            btn.addEventListener("click", () => {
+                document.querySelectorAll(".kt-filter-btn").forEach(b => b.classList.remove("active"));
+                btn.classList.add("active");
+                activeKtFilter = btn.getAttribute("data-kt") || "all";
+                renderTimeline();
+            });
+        });
+
+        // Live Keyword Search Input
+        const searchInput = document.getElementById("timeline-search");
+        if (searchInput) {
+            searchInput.addEventListener("input", (e) => {
+                currentSearchQuery = e.target.value;
+                renderTimeline();
+            });
+        }
+
+        // Expand All / Collapse All Buttons
+        const expandAllBtn = document.getElementById("expand-all-btn");
+        if (expandAllBtn) {
+            expandAllBtn.addEventListener("click", () => {
+                document.querySelectorAll(".exam-drawer").forEach(d => d.classList.add("open"));
+                document.querySelectorAll(".drawer-toggle-btn").forEach(b => {
+                    b.setAttribute("aria-expanded", "true");
+                    b.textContent = "− Hide Grade 8/9 Analytical Link & Exam Note";
+                });
+                notifyIframeHeight();
+            });
+        }
+
+        const collapseAllBtn = document.getElementById("collapse-all-btn");
+        if (collapseAllBtn) {
+            collapseAllBtn.addEventListener("click", () => {
+                document.querySelectorAll(".exam-drawer").forEach(d => d.classList.remove("open"));
+                document.querySelectorAll(".drawer-toggle-btn").forEach(b => {
+                    b.setAttribute("aria-expanded", "false");
+                    b.textContent = "+ Grade 8/9 Analytical Link & Exam Note";
+                });
+                notifyIframeHeight();
+            });
+        }
+
+        const resetFiltersBtn = document.getElementById("reset-filters-btn");
+        if (resetFiltersBtn) {
+            resetFiltersBtn.addEventListener("click", () => {
+                activeKtFilter = "all";
+                currentSearchQuery = "";
+                if (searchInput) searchInput.value = "";
+                document.querySelectorAll(".kt-filter-btn").forEach((b, i) => {
+                    b.classList.toggle("active", i === 0);
+                });
+                renderTimeline();
+            });
+        }
+
+        /* ======================================================================
+           3. INTERACTIVE SVG SCRUBBER JUMP HANDLER
+           ====================================================================== */
+        function jumpToEvent(evId) {
+            // Ensure event is visible by resetting filters if needed
+            const targetInList = timelineEvents.find(e => e.id === evId);
+            if (!targetInList) return;
+
+            let card = document.getElementById(evId);
+            if (!card) {
+                activeKtFilter = "all";
+                currentSearchQuery = "";
+                if (searchInput) searchInput.value = "";
+                document.querySelectorAll(".kt-filter-btn").forEach((b, i) => {
+                    b.classList.toggle("active", i === 0);
+                });
+                renderTimeline();
+                card = document.getElementById(evId);
+            }
+
+            if (card) {
+                card.scrollIntoView({ behavior: "smooth", block: "center" });
+                card.classList.add("highlight-pulse");
+                setTimeout(() => card.classList.remove("highlight-pulse"), 1800);
+            }
+        }
+
+        document.querySelectorAll(".scrub-node").forEach(node => {
+            const evId = node.getAttribute("data-jump");
+            node.addEventListener("click", () => jumpToEvent(evId));
+            node.addEventListener("keydown", (e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    jumpToEvent(evId);
+                }
+            });
+        });
+
+        /* ======================================================================
+           4. INTERACTIVE TURNING POINT COMPARATOR
+           ====================================================================== */
+        function initComparator() {
+            const selA = document.getElementById("comp-select-a");
+            const selB = document.getElementById("comp-select-b");
+            if (!selA || !selB) return;
+
+            timelineEvents.forEach((ev, idx) => {
+                const label = `${ev.date} — ${ev.title}`;
+                const optA = new Option(label, idx);
+                const optB = new Option(label, idx);
+                selA.add(optA);
+                selB.add(optB);
+            });
+
+            // Default comparison: Jan–Mar 1933 Enabling Act (14) vs. Nov 1938 Kristallnacht (19)
+            selA.value = "14";
+            selB.value = "19";
+
+            selA.addEventListener("change", renderComparator);
+            selB.addEventListener("change", renderComparator);
+            renderComparator();
+        }
+
+        function renderComparator() {
+            const selA = document.getElementById("comp-select-a");
+            const selB = document.getElementById("comp-select-b");
+            const grid = document.getElementById("comparator-cards");
+            if (!selA || !selB || !grid) return;
+
+            const evA = timelineEvents[Number(selA.value)] || timelineEvents[0];
+            const evB = timelineEvents[Number(selB.value)] || timelineEvents[1];
+
+            function buildCard(ev, sideClass) {
+                const bulletsHtml = ev.bullets.map(b => `<li>${b}</li>`).join("");
+                return `
+                    <article class="comp-card ${sideClass}">
+                        <div class="event-meta-top">
+                            <span class="event-date-badge">${ev.date}</span>
+                            <span class="kt-pill-tag ${ev.kt}">${ev.ktLabel}</span>
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.18rem;font-weight:900;line-height:1.22;margin-bottom:0.55rem;">
+                            ${ev.title}
+                        </h3>
+                        <ul class="event-bullets">${bulletsHtml}</ul>
+                        <div style="margin-top:0.65rem;background:var(--bg-card);border:1px solid var(--rule-light);border-left:4px solid var(--accent-gold);border-radius:0 6px 6px 0;padding:0.7rem 0.85rem;font-size:0.84rem;color:var(--ink-charcoal);">
+                            ${ev.examNote}
+                        </div>
+                    </article>
+                `;
+            }
+
+            grid.innerHTML = buildCard(evA, "left") + buildCard(evB, "right");
+            notifyIframeHeight();
+        }
+
+        /* ======================================================================
+           5. GOOGLE SITES IFRAME HEIGHT SAFEGUARD (ResizeObserver + postMessage)
+           ====================================================================== */
+        function notifyIframeHeight() {
+            try {
+                if (window.parent && window.parent !== window) {
+                    const height = Math.ceil(document.documentElement.scrollHeight);
+                    window.parent.postMessage({ type: "setHeight", height: height }, "*");
+                }
+            } catch (e) {
+                // Silently ignore cross-origin parent restrictions
+            }
+        }
+
+        if (typeof ResizeObserver !== "undefined") {
+            const observer = new ResizeObserver(() => notifyIframeHeight());
+            if (document.body) {
+                observer.observe(document.body);
+            }
+        }
+        window.addEventListener("load", notifyIframeHeight);
+
+        // Initialize Timeline & Comparator
+        renderTimeline();
+        initComparator();
+    </script>
+</body>
+</html>

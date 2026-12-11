@@ -1,0 +1,1671 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Key Topic 4.4: The Persecution of Minorities in Nazi Germany, 1933–1939 — Racial Ideology, Marginalised Groups &amp; Escalating Antisemitism</title>
+    <!-- Google Fonts: Playfair Display, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           1. ARCHIVAL 1920s BROADSHEET + BAUHAUS TOKENS & GOOGLE SITES SAFE FLOW
+           ========================================================================== */
+        :root {
+            --bg-paper: #F4EFE6;
+            --bg-paper-dark: #E8E0D2;
+            --bg-card: #FAF7F2;
+            --ink: #181715;
+            --ink-charcoal: #2D2A26;
+            --ink-muted: #57524A;
+            --ink-faint: #847B6F;
+            --rule-light: #CFC4B0;
+            --rule-heavy: #181715;
+
+            --accent-crimson: #9E2A2B;
+            --accent-crimson-soft: rgba(158, 42, 43, 0.11);
+            --accent-gold: #C88A2E;
+            --accent-gold-soft: rgba(200, 138, 46, 0.16);
+            --accent-blue: #1D4E6E;
+            --accent-blue-soft: rgba(29, 78, 110, 0.12);
+            --accent-green: #2E5A44;
+            --accent-green-soft: rgba(46, 90, 68, 0.12);
+
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+
+            --shadow-card: 0 4px 16px rgba(24, 23, 21, 0.06), 0 1px 3px rgba(24, 23, 21, 0.08);
+            --shadow-elevated: 0 12px 26px rgba(24, 23, 21, 0.14);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 14px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            height: auto;
+            min-height: 0;
+        }
+
+        body {
+            background-color: var(--bg-paper);
+            color: var(--ink);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.62;
+            -webkit-font-smoothing: antialiased;
+            background-image: radial-gradient(rgba(24, 23, 21, 0.045) 1px, transparent 0);
+            background-size: 24px 24px;
+            display: flow-root;
+        }
+
+        /* Prevent Grid & Flex blowout inside constrained Google Sites iframes */
+        .hero-metrics-grid > *,
+        .min-tabs-grid > *,
+        .min-detail-grid > *,
+        .hierarchy-split-grid > *,
+        .jew-tabs-grid > *,
+        .jew-detail-grid > *,
+        .chart-split-grid > *,
+        .hist-compare-grid > *,
+        .tl-nodes-grid > *,
+        .tl-detail-grid > * {
+            min-width: 0;
+        }
+
+        /* Top Weimar/Nazi Tricolor & Bauhaus Accent Bar */
+        .masthead-ribbon {
+            display: flex;
+            width: 100%;
+            height: 9px;
+        }
+        .masthead-ribbon span:nth-child(1) { flex: 2; background: #181715; }
+        .masthead-ribbon span:nth-child(2) { flex: 2; background: #9E2A2B; }
+        .masthead-ribbon span:nth-child(3) { flex: 2; background: #C88A2E; }
+        .masthead-ribbon span:nth-child(4) { flex: 1; background: #1D4E6E; }
+
+        .container {
+            width: 100%;
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+            min-width: 0;
+        }
+
+        .section-block {
+            margin-top: 3.4rem;
+            position: relative;
+            clear: both;
+        }
+
+        .section-header {
+            border-top: 3px solid var(--ink);
+            border-bottom: 1.5px solid var(--rule-light);
+            padding: 1.2rem 0;
+            margin-bottom: 1.75rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 1rem;
+        }
+
+        .bauhaus-shapes {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 0.45rem;
+        }
+        .bauhaus-shapes .sq { width: 10px; height: 10px; background: var(--accent-crimson); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .ci { width: 10px; height: 10px; border-radius: 50%; background: var(--accent-blue); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .tr {
+            width: 0; height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-bottom: 10px solid var(--accent-gold);
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .kicker {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            margin-left: 4px;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(1.68rem, 3vw, 2.32rem);
+            font-weight: 900;
+            line-height: 1.13;
+            letter-spacing: -0.02em;
+            overflow-wrap: break-word;
+        }
+
+        .section-subtitle {
+            font-family: var(--font-serif);
+            font-style: italic;
+            color: var(--ink-muted);
+            font-size: 1.03rem;
+            margin-top: 0.35rem;
+            max-width: 78ch;
+        }
+
+        .panel-shell {
+            background: var(--bg-card);
+            border: 2px solid var(--ink);
+            border-radius: var(--radius-lg);
+            padding: 1.6rem;
+            box-shadow: var(--shadow-card);
+            height: auto;
+        }
+
+        .grade-badge {
+            display: inline-block;
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.22rem 0.55rem;
+            border-radius: 4px;
+            background: var(--accent-gold-soft);
+            color: #7D510E;
+            border: 1px solid rgba(200, 138, 46, 0.45);
+        }
+
+        .grade-badge.green {
+            background: var(--accent-green-soft);
+            color: var(--accent-green);
+            border-color: rgba(46, 90, 68, 0.4);
+        }
+
+        .grade-badge.crimson {
+            background: var(--accent-crimson-soft);
+            color: var(--accent-crimson);
+            border-color: rgba(158, 42, 43, 0.4);
+        }
+
+        .stretch-callout {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-gold);
+            border-radius: 0 8px 8px 0;
+            padding: 0.9rem 1.05rem;
+            font-size: 0.86rem;
+            color: var(--ink-charcoal);
+            line-height: 1.52;
+        }
+
+        .source-blockquote {
+            margin-top: 0.75rem;
+            background: var(--bg-paper-dark);
+            border-left: 4px solid var(--accent-crimson);
+            padding: 0.75rem 0.95rem;
+            border-radius: 0 6px 6px 0;
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 0.9rem;
+            color: var(--ink);
+        }
+
+        .source-blockquote cite {
+            display: block;
+            font-family: var(--font-mono);
+            font-style: normal;
+            font-size: 0.67rem;
+            font-weight: 700;
+            color: var(--ink-muted);
+            margin-top: 0.35rem;
+        }
+
+        .bullet-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .bullet-list li {
+            font-size: 0.89rem;
+            color: var(--ink-charcoal);
+            padding-left: 1.15rem;
+            position: relative;
+            line-height: 1.5;
+        }
+
+        .bullet-list li::before {
+            content: "▪";
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: var(--accent-crimson);
+            font-weight: 900;
+        }
+
+        /* ==========================================================================
+           2. BROADSHEET MASTHEAD, SPEC BOUNDARY CALLOUT & KEY METRICS STRIP
+           ========================================================================== */
+        .hero-masthead {
+            background: var(--bg-card);
+            border-bottom: 3px solid var(--ink);
+            padding: 1.9rem 0 2.6rem;
+            margin-bottom: 2.3rem;
+            display: flow-root;
+        }
+
+        .archival-dateline {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.6rem 1.2rem;
+            padding-bottom: 0.8rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--rule-light);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--ink-muted);
+        }
+
+        .hero-headline {
+            font-family: var(--font-serif);
+            font-size: clamp(2.05rem, 4.1vw, 3.45rem);
+            font-weight: 900;
+            line-height: 1.07;
+            letter-spacing: -0.025em;
+            margin: 0.4rem 0 0.9rem;
+            overflow-wrap: break-word;
+        }
+
+        .hero-headline .hl-crimson { color: var(--accent-crimson); }
+        .hero-headline .hl-gold { color: var(--accent-gold); font-style: italic; }
+
+        .hero-lead {
+            font-size: 1.02rem;
+            color: var(--ink-charcoal);
+            max-width: 82ch;
+            margin-bottom: 1.25rem;
+        }
+
+        .spec-boundary-banner {
+            background: var(--bg-paper-dark);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-blue);
+            border-radius: 0 8px 8px 0;
+            padding: 0.85rem 1.1rem;
+            margin-bottom: 1.55rem;
+            font-size: 0.88rem;
+            color: var(--ink-charcoal);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.5rem 0.9rem;
+        }
+
+        .hero-metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .metric-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            box-shadow: var(--shadow-card);
+        }
+
+        .metric-card.gold { border-top-color: var(--accent-gold); }
+        .metric-card.blue { border-top-color: var(--accent-blue); }
+        .metric-card.green { border-top-color: var(--accent-green); }
+
+        .metric-tag {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+            letter-spacing: 0.05em;
+        }
+
+        .metric-val {
+            font-family: var(--font-serif);
+            font-size: 1.44rem;
+            font-weight: 900;
+            color: var(--ink);
+            line-height: 1.15;
+            margin: 0.22rem 0;
+        }
+
+        .metric-desc {
+            font-size: 0.81rem;
+            color: var(--ink-muted);
+            line-height: 1.4;
+        }
+
+        .jump-pills-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .jump-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background: var(--bg-paper-dark);
+            color: var(--ink);
+            border: 1.5px solid var(--ink);
+            border-radius: 999px;
+            padding: 0.45rem 0.9rem;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .jump-pill:hover {
+            background: var(--ink);
+            color: var(--bg-card);
+            transform: translateY(-1px);
+        }
+
+        /* ==========================================================================
+           3. PART I: NAZI RACIAL BELIEFS & TREATMENT OF MINORITY GROUPS
+           ========================================================================== */
+        .min-tabs-grid {
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+            gap: 0.6rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .min-tab-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: 8px;
+            padding: 0.8rem 0.68rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .min-tab-btn:nth-child(2) { border-top-color: var(--accent-blue); }
+        .min-tab-btn:nth-child(3) { border-top-color: var(--accent-gold); }
+        .min-tab-btn:nth-child(4) { border-top-color: var(--accent-green); }
+        .min-tab-btn:nth-child(5) { border-top-color: #181715; }
+
+        .min-tab-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .min-tab-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+        }
+
+        .min-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.62rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .min-tab-btn.active .min-kicker {
+            color: var(--accent-gold);
+        }
+
+        .min-title {
+            font-family: var(--font-serif);
+            font-size: 0.96rem;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .min-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+            margin-bottom: 1.75rem;
+            align-items: start;
+        }
+
+        /* Interactive SVG Racial Hierarchy & Camp Badge Diagram */
+        .hierarchy-wrapper {
+            border-top: 2px solid var(--ink);
+            padding-top: 1.45rem;
+        }
+
+        .hierarchy-split-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            margin-top: 0.9rem;
+            align-items: start;
+        }
+
+        .svg-diagram-box {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-md);
+            padding: 1.05rem;
+        }
+
+        .chart-header-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.4rem;
+            margin-bottom: 0.6rem;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+        }
+
+        .svg-frame {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-radius: 8px;
+            padding: 0.45rem;
+            width: 100%;
+        }
+
+        .svg-frame svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .tier-trigger {
+            cursor: pointer;
+        }
+
+        .tier-inspector-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-gold);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+        }
+
+        /* ==========================================================================
+           4. PART II: ESCALATING PERSECUTION OF JEWISH PEOPLE (1933–1939)
+           ========================================================================== */
+        .jew-tabs-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.7rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .jew-tab-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-blue);
+            border-radius: 8px;
+            padding: 0.85rem 0.75rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .jew-tab-btn:nth-child(2) { border-top-color: var(--accent-green); }
+        .jew-tab-btn:nth-child(3) { border-top-color: var(--accent-gold); }
+        .jew-tab-btn:nth-child(4) { border-top-color: var(--accent-crimson); }
+
+        .jew-tab-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .jew-tab-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+        }
+
+        .jew-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.64rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .jew-tab-btn.active .jew-kicker {
+            color: var(--accent-gold);
+        }
+
+        .jew-title {
+            font-family: var(--font-serif);
+            font-size: 1rem;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .jew-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+            margin-bottom: 1.75rem;
+            align-items: start;
+        }
+
+        /* Interactive SVG Escalation Chart */
+        .chart-wrapper {
+            border-top: 2px solid var(--ink);
+            padding-top: 1.45rem;
+        }
+
+        .chart-split-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            margin-top: 0.9rem;
+            align-items: start;
+        }
+
+        .esc-trigger {
+            cursor: pointer;
+        }
+
+        .esc-inspector-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+        }
+
+        /* ==========================================================================
+           5. PART III: GRADE 8/9 HISTORIOGRAPHY & INTERACTIVE CHRONOLOGY
+           ========================================================================== */
+        .hist-compare-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.2rem;
+            margin-bottom: 1.75rem;
+        }
+
+        .hist-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.2rem;
+        }
+
+        .hist-card.structuralist {
+            border-top-color: var(--accent-blue);
+        }
+
+        .hist-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.18rem;
+            font-weight: 900;
+            margin: 0.35rem 0 0.55rem;
+        }
+
+        .timeline-wrapper {
+            border-top: 2px solid var(--ink);
+            padding-top: 1.45rem;
+        }
+
+        .tl-nodes-grid {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 0.6rem;
+            margin: 0.9rem 0 1.3rem;
+        }
+
+        .tl-node-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--rule-light);
+            border-radius: var(--radius-md);
+            padding: 0.72rem 0.55rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .tl-node-btn:hover {
+            border-color: var(--ink);
+        }
+
+        .tl-node-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+            border-color: var(--ink);
+            box-shadow: 0 4px 12px rgba(24, 23, 21, 0.2);
+        }
+
+        .tl-yr {
+            font-family: var(--font-mono);
+            font-size: 0.79rem;
+            font-weight: 800;
+            color: var(--accent-crimson);
+            display: block;
+        }
+
+        .tl-node-btn.active .tl-yr {
+            color: var(--accent-gold);
+        }
+
+        .tl-lbl {
+            font-size: 0.74rem;
+            font-weight: 600;
+            line-height: 1.24;
+            margin-top: 0.22rem;
+            display: block;
+        }
+
+        .tl-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+        }
+
+        .gcse-exam-box {
+            background: var(--bg-card);
+            border: 1.5px solid var(--accent-green);
+            border-left: 6px solid var(--accent-green);
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.15rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* ==========================================================================
+           6. FOOTER & RESPONSIVE BREAKPOINTS (<=1024px & <=640px)
+           ========================================================================== */
+        .editorial-footer {
+            background: var(--ink);
+            color: var(--bg-paper-dark);
+            border-top: 5px solid var(--accent-crimson);
+            margin-top: 3.8rem;
+            padding: 2rem 0;
+        }
+
+        .footer-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-metrics-grid,
+            .jew-tabs-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .min-tabs-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+            .min-detail-grid,
+            .hierarchy-split-grid,
+            .jew-detail-grid,
+            .chart-split-grid,
+            .hist-compare-grid,
+            .tl-detail-grid {
+                grid-template-columns: 1fr;
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-metrics-grid,
+            .min-tabs-grid,
+            .jew-tabs-grid {
+                grid-template-columns: 1fr;
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Weimar/Nazi Tricolor & Bauhaus Accent Bar -->
+    <div class="masthead-ribbon" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- ======================================================================
+         1. BROADSHEET MASTHEAD & KEY METRICS STRIP
+         ====================================================================== -->
+    <header class="hero-masthead" id="top">
+        <div class="container">
+            <div class="archival-dateline">
+                <span>ARCHIVAL DOSSIER // 1933–1939 &bull; KEY TOPIC 4.4: THE PERSECUTION OF MINORITIES</span>
+                <span>EDEXCEL GCSE HISTORY PAPER 31 &bull; WEIMAR &amp; NAZI GERMANY, 1918–39</span>
+                <span>HERRENVOLK &bull; UNTERMENSCHEN &bull; NUREMBERG LAWS &bull; KRISTALLNACHT</span>
+            </div>
+
+            <div class="bauhaus-shapes" aria-hidden="true">
+                <span class="sq"></span>
+                <span class="ci"></span>
+                <span class="tr"></span>
+                <span class="kicker">Key Topic 4.4 &bull; Racial Purity, Eugenics &amp; Escalating Persecution</span>
+            </div>
+
+            <h1 class="hero-headline">
+                The Persecution of <span class="hl-crimson">Minorities</span> in Nazi Germany, 1933–1939: <span class="hl-gold">Racial Ideology</span> &amp; Escalating Antisemitism
+            </h1>
+
+            <p class="hero-lead">
+                Central to Nazi ideology was the creation of a pure German "master race" (<em>Herrenvolk</em>) and the removal of groups deemed biologically, socially, or racially inferior (<em>Untermenschen</em>). Between 1933 and 1939, the regime targeted <strong>people with disabilities</strong>, <strong>Roma and Sinti</strong>, <strong>homosexuals</strong>, and <strong>Slavs</strong> through sterilisation, internment, and camp imprisonment—while unleashing a relentless, escalating campaign against <strong>German Jews</strong> from the April 1933 boycott to the 1935 Nuremberg Laws and the November 1938 <em>Kristallnacht</em> pogrom.
+            </p>
+
+            <!-- Specification Boundary Notice -->
+            <div class="spec-boundary-banner" role="note">
+                <span class="grade-badge">Edexcel Paper 31 Scope Note</span>
+                <span>
+                    <strong>1933–1939 Focus:</strong> This dossier covers Nazi racial ideology and persecution up to September 1939. The wartime <strong>Holocaust</strong> (extermination camps and the 'Final Solution' after 1939) falls outside the 1918–1939 GCSE Paper 31 specification content.
+                </span>
+            </div>
+
+            <!-- Headline Key Metrics Strip -->
+            <div class="hero-metrics-grid" aria-label="Headline Persecution of Minorities Metrics">
+                <div class="metric-card">
+                    <div class="metric-tag">14 July 1933 &bull; Eugenics Law</div>
+                    <div class="metric-val">~350,000 Sterilised</div>
+                    <div class="metric-desc">Compulsory sterilisation of people with hereditary disabilities; followed by the 1939 T4 programme.</div>
+                </div>
+                <div class="metric-card blue">
+                    <div class="metric-tag">15 Sept 1935 &bull; Racial Laws</div>
+                    <div class="metric-val">Nuremberg Laws</div>
+                    <div class="metric-desc">Stripped German Jews of citizenship and banned marriage or sexual relations with 'Aryans'.</div>
+                </div>
+                <div class="metric-card gold">
+                    <div class="metric-tag">9–10 Nov 1938 &bull; Pogrom</div>
+                    <div class="metric-val">Kristallnacht</div>
+                    <div class="metric-desc">1,400+ synagogues burned, 7,500+ shops wrecked, ~91–100+ murdered, and 30,000 sent to camps.</div>
+                </div>
+                <div class="metric-card green">
+                    <div class="metric-tag">1933–1939 &bull; Forced Flight</div>
+                    <div class="metric-val">~300,000 Emigrated</div>
+                    <div class="metric-desc">Over half of Germany's ~525,000 Jewish population fled abroad before war broke out in Sept 1939.</div>
+                </div>
+            </div>
+
+            <!-- Quick-Jump Navigation Bar -->
+            <nav class="jump-pills-row" aria-label="Jump to Infographic Sections">
+                <a href="#part-1" class="jump-pill">Part I &bull; Nazi Racial Beliefs &amp; Minority Groups (Disabilities, Roma, Homosexuals, Slavs)</a>
+                <a href="#part-2" class="jump-pill">Part II &bull; Escalating Persecution of Jewish People (1933 Boycott, Nuremberg Laws, Kristallnacht)</a>
+                <a href="#part-3" class="jump-pill">Part III &bull; Grade 8/9 Historiography (Intentionalist vs. Structuralist) &amp; 1933–39 Chronology</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ==================================================================
+             2. PART I: NAZI RACIAL BELIEFS & TREATMENT OF MINORITY GROUPS
+             ================================================================== -->
+        <section id="part-1" class="section-block" aria-labelledby="part1-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part I &bull; Herrenvolk, Untermenschen &amp; Non-Jewish Persecution</span>
+                    </div>
+                    <h2 id="part1-heading" class="section-title">Part I: Nazi Racial Beliefs &amp; Treatment of Minority Groups (1933–1939)</h2>
+                    <p class="section-subtitle">Click each of the five tabs below to explore Nazi racial doctrine and the persecution of people with disabilities, Roma and Sinti, homosexuals, and Slavs—then inspect the interactive racial hierarchy diagram.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- 5-Tab Racial Ideology & Minority Groups Explorer -->
+                <div class="min-tabs-grid" role="tablist" aria-label="Nazi Racial Ideology and Persecuted Minority Groups">
+                    <button class="min-tab-btn active" data-min="0" role="tab" aria-selected="true">
+                        <span class="min-kicker">Core Doctrine</span>
+                        <span class="min-title">Nazi Racial Beliefs &amp; Eugenics</span>
+                    </button>
+                    <button class="min-tab-btn" data-min="1" role="tab" aria-selected="false">
+                        <span class="min-kicker">Group 01 &bull; 1933–39</span>
+                        <span class="min-title">People with Disabilities</span>
+                    </button>
+                    <button class="min-tab-btn" data-min="2" role="tab" aria-selected="false">
+                        <span class="min-kicker">Group 02 &bull; 'Gypsies'</span>
+                        <span class="min-title">Roma &amp; Sinti</span>
+                    </button>
+                    <button class="min-tab-btn" data-min="3" role="tab" aria-selected="false">
+                        <span class="min-kicker">Group 03 &bull; Para. 175</span>
+                        <span class="min-title">Homosexuals</span>
+                    </button>
+                    <button class="min-tab-btn" data-min="4" role="tab" aria-selected="false">
+                        <span class="min-kicker">Group 04 &bull; Eastern</span>
+                        <span class="min-title">Slavs &amp; 'Asocials'</span>
+                    </button>
+                </div>
+
+                <!-- Dynamic Minority Detail Grid -->
+                <div class="min-detail-grid" id="min-detail-panel">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Interactive SVG Nazi Racial Hierarchy & Concentration Camp Badge Model -->
+                <div class="hierarchy-wrapper">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;">
+                        <div>
+                            <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);">
+                                Interactive Ideological Diagram &bull; Volksgemeinschaft vs. Excluded Groups
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;">
+                                Nazi Racial Hierarchy &amp; Concentration Camp Classification Badges
+                            </h3>
+                        </div>
+                        <span class="grade-badge">Click Any Tier to Inspect</span>
+                    </div>
+
+                    <div class="hierarchy-split-grid">
+                        <!-- Left: Interactive SVG Hierarchy -->
+                        <div class="svg-diagram-box">
+                            <div class="chart-header-bar">
+                                <span>Nazi Racial Pyramid &amp; Camp Triangle System (1933–39)</span>
+                                <span style="color:var(--accent-blue);">Interactive SVG</span>
+                            </div>
+
+                            <div class="svg-frame">
+                                <svg viewBox="0 0 500 310" width="100%" height="auto" role="img" aria-label="Diagram of the Nazi racial hierarchy from Aryan Herrenvolk at the top down through Slavs, social outsiders and homosexuals with pink and black triangles, Roma and Sinti, people with disabilities, and Jews at the bottom">
+                                    <rect width="500" height="310" fill="#FAF7F2"/>
+
+                                    <!-- Tier 0: Aryan Herrenvolk -->
+                                    <g class="tier-trigger" data-tr="0" tabindex="0" role="button" aria-label="Tier 1: Aryan Herrenvolk Master Race">
+                                        <rect x="30" y="14" width="440" height="46" rx="5" fill="#2E5A44" stroke="#181715" stroke-width="2"/>
+                                        <text x="46" y="34" font-family="Playfair Display, serif" font-size="11.5" font-weight="900" fill="#FAF7F2">1. 'ARYAN' HERRENVOLK (MASTER RACE)</text>
+                                        <text x="46" y="50" font-family="Inter, sans-serif" font-size="8.2" fill="#E8E0D2">Full citizens of the Volksgemeinschaft; expected to be healthy, loyal &amp; fertile</text>
+                                    </g>
+
+                                    <!-- Tier 1: Slavs -->
+                                    <g class="tier-trigger" data-tr="1" tabindex="0" role="button" aria-label="Tier 2: Slavs as Untermenschen">
+                                        <rect x="30" y="68" width="440" height="46" rx="5" fill="#1D4E6E" stroke="#181715" stroke-width="2"/>
+                                        <text x="46" y="88" font-family="Playfair Display, serif" font-size="11.5" font-weight="900" fill="#FAF7F2">2. SLAVS (POLES, RUSSIANS, CZECHS)</text>
+                                        <text x="46" y="104" font-family="Inter, sans-serif" font-size="8.2" fill="#E8E0D2">Viewed as Untermenschen; targeted for future conquest &amp; forced labour (Lebensraum)</text>
+                                    </g>
+
+                                    <!-- Tier 2: Homosexuals & Asocials -->
+                                    <g class="tier-trigger" data-tr="2" tabindex="0" role="button" aria-label="Tier 3: Homosexuals and Asocial Outsiders">
+                                        <rect x="30" y="122" width="440" height="52" rx="5" fill="#C88A2E" stroke="#181715" stroke-width="2"/>
+                                        <text x="46" y="142" font-family="Playfair Display, serif" font-size="11.5" font-weight="900" fill="#181715">3. HOMOSEXUALS &amp; 'ASOCIAL' OUTSIDERS</text>
+                                        <text x="46" y="158" font-family="Inter, sans-serif" font-size="8.2" fill="#181715">Threat to birth rate &amp; conformity; imprisoned in camps (Pink &amp; Black Triangles)</text>
+                                        <!-- Pink & Black Triangle Icons -->
+                                        <polygon points="415,134 433,134 424,152" fill="#E06D9E" stroke="#181715" stroke-width="1.2"/>
+                                        <polygon points="442,134 460,134 451,152" fill="#181715" stroke="#FAF7F2" stroke-width="1"/>
+                                    </g>
+
+                                    <!-- Tier 3: Roma & Sinti and People with Disabilities -->
+                                    <g class="tier-trigger" data-tr="3" tabindex="0" role="button" aria-label="Tier 4: Roma and Sinti and People with Disabilities">
+                                        <rect x="30" y="182" width="440" height="52" rx="5" fill="#9E2A2B" stroke="#181715" stroke-width="2"/>
+                                        <text x="46" y="202" font-family="Playfair Display, serif" font-size="11.5" font-weight="900" fill="#FAF7F2">4. ROMA &amp; SINTI + PEOPLE WITH DISABILITIES</text>
+                                        <text x="46" y="218" font-family="Inter, sans-serif" font-size="8.2" fill="#FAF7F2">Compulsory sterilisation (1933), internment camps (Marzahn) &amp; 1939 T4 killings</text>
+                                        <!-- Brown Triangle Icon -->
+                                        <polygon points="442,194 460,194 451,212" fill="#6F4E37" stroke="#FAF7F2" stroke-width="1.2"/>
+                                    </g>
+
+                                    <!-- Tier 4: Jews -->
+                                    <g class="tier-trigger" data-tr="4" tabindex="0" role="button" aria-label="Tier 5: Jewish People as Chief Racial Enemy">
+                                        <rect x="30" y="242" width="440" height="54" rx="5" fill="#181715" stroke="#9E2A2B" stroke-width="2.5"/>
+                                        <text x="46" y="262" font-family="Playfair Display, serif" font-size="11.5" font-weight="900" fill="#C88A2E">5. JEWISH PEOPLE ('CHIEF RACIAL ENEMY')</text>
+                                        <text x="46" y="279" font-family="Inter, sans-serif" font-size="8.2" fill="#FAF7F2">Boycott (1933) &rarr; Nuremberg Laws (1935) &rarr; Kristallnacht &amp; economic ruin (1938)</text>
+                                        <!-- Yellow Star Icon -->
+                                        <polygon points="451,252 456,262 466,262 458,268 461,278 451,272 441,278 444,268 436,262 446,262" fill="#E9C46A" stroke="#181715" stroke-width="1"/>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Right: Tier Analytical Readout Box -->
+                        <div class="tier-inspector-card" id="tier-inspector-panel">
+                            <!-- Populated via JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             3. PART II: ESCALATING PERSECUTION OF JEWISH PEOPLE (1933–1939)
+             ================================================================== -->
+        <section id="part-2" class="section-block" aria-labelledby="part2-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="ci"></span>
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="kicker">Part II &bull; Antisemitism &amp; Step-by-Step Escalation</span>
+                    </div>
+                    <h2 id="part2-heading" class="section-title">Part II: The Persecution of Jewish People (1933–1939)</h2>
+                    <p class="section-subtitle">Select each of the four escalation stages below—from the April 1933 shop boycott to the 1935 Nuremberg Laws and November 1938 Kristallnacht—and explore the cumulative escalation chart.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- 4-Stage Escalation Explorer -->
+                <div class="jew-tabs-grid" role="tablist" aria-label="Four Stages of Nazi Persecution of Jewish People 1933 to 1939">
+                    <button class="jew-tab-btn active" data-jew="0" role="tab" aria-selected="true">
+                        <span class="jew-kicker">Stage 01 &bull; April 1933</span>
+                        <span class="jew-title">Shop Boycott &amp; Job Purges</span>
+                    </button>
+                    <button class="jew-tab-btn" data-jew="1" role="tab" aria-selected="false">
+                        <span class="jew-kicker">Stage 02 &bull; 1933–1935</span>
+                        <span class="jew-title">Social Exclusion &amp; Propaganda</span>
+                    </button>
+                    <button class="jew-tab-btn" data-jew="2" role="tab" aria-selected="false">
+                        <span class="jew-kicker">Stage 03 &bull; 15 Sept 1935</span>
+                        <span class="jew-title">The Nuremberg Laws</span>
+                    </button>
+                    <button class="jew-tab-btn" data-jew="3" role="tab" aria-selected="false">
+                        <span class="jew-kicker">Stage 04 &bull; Nov 1938–39</span>
+                        <span class="jew-title">Kristallnacht &amp; Economic Ruin</span>
+                    </button>
+                </div>
+
+                <!-- Dynamic Anti-Jewish Policy Detail Grid -->
+                <div class="jew-detail-grid" id="jew-detail-panel">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Interactive SVG Escalation Chart: Anti-Jewish Decrees & Emigration -->
+                <div class="chart-wrapper">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;">
+                        <div>
+                            <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);">
+                                Interactive Escalation Chart &bull; Legal Radicalisation &amp; Forced Emigration
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;">
+                                Escalating Anti-Jewish Decrees &amp; Jewish Emigration from Germany (1933–1939)
+                            </h3>
+                        </div>
+                        <span class="grade-badge">Click Any Year</span>
+                    </div>
+
+                    <div class="chart-split-grid">
+                        <!-- Left: SVG Chart -->
+                        <div class="svg-diagram-box">
+                            <div class="chart-header-bar">
+                                <span>Cumulative Anti-Jewish Laws vs. Cumulative Emigration (Thousands)</span>
+                                <span style="color:var(--accent-blue);">Interactive SVG</span>
+                            </div>
+
+                            <div class="svg-frame">
+                                <svg viewBox="0 0 520 325" width="100%" height="auto" role="img" aria-label="Chart showing cumulative anti-Jewish decrees rising from 45 in 1933 to 150 in 1935, 310 in 1938, and over 400 in 1939, while cumulative Jewish emigration rose from 37,000 in 1933 to 75,000 in 1935, 170,000 in 1938, and around 300,000 by September 1939">
+                                    <rect width="520" height="325" fill="#FAF7F2"/>
+
+                                    <!-- Gridlines -->
+                                    <line x1="56" y1="48" x2="495" y2="48" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                    <line x1="56" y1="100" x2="495" y2="100" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                    <line x1="56" y1="152" x2="495" y2="152" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                    <line x1="56" y1="204" x2="495" y2="204" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                    <line x1="56" y1="258" x2="495" y2="258" stroke="#181715" stroke-width="2"/>
+                                    <line x1="56" y1="36" x2="56" y2="258" stroke="#181715" stroke-width="2"/>
+
+                                    <!-- Y-Axis Labels -->
+                                    <text x="48" y="52" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">400</text>
+                                    <text x="48" y="104" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">300</text>
+                                    <text x="48" y="156" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">200</text>
+                                    <text x="48" y="208" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">100</text>
+                                    <text x="48" y="261" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">0</text>
+
+                                    <!-- Legend -->
+                                    <rect x="68" y="14" width="11" height="11" rx="2" fill="#9E2A2B"/>
+                                    <text x="84" y="23" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="700" fill="#181715">Cumulative Anti-Jewish Decrees</text>
+
+                                    <rect x="275" y="14" width="11" height="11" rx="2" fill="#1D4E6E"/>
+                                    <text x="291" y="23" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="700" fill="#181715">Jews Emigrated (Thousands)</text>
+
+                                    <!-- End of 1933 -->
+                                    <g class="esc-trigger" data-es="0" tabindex="0" role="button" aria-label="1933: 45 decrees, 37,000 Jews emigrated">
+                                        <rect x="76" y="234" width="24" height="24" rx="2" fill="#9E2A2B"/>
+                                        <rect x="103" y="238" width="24" height="20" rx="2" fill="#1D4E6E"/>
+                                        <text x="88" y="228" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#9E2A2B">45</text>
+                                        <text x="115" y="232" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#1D4E6E">37k</text>
+                                        <text x="101" y="276" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">1933</text>
+                                    </g>
+
+                                    <!-- End of 1935 -->
+                                    <g class="esc-trigger" data-es="1" tabindex="0" role="button" aria-label="1935: 150 decrees, 75,000 Jews emigrated">
+                                        <rect x="182" y="179" width="24" height="79" rx="2" fill="#9E2A2B"/>
+                                        <rect x="209" y="219" width="24" height="39" rx="2" fill="#1D4E6E"/>
+                                        <text x="194" y="173" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#9E2A2B">150</text>
+                                        <text x="221" y="213" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#1D4E6E">75k</text>
+                                        <text x="207" y="276" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">1935</text>
+                                    </g>
+
+                                    <!-- End of 1938 -->
+                                    <g class="esc-trigger" data-es="2" tabindex="0" role="button" aria-label="1938: 310 decrees, 170,000 Jews emigrated">
+                                        <rect x="288" y="95" width="24" height="163" rx="2" fill="#9E2A2B"/>
+                                        <rect x="315" y="169" width="24" height="89" rx="2" fill="#1D4E6E"/>
+                                        <text x="300" y="89" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#9E2A2B">310</text>
+                                        <text x="327" y="163" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#1D4E6E">170k</text>
+                                        <text x="313" y="276" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">1938</text>
+                                    </g>
+
+                                    <!-- Sept 1939 -->
+                                    <g class="esc-trigger" data-es="3" tabindex="0" role="button" aria-label="1939: over 400 decrees, approximately 300,000 Jews emigrated">
+                                        <rect x="394" y="48" width="24" height="210" rx="2" fill="#9E2A2B"/>
+                                        <rect x="421" y="100" width="24" height="158" rx="2" fill="#1D4E6E"/>
+                                        <text x="406" y="42" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#9E2A2B">400+</text>
+                                        <text x="433" y="94" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#1D4E6E">~300k</text>
+                                        <text x="419" y="276" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">1939</text>
+                                    </g>
+
+                                    <text x="260" y="307" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.3" font-weight="700" fill="#57524A">
+                                        SOURCE: REICH LEGAL GAZETTE &amp; EMIGRATION RECORDS (1933–1939) &bull; CLICK BARS
+                                    </text>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Right: Analytical Readout Box -->
+                        <div class="esc-inspector-card" id="esc-inspector-panel">
+                            <!-- Populated via JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             4. PART III: GRADE 8/9 HISTORIOGRAPHY & INTERACTIVE CHRONOLOGY
+             ================================================================== -->
+        <section id="part-3" class="section-block" aria-labelledby="part3-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="tr"></span>
+                        <span class="sq"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part III &bull; Historiographical Debate &amp; 1933–1939 Timeline</span>
+                    </div>
+                    <h2 id="part3-heading" class="section-title">Part III: Grade 8/9 Historiography &amp; Chronology (1933–1939)</h2>
+                    <p class="section-subtitle">Compare the two leading historical explanations for why Nazi persecution escalated between 1933 and 1939, and review the six key milestones below.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- Two Grade 8/9 Historiography Cards -->
+                <div class="hist-compare-grid">
+                    <article class="hist-card">
+                        <span class="grade-badge crimson">Interpretation A &bull; Intentionalist View</span>
+                        <h3>Pre-Planned Ideological Blueprint Driven by Hitler</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Consistent Worldview from <em>Mein Kampf</em> (1925):</strong> Hitler's hatred of Jews, Slavs, and "hereditary inferiors" was fixed long before 1933—treating racial struggle as the core purpose of the Nazi state.</li>
+                            <li><strong>Deliberate Phased Implementation:</strong> Intentionalists argue Hitler paused in 1933–34 and during the 1936 Berlin Olympics only for tactical reasons (to avoid foreign boycotts and economic disruption), resuming full radicalisation once Germany was rearmed by 1938.</li>
+                            <li><strong>Personal Authorisation:</strong> Hitler personally approved the April 1933 boycott, the 1935 Nuremberg Laws, Goebbels' unleashing of <em>Kristallnacht</em> in November 1938, and the 1939 T4 programme.</li>
+                        </ul>
+                    </article>
+
+                    <article class="hist-card structuralist">
+                        <span class="grade-badge">Interpretation B &bull; Structuralist View (Mommsen &amp; Kershaw)</span>
+                        <h3>'Cumulative Radicalisation' &amp; Competition Below Hitler</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Improvisation Rather Than a Fixed Timetable:</strong> Structuralist historians (such as Hans Mommsen and Ian Kershaw) show that the Nazis had no rigid 1933–39 timetable—instead, policies escalated step by step as leaders competed to <em>"work towards the Führer"</em>.</li>
+                            <li><strong>Pressure from Below:</strong> SA street violence in spring 1933 forced the leadership to organise the 1 April boycott; renewed SA/Gauleiter unrest in summer 1935 prompted the hastily drafted Nuremberg Laws; and Goebbels seized on vom Rath's shooting in November 1938 to regain Hitler's favour.</li>
+                            <li><strong>Economic &amp; Foreign-Policy Links:</strong> Göring's Four-Year Plan (1936) and the 1938 <em>Anschluss</em> (bringing 200,000 Austrian Jews into the Reich) accelerated forced emigration and economic expropriation.</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <!-- 6-Node Interactive Timeline -->
+                <div class="timeline-wrapper">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;">
+                        <div>
+                            <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);">
+                                Chronological Synthesis &bull; Edexcel Paper 31 Revision
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;">
+                                Six Key Milestones in the Persecution of Minorities (1933–1939)
+                            </h3>
+                        </div>
+                        <span class="grade-badge">Click Any Milestone</span>
+                    </div>
+
+                    <div class="tl-nodes-grid" role="tablist" aria-label="Persecution of Minorities Milestones 1933 to 1939">
+                        <button class="tl-node-btn active" data-tl="0" role="tab" aria-selected="true">
+                            <span class="tl-yr">April 1933</span>
+                            <span class="tl-lbl">Boycott &amp; Civil Service Law</span>
+                        </button>
+                        <button class="tl-node-btn" data-tl="1" role="tab" aria-selected="false">
+                            <span class="tl-yr">July 1933</span>
+                            <span class="tl-lbl">Compulsory Sterilisation Law</span>
+                        </button>
+                        <button class="tl-node-btn" data-tl="2" role="tab" aria-selected="false">
+                            <span class="tl-yr">Sept 1935</span>
+                            <span class="tl-lbl">The Nuremberg Laws</span>
+                        </button>
+                        <button class="tl-node-btn" data-tl="3" role="tab" aria-selected="false">
+                            <span class="tl-yr">July 1936</span>
+                            <span class="tl-lbl">Berlin-Marzahn Roma Camp</span>
+                        </button>
+                        <button class="tl-node-btn" data-tl="4" role="tab" aria-selected="false">
+                            <span class="tl-yr">Nov 1938</span>
+                            <span class="tl-lbl">Kristallnacht Pogrom</span>
+                        </button>
+                        <button class="tl-node-btn" data-tl="5" role="tab" aria-selected="false">
+                            <span class="tl-yr">Jan–Sep 1939</span>
+                            <span class="tl-lbl">Reich Emigration &amp; T4 Launch</span>
+                        </button>
+                    </div>
+
+                    <div class="tl-detail-grid" id="tl-detail-grid">
+                        <!-- Populated via JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="editorial-footer">
+        <div class="container footer-flex">
+            <div>
+                <div style="font-family:var(--font-serif);font-weight:900;font-size:1.1rem;color:#FAF7F2;">
+                    Key Topic 4.4: The Persecution of Minorities in Nazi Germany, 1933–1939 &bull; Interactive Broadsheet
+                </div>
+                <div style="font-size:0.8rem;color:#B8AFA0;margin-top:0.2rem;">
+                    Aligned with Pearson Edexcel GCSE History Paper 31 (Weimar &amp; Nazi Germany, 1918–39) &bull; Grade 8/9 Analytical Synthesis
+                </div>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.72rem;color:var(--accent-gold);">
+                RACIAL IDEOLOGY &bull; STERILISATION &bull; NUREMBERG LAWS &bull; KRISTALLNACHT
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* ======================================================================
+           1. PART I: 5-TAB RACIAL BELIEFS & MINORITY GROUPS EXPLORER
+           ====================================================================== */
+        const minorityGroups = [
+            {
+                eyebrow: "Core Doctrine • Herrenvolk vs. Untermenschen",
+                title: "Nazi Racial Ideology: Eugenics, Social Darwinism & 'Blood and Soil'",
+                bullets: [
+                    "<strong>Herrenvolk ('Master Race') vs. Untermenschen ('Sub-Humans'):</strong> Hitler believed humanity was divided into a strict racial hierarchy, with tall, fair-haired, blue-eyed 'Aryans' at the pinnacle and Jews, Slavs, Roma and Sinti, and Black Germans branded inferior <em>Untermenschen</em>.",
+                    "<strong>Eugenics &amp; Racial Hygiene (Rassenhygiene):</strong> Influenced by distorted Social Darwinism ('survival of the fittest'), Nazis argued the state had to 'purify' German blood by encouraging 'Aryan' births while preventing 'hereditarily diseased' or 'asocial' people from reproducing.",
+                    "<strong>Building a Pure Volksgemeinschaft:</strong> Anyone who failed to fit Nazi racial, physical, or social ideals—including people with disabilities, homosexuals, and religious non-conformists—was excluded from the 'People's Community'."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Always explain <em>why</em> the Nazis persecuted non-Jewish groups too: they believed any biological, sexual, or social deviation weakened the 'Aryan' race ahead of future war.",
+                quote: "“The state must set race in the centre of all life. It must take care to keep it pure. It must declare the child to be the most precious treasure of the people.”",
+                cite: "— Adolf Hitler, Mein Kampf (1925)"
+            },
+            {
+                eyebrow: "Group 01 • People with Physical & Mental Disabilities",
+                title: "1933 Compulsory Sterilisation Law (~350,000 Victims) & 1939 T4 Programme",
+                bullets: [
+                    "<strong>Law for the Prevention of Hereditarily Diseased Offspring (14 July 1933):</strong> Allowed special 'Hereditary Health Courts' to order compulsory sterilisation for anyone suffering from conditions such as schizophrenia, epilepsy, severe physical deformities, blindness, deafness, or chronic alcoholism—<strong>around 350,000–400,000 Germans were forcibly sterilised by 1939</strong>.",
+                    "<strong>Propaganda Campaign ('Life Unworthy of Life'):</strong> Posters and school maths textbooks portrayed disabled patients in asylums as costly 'ballast' draining resources from healthy 'Aryan' families.",
+                    "<strong>The T4 'Euthanasia' Programme (Autumn 1939):</strong> Backdated to 1 September 1939, Hitler authorised the secret murder of disabled babies and adults by lethal injection and carbon monoxide gas—killing over <strong>70,000 people</strong> before public protests led by Bishop Galen forced a partial halt in 1941."
+                ],
+                stretch: "<strong>Grade 8/9 Connection:</strong> People with disabilities were the very first group subjected to systematic state medical murder in Nazi Germany, pioneered using techniques later expanded during WWII.",
+                quote: "“60,000 Reichsmarks is what this person suffering from a hereditary defect costs the People's Community during his lifetime. Fellow citizen, that is your money too!”",
+                cite: "— Nazi Racial Policy Poster, Neues Volk (1937)"
+            },
+            {
+                eyebrow: "Group 02 • Roma and Sinti ('Gypsies')",
+                title: "Racial Classification, Berlin-Marzahn Camp (1936) & Himmler's 1938 Decree",
+                bullets: [
+                    "<strong>Branded Racial 'Asocials':</strong> Around 26,000–30,000 Roma and Sinti lived in Germany in 1933; Nazis viewed their nomadic traditions and non-'Aryan' origins as a threat to German racial purity and work discipline.",
+                    "<strong>Legal Exclusion (1935–36):</strong> In November 1935, the <strong>Nuremberg Laws were extended to Roma and Sinti</strong>, stripping them of citizenship and banning marriage with 'Aryans'; many were forcibly sterilised.",
+                    "<strong>Berlin-Marzahn Internment Camp (July 1936) &amp; 1938 Decree:</strong> Ahead of the 1936 Berlin Olympics, police rounded up Berlin's Roma and Sinti into a guarded sewage-field camp at Marzahn; in December 1938, SS Chief Heinrich Himmler ordered a comprehensive racial register ('Combating the Gypsy Plague')."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Mention both the 1935 extension of the Nuremberg Laws and the 1936 Marzahn camp to give precise, high-scoring factual detail on Roma and Sinti.",
+                quote: "“Experience gained in combating the Gypsy plague shows that the problem must be tackled from the essence of race itself.”",
+                cite: "— Heinrich Himmler, Decree on 'Combating the Gypsy Plague' (8 December 1938)"
+            },
+            {
+                eyebrow: "Group 03 • Homosexuals (Paragraph 175)",
+                title: "Closing Queer Culture, 1935 Legal Crackdown & Pink Triangle Camps",
+                bullets: [
+                    "<strong>Seen as a Threat to the Birth Rate:</strong> Himmler and Nazi leaders condemned male homosexuality as 'degenerate' because homosexual men did not produce 'Aryan' children for the Reich (lesbians were less frequently prosecuted under criminal law, though still persecuted as 'asocial').",
+                    "<strong>Destroying Weimar Gay Culture &amp; Tightening Paragraph 175 (1935):</strong> In 1933 the Nazis shut down Berlin's gay bars, clubs, and magazines; in 1935 they widened <strong>Paragraph 175</strong> of the criminal code to criminalise even a look or embrace, creating a special Reich Central Office to hunt down suspects.",
+                    "<strong>Mass Arrests &amp; Concentration Camps:</strong> Around 100,000 men were arrested between 1933 and 1945, ~50,000 were convicted, and <strong>5,000–15,000 were sent to concentration camps</strong> wearing the <strong>pink triangle</strong>—suffering brutal treatment and a ~60% death rate."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Highlight how this reversed the relative tolerance of Weimar Berlin—linking Paragraph 175 directly to Nazi pronatalist obsession with raising the birth rate.",
+                quote: "“A people of good race which has too few children has a one-way ticket to the grave; therefore homosexuality must be eradicated.”",
+                cite: "— Heinrich Himmler, Speech to SS Leaders (February 1937)"
+            },
+            {
+                eyebrow: "Group 04 • Slavs & Other 'Asocial' / Non-Conformist Groups",
+                title: "Slavs as Untermenschen for Lebensraum, Jehovah's Witnesses & 'Asocials'",
+                bullets: [
+                    "<strong>Slavs (Poles, Russians, Czechs):</strong> Nazi ideology branded Slavic peoples of Eastern Europe as racially inferior <em>Untermenschen</em> whose lands were destined for German <em>Lebensraum</em> ('living space') and whose populations were to serve as subordinated labour—with anti-Slavic discrimination intensifying after the 1938–39 invasions of Czechoslovakia and Poland.",
+                    "<strong>Jehovah's Witnesses (Purple Triangle):</strong> Because they refused to swear loyalty to Hitler, give the <em>Heil Hitler</em> salute, or serve in the army, Jehovah's Witnesses were banned in 1933 and ~10,000 were imprisoned in concentration camps.",
+                    "<strong>'Asocials' &amp; Habitual Criminals (Black &amp; Green Triangles):</strong> Beggars, vagrants, chronic alcoholics, prostitutes, and 'work-shy' individuals were rounded up in mass police raids (such as the June 1938 'Work-Shy Reich' action) and sent to concentration camps."
+                ],
+                stretch: "<strong>Grade 8/9 Synthesis:</strong> Shows that Nazi persecution targeted both <em>inherited racial identity</em> (Jews, Roma, Slavs) and <em>behavioural/ideological non-conformity</em> (homosexuals, Jehovah's Witnesses, 'asocials').",
+                quote: "“In the East, the Slavs exist only to work for the German master race; higher education for them is superfluous.”",
+                cite: "— Nazi Racial Policy Memorandum on Eastern Peoples (1939)"
+            }
+        ];
+
+        function selectMinorityGroup(idx) {
+            const item = minorityGroups[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.min-tab-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const panel = document.getElementById('min-detail-panel');
+            if (panel) {
+                const bulletsHtml = item.bullets.map(b => `<li>${b}</li>`).join('');
+                panel.innerHTML = `
+                    <div>
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                            ${item.eyebrow}
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;line-height:1.2;margin-bottom:0.6rem;">
+                            ${item.title}
+                        </h3>
+                        <ul class="bullet-list">${bulletsHtml}</ul>
+                    </div>
+                    <div>
+                        <div class="stretch-callout">${item.stretch}</div>
+                        <blockquote class="source-blockquote">
+                            ${item.quote}
+                            <cite>${item.cite}</cite>
+                        </blockquote>
+                    </div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.min-tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => selectMinorityGroup(Number(btn.getAttribute('data-min'))));
+        });
+
+        /* ======================================================================
+           2. PART I: INTERACTIVE SVG RACIAL HIERARCHY TIER INSPECTOR
+           ====================================================================== */
+        const hierarchyTiers = [
+            {
+                badge: "Tier 01 • Top of the Racial Pyramid",
+                title: "'Aryan' Herrenvolk — Privileged Citizens of the Volksgemeinschaft",
+                copy: "Only racially 'pure' and hereditarily healthy Germans belonged to the <em>Volksgemeinschaft</em>. They enjoyed full citizenship under the 1935 Nuremberg Laws, Marriage Loans, Mother's Cross medals, and KdF welfare—provided they obeyed Nazi ideology.",
+                takeaway: "<strong>GCSE Exam Point:</strong> Membership of the 'master race' brought rewards, yet required strict conformity—any 'Aryan' who dissented or had a hereditary illness was swiftly excluded."
+            },
+            {
+                badge: "Tier 02 • Eastern European Populations",
+                title: "Slavs — Branded Untermenschen to Justify Lebensraum Expansion",
+                copy: "Nazi racial theorists taught in schools and <em>Mein Kampf</em> that Poles, Russians, and other Slavic peoples were culturally and biologically inferior <em>Untermenschen</em> whose territory in Eastern Europe should be seized for German settlers.",
+                takeaway: "<strong>GCSE Exam Point:</strong> Link anti-Slav ideology directly to Nazi foreign policy goals of conquering <em>Lebensraum</em> ('living space') in the East."
+            },
+            {
+                badge: "Tier 03 • Pink & Black Camp Triangles",
+                title: "Homosexuals (Pink Triangle) & 'Asocials' (Black Triangle)",
+                copy: "Men convicted under the tightened 1935 <strong>Paragraph 175</strong> wore a <strong>pink triangle</strong> in concentration camps; beggars, vagrants, alcoholics, and 'work-shy' citizens wore a <strong>black triangle</strong>; Jehovah's Witnesses wore a <strong>purple triangle</strong>.",
+                takeaway: "<strong>GCSE Exam Point:</strong> Concentration camps in 1933–39 held tens of thousands of social and moral non-conformists alongside political prisoners."
+            },
+            {
+                badge: "Tier 04 • Brown Camp Triangle & Medical Murder",
+                title: "Roma & Sinti (Brown Triangle) and People with Disabilities",
+                copy: "Roma and Sinti were stripped of citizenship under the 1935 Nuremberg Laws, interned in camps like Berlin-Marzahn (1936), and marked with a <strong>brown triangle</strong>. People with hereditary disabilities faced compulsory sterilisation from July 1933 (~350,000 victims) and secret killing under the 1939 T4 programme.",
+                takeaway: "<strong>GCSE Exam Point:</strong> Both groups suffered direct biological persecution aimed at preventing them from reproducing."
+            },
+            {
+                badge: "Tier 05 • Chief Ideological Enemy",
+                title: "Jewish People — Escalating Legal, Social & Economic Exclusion (1933–39)",
+                copy: "Hitler blamed Jews for Germany's 1918 defeat, the Treaty of Versailles, communism, and the Great Depression. Between 1933 and 1939, over 400 anti-Jewish laws stripped Jews of jobs, citizenship, property, and safety—driving ~300,000 into exile before September 1939.",
+                takeaway: "<strong>GCSE Exam Point:</strong> Trace the clear escalation from economic boycott (1933) to legal stripping of citizenship (1935) to state-orchestrated physical terror (1938)."
+            }
+        ];
+
+        function selectHierarchyTier(idx) {
+            const item = hierarchyTiers[idx];
+            if (!item) return;
+
+            const panel = document.getElementById('tier-inspector-panel');
+            if (panel) {
+                panel.innerHTML = `
+                    <span class="grade-badge" style="margin-bottom:0.45rem;">${item.badge}</span>
+                    <h4 style="font-family:var(--font-serif);font-size:1.22rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                        ${item.title}
+                    </h4>
+                    <p style="font-size:0.89rem;color:var(--ink-charcoal);line-height:1.56;margin-bottom:0.75rem;">
+                        ${item.copy}
+                    </p>
+                    <div class="stretch-callout">${item.takeaway}</div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.tier-trigger').forEach(node => {
+            const idx = Number(node.getAttribute('data-tr'));
+            node.addEventListener('click', () => selectHierarchyTier(idx));
+            node.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    selectHierarchyTier(idx);
+                }
+            });
+        });
+
+        /* ======================================================================
+           3. PART II: 4-STAGE ESCALATING PERSECUTION OF JEWISH PEOPLE
+           ====================================================================== */
+        const jewishStages = [
+            {
+                eyebrow: "Stage 01 • April 1933 — Boycott & Civil Service Purges",
+                title: "1 April 1933 Shop Boycott & Removal of Jews from Public Jobs",
+                bullets: [
+                    "<strong>One-Day National Boycott (1 April 1933):</strong> Organised by Joseph Goebbels and the SA, stormtroopers stood outside Jewish shops, doctors' surgeries, and lawyers' offices painting Stars of David and <em>'Jude'</em> on windows and intimidating customers. It was halted after one day due to public apathy and fear of foreign economic retaliation.",
+                    "<strong>Law for the Restoration of the Professional Civil Service (7 April 1933):</strong> Dismissed Jewish civil servants, judges, university professors, and state school teachers (initially exempting WWI veterans at President Hindenburg's insistence).",
+                    "<strong>Quotas &amp; Professional Bans:</strong> Jewish doctors and lawyers were barred from treating non-Jewish or state-insured patients, and a 1.5% quota capped Jewish students in schools and universities."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Note why the 1933 boycott lasted only one day—Hitler's hold on power was still new, and many ordinary Germans still shopped at Jewish stores.",
+                quote: "“Germans! Defend yourselves! Do not buy from Jews!”",
+                cite: "— SA Boycott Placard Outside Jewish Shops (1 April 1933)"
+            },
+            {
+                eyebrow: "Stage 02 • 1933–1935 — Gradual Social Exclusion & Propaganda",
+                title: "Daily Humiliation, Local Bans & Der Stürmer Antisemitic Propaganda",
+                bullets: [
+                    "<strong>Exclusion from Culture &amp; Farming:</strong> The Reich Chamber of Culture (1933) expelled Jewish writers, musicians, actors, and journalists, while the Reich Entailed Farm Law barred Jews from owning farmland.",
+                    "<strong>Local Town &amp; Municipal Bans:</strong> Local councils banned Jews from public swimming pools, parks, benches, cinemas, and holiday resorts, putting up signs reading <em>'Juden sind hier unerwünscht'</em> ('Jews are not wanted here').",
+                    "<strong>Relentless Antisemitic Propaganda:</strong> Julius Streicher's virulent newspaper <em>Der Stürmer</em>, school textbooks, and exhibitions like <em>The Eternal Jew</em> stereotyped Jews as greedy, untrustworthy enemies of Germany."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Explain how everyday isolation and propaganda conditioned non-Jewish Germans to accept harsher laws by 1935.",
+                quote: "“Just as the poison mushroom is hard to tell from a good mushroom, so is the Jew hard to recognise as a swindler and criminal.”",
+                cite: "— Der Giftpilz ('The Poison Mushroom'), Nazi Children's Book (1938)"
+            },
+            {
+                eyebrow: "Stage 03 • 15 September 1935 — The Nuremberg Laws",
+                title: "Stripping German Citizenship & Banning Marriage Between Jews and 'Aryans'",
+                bullets: [
+                    "<strong>1. The Reich Citizenship Law:</strong> Declared that only people of 'German or kindred blood' could be Reich citizens—reducing German Jews to second-class <strong>'state subjects'</strong> with no right to vote, hold public office, or enjoy full legal protection.",
+                    "<strong>2. The Law for the Protection of German Blood and Honour:</strong> Forbade marriage or extramarital sexual relations ('race defilement' / <em>Rassenschande</em>) between Jews and 'Aryans', and barred Jews from employing 'Aryan' female servants under 45.",
+                    "<strong>Defining 'Who Was a Jew':</strong> Supplementary decrees defined anyone with three or four Jewish grandparents as a full Jew—regardless of whether they practised Judaism or had converted to Christianity."
+                ],
+                stretch: "<strong>Grade 8/9 Turning Point:</strong> The Nuremberg Laws turned racial antisemitism into permanent constitutional law, paving the way for the total exclusion of 1938.",
+                quote: "“A Jew cannot be a citizen of the Reich. He has no right to vote in political affairs and he cannot occupy public office.”",
+                cite: "— Article 4, Reich Citizenship Law (15 September 1935)"
+            },
+            {
+                eyebrow: "Stage 04 • 9–10 November 1938 — Kristallnacht & Economic Ruin",
+                title: "The 'Night of Broken Glass' Pogrom, Mass Arrests & Final Exclusion",
+                bullets: [
+                    "<strong>The Trigger (7 November 1938):</strong> Herschel Grynszpan, a 17-year-old Polish Jew whose parents had been deported from Germany, shot German diplomat Ernst vom Rath in Paris; vom Rath died on 9 November.",
+                    "<strong>State-Orchestrated Violence (9–10 November 1938):</strong> With Hitler's approval, Goebbels and Heydrich ordered SA, SS, and Hitler Youth gangs in plain clothes to launch 'spontaneous' attacks—destroying <strong>over 7,500 Jewish shops</strong>, burning <strong>over 1,400 synagogues</strong>, murdering <strong>~91–100+ Jews</strong> (plus hundreds of suicides), and arresting <strong>30,000 Jewish men</strong> to Dachau, Buchenwald, and Sachsenhausen.",
+                    "<strong>1 Billion RM Fine &amp; Total Economic Exclusion:</strong> Blaming Jews for the destruction, Göring fined the Jewish community <strong>1 billion Reichsmarks</strong>, confiscated insurance payouts, banned all Jewish-owned businesses ('Aryanisation'), and expelled remaining Jewish children from state schools."
+                ],
+                stretch: "<strong>Grade 8/9 Significance:</strong> <em>Kristallnacht</em> marked the decisive shift from legal discrimination to open, nationwide physical terror—triggering a desperate wave of emigration (including the <em>Kindertransport</em>).",
+                quote: "“Synagogues are to be burned down only where there is no danger of fire spreading to surrounding German buildings... As many Jews as possible are to be arrested.”",
+                cite: "— Reinhard Heydrich, Secret Gestapo Teletype Order (10 November 1938, 1:20 a.m.)"
+            }
+        ];
+
+        function selectJewishStage(idx) {
+            const item = jewishStages[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.jew-tab-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const panel = document.getElementById('jew-detail-panel');
+            if (panel) {
+                const bulletsHtml = item.bullets.map(b => `<li>${b}</li>`).join('');
+                panel.innerHTML = `
+                    <div>
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                            ${item.eyebrow}
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;line-height:1.2;margin-bottom:0.6rem;">
+                            ${item.title}
+                        </h3>
+                        <ul class="bullet-list">${bulletsHtml}</ul>
+                    </div>
+                    <div>
+                        <div class="stretch-callout">${item.stretch}</div>
+                        <blockquote class="source-blockquote">
+                            ${item.quote}
+                            <cite>${item.cite}</cite>
+                        </blockquote>
+                    </div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.jew-tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => selectJewishStage(Number(btn.getAttribute('data-jew'))));
+        });
+
+        /* ======================================================================
+           4. PART II: INTERACTIVE SVG ESCALATION CHART INSPECTOR
+           ====================================================================== */
+        const escMilestones = [
+            {
+                badge: "1933 • First Wave of Legal Exclusion",
+                title: "1933: 45 Anti-Jewish Decrees & 37,000 Jews Emigrate",
+                copy: "In 1933, the April shop boycott and Civil Service Law removed Jews from government, law, universities, and journalism—prompting <strong>37,000 Jews</strong> to leave Germany. However, many stayed believing the Nazi regime would not last.",
+                takeaway: "<strong>GCSE Exam Point:</strong> Shows that initial emigration was relatively modest because deeply assimilated German Jews hoped the storm would pass."
+            },
+            {
+                badge: "1935 • Constitutional Stripping of Rights",
+                title: "1935: 150 Cumulative Decrees & 75,000 Emigrated After Nuremberg Laws",
+                copy: "By late 1935, following the <strong>Nuremberg Laws</strong> stripping Jews of citizenship and banning intermarriage, cumulative anti-Jewish decrees reached <strong>150</strong> and total emigration doubled to <strong>75,000</strong>.",
+                takeaway: "<strong>GCSE Exam Point:</strong> After 1935, legal segregation made normal social and professional life almost impossible for German Jews."
+            },
+            {
+                badge: "1938 • Aryanisation & Kristallnacht Terror",
+                title: "1938: 310 Cumulative Decrees & 170,000 Emigrated Amid Pogrom Violence",
+                copy: "In 1938, mandatory registration of Jewish property, 'Aryanisation' of businesses, compulsory middle names ('Israel' and 'Sara'), 'J'-stamped passports, and <strong>Kristallnacht</strong> pushed decrees to <strong>310</strong> and cumulative emigration to <strong>170,000</strong>.",
+                takeaway: "<strong>GCSE Exam Point:</strong> Notice how violent terror in November 1938 accelerated the flight of Jewish families despite strict foreign immigration quotas."
+            },
+            {
+                badge: "September 1939 • Outbreak of War",
+                title: "1939: 400+ Decrees & ~300,000 Jews Emigrated (Over Half of 1933 Population)",
+                copy: "By the outbreak of WWII in September 1939, over <strong>400 anti-Jewish laws</strong> had stripped German Jews of virtually all livelihoods, education, and civil rights—driving <strong>~300,000 of Germany's 525,000 Jews</strong> into exile abroad.",
+                takeaway: "<strong>Grade 8/9 Synthesis:</strong> Around 215,000 mostly elderly or impoverished Jews remained trapped in Germany when war closed borders in September 1939."
+            }
+        ];
+
+        function selectEscMilestone(idx) {
+            const item = escMilestones[idx];
+            if (!item) return;
+
+            const panel = document.getElementById('esc-inspector-panel');
+            if (panel) {
+                panel.innerHTML = `
+                    <span class="grade-badge" style="margin-bottom:0.45rem;">${item.badge}</span>
+                    <h4 style="font-family:var(--font-serif);font-size:1.22rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                        ${item.title}
+                    </h4>
+                    <p style="font-size:0.89rem;color:var(--ink-charcoal);line-height:1.56;margin-bottom:0.75rem;">
+                        ${item.copy}
+                    </p>
+                    <div class="stretch-callout">${item.takeaway}</div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.esc-trigger').forEach(node => {
+            const idx = Number(node.getAttribute('data-es'));
+            node.addEventListener('click', () => selectEscMilestone(idx));
+            node.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    selectEscMilestone(idx);
+                }
+            });
+        });
+
+        /* ======================================================================
+           5. PART III: INTERACTIVE 1933–1939 CHRONOLOGY & EXAM APPLICATION
+           ====================================================================== */
+        const topic44Timeline = [
+            {
+                badge: "1 & 7 April 1933 • First Anti-Jewish Measures",
+                title: "April 1933: One-Day Shop Boycott & Civil Service Purges",
+                copy: "SA stormtroopers picket Jewish shops on 1 April 1933, and the Civil Service Law (7 April) dismisses Jewish officials, judges, doctors, and teachers from state roles.",
+                exam: "Use April 1933 as the opening benchmark showing how economic and professional exclusion began within weeks of Hitler taking power."
+            },
+            {
+                badge: "14 July 1933 • Eugenics & Disability Persecution",
+                title: "July 1933: Law for the Prevention of Hereditarily Diseased Offspring",
+                copy: "Introduces compulsory sterilisation for people with hereditary physical or mental illnesses—leading to ~350,000 forced sterilisations by 1939.",
+                exam: "Essential non-Jewish evidence showing how Nazi eugenics targeted 'Aryan' citizens deemed biologically unfit."
+            },
+            {
+                badge: "15 September 1935 • Legal Segregation",
+                title: "Sept 1935: The Nuremberg Laws (Extended to Roma & Sinti in Nov 1935)",
+                copy: "Strips German Jews (and subsequently Roma and Sinti) of Reich citizenship and outlaws marriage or sexual relations with 'Aryans'.",
+                exam: "Key turning point: institutionalised racial hierarchy in German law and stripped minorities of voting and civil rights."
+            },
+            {
+                badge: "July 1936 • Olympic Window-Dressing & Internment",
+                title: "July 1936: Berlin-Marzahn Roma Internment Camp Ahead of Olympics",
+                copy: "While anti-Jewish signs are temporarily removed to impress foreign visitors at the Berlin Olympics, police round up Berlin's Roma and Sinti into a guarded internment camp at Marzahn.",
+                exam: "Reveals Nazi hypocrisy—hiding antisemitism for international propaganda while intensifying the persecution of Roma and Sinti."
+            },
+            {
+                badge: "9–10 November 1938 • Nationwide Pogrom",
+                title: "Nov 1938: Kristallnacht ('Night of Broken Glass') & 1 Billion RM Fine",
+                copy: "Following vom Rath's assassination, SA/SS mobs destroy 7,500+ Jewish shops and 1,400+ synagogues, murder ~91–100+ Jews, and send 30,000 men to concentration camps—followed by a 1 billion RM fine and school/business bans.",
+                exam: "Crucial watershed marking the escalation from legal discrimination to state-directed physical terror and total economic destruction."
+            },
+            {
+                badge: "Jan–Sept 1939 • Forced Emigration & T4 Launch",
+                title: "1939: Reich Office for Jewish Emigration & T4 'Euthanasia' Programme",
+                copy: "Reinhard Heydrich's Central Office accelerates forced emigration (~300,000 Jews out of Germany by Sept 1939), while Hitler authorises the secret T4 murder of disabled adults and children in autumn 1939.",
+                exam: "Best conclusion for any Paper 31 essay: by September 1939, Nazi racial policy had escalated from propaganda and legal exclusion to systematic terror, forced exile, and medical killing."
+            }
+        ];
+
+        function renderTopic44Timeline(idx) {
+            const item = topic44Timeline[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.tl-node-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const grid = document.getElementById('tl-detail-grid');
+            if (grid) {
+                grid.innerHTML = `
+                    <div>
+                        <span class="grade-badge" style="margin-bottom:0.45rem;">${item.badge}</span>
+                        <h3 style="font-family:var(--font-serif);font-size:1.36rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                            ${item.title}
+                        </h3>
+                        <p style="font-size:0.92rem;color:var(--ink-charcoal);line-height:1.58;">
+                            ${item.copy}
+                        </p>
+                    </div>
+                    <aside class="gcse-exam-box">
+                        <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-green);margin-bottom:0.35rem;">
+                            Edexcel Paper 31 &bull; Grade 8/9 Exam Application
+                        </div>
+                        <p style="font-size:0.88rem;color:var(--ink-charcoal);line-height:1.52;">
+                            ${item.exam}
+                        </p>
+                    </aside>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.tl-node-btn').forEach(btn => {
+            btn.addEventListener('click', () => renderTopic44Timeline(Number(btn.getAttribute('data-tl'))));
+        });
+
+        /* ======================================================================
+           6. GOOGLE SITES IFRAME HEIGHT SAFEGUARD (ResizeObserver + postMessage)
+           ====================================================================== */
+        function notifyIframeHeight() {
+            try {
+                if (window.parent && window.parent !== window) {
+                    const height = Math.ceil(document.documentElement.scrollHeight);
+                    window.parent.postMessage({ type: 'setHeight', height: height }, '*');
+                }
+            } catch (e) {
+                // Silently ignore cross-origin parent restrictions
+            }
+        }
+
+        if (typeof ResizeObserver !== 'undefined') {
+            const observer = new ResizeObserver(() => notifyIframeHeight());
+            if (document.body) {
+                observer.observe(document.body);
+            }
+        }
+        window.addEventListener('load', notifyIframeHeight);
+
+        // Initialize Default Interactive States
+        selectMinorityGroup(0);
+        selectHierarchyTier(0);
+        selectJewishStage(0);
+        selectEscMilestone(0);
+        renderTopic44Timeline(0);
+    </script>
+</body>
+</html>

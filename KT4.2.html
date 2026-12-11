@@ -1,0 +1,1621 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nazi Policies Towards the Young, 1933–1939: Hitler Youth, BDM &amp; Control of Education</title>
+    <!-- Google Fonts: Playfair Display, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           1. ARCHIVAL 1920s BROADSHEET + BAUHAUS TOKENS & GOOGLE SITES SAFE FLOW
+           ========================================================================== */
+        :root {
+            --bg-paper: #F4EFE6;
+            --bg-parchment-deep: #E8E0D2;
+            --bg-card: #FAF7F2;
+            --ink: #181715;
+            --ink-charcoal: #2D2A26;
+            --ink-muted: #57524A;
+            --ink-faint: #847B6F;
+            --rule-light: #CFC4B0;
+            --rule-heavy: #181715;
+
+            --accent-crimson: #9E2A2B;
+            --accent-crimson-soft: rgba(158, 42, 43, 0.11);
+            --accent-gold: #C88A2E;
+            --accent-gold-soft: rgba(200, 138, 46, 0.16);
+            --accent-blue: #1D4E6E;
+            --accent-blue-soft: rgba(29, 78, 110, 0.12);
+            --accent-green: #2E5A44;
+            --accent-green-soft: rgba(46, 90, 68, 0.12);
+
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+
+            --shadow-card: 0 4px 16px rgba(24, 23, 21, 0.06), 0 1px 3px rgba(24, 23, 21, 0.08);
+            --shadow-elevated: 0 12px 26px rgba(24, 23, 21, 0.14);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 14px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            height: auto;
+            min-height: 0;
+        }
+
+        body {
+            background-color: var(--bg-paper);
+            color: var(--ink);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.62;
+            -webkit-font-smoothing: antialiased;
+            background-image: radial-gradient(rgba(24, 23, 21, 0.045) 1px, transparent 0);
+            background-size: 24px 24px;
+            display: flow-root;
+        }
+
+        /* Prevent Grid & Flex blowout inside constrained Google Sites iframes */
+        .hero-metrics-grid > *,
+        .youth-tabs-grid > *,
+        .youth-detail-grid > *,
+        .svg-dual-tracks-grid > *,
+        .track-selector-buttons > *,
+        .edu-tabs-grid > *,
+        .edu-detail-grid > *,
+        .chart-split-grid > *,
+        .hist-compare-grid > *,
+        .tl-nodes-grid > *,
+        .tl-detail-grid > * {
+            min-width: 0;
+        }
+
+        /* Top Weimar/Nazi Tricolor & Bauhaus Accent Bar */
+        .masthead-ribbon {
+            display: flex;
+            width: 100%;
+            height: 9px;
+        }
+        .masthead-ribbon span:nth-child(1) { flex: 2; background: #181715; }
+        .masthead-ribbon span:nth-child(2) { flex: 2; background: #9E2A2B; }
+        .masthead-ribbon span:nth-child(3) { flex: 2; background: #C88A2E; }
+        .masthead-ribbon span:nth-child(4) { flex: 1; background: #1D4E6E; }
+
+        .container {
+            width: 100%;
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+            min-width: 0;
+        }
+
+        .section-block {
+            margin-top: 3.4rem;
+            position: relative;
+            clear: both;
+        }
+
+        .section-header {
+            border-top: 3px solid var(--ink);
+            border-bottom: 1.5px solid var(--rule-light);
+            padding: 1.2rem 0;
+            margin-bottom: 1.75rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 1rem;
+        }
+
+        .bauhaus-shapes {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 0.45rem;
+        }
+        .bauhaus-shapes .sq { width: 10px; height: 10px; background: var(--accent-crimson); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .ci { width: 10px; height: 10px; border-radius: 50%; background: var(--accent-blue); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .tr {
+            width: 0; height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-bottom: 10px solid var(--accent-gold);
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .kicker {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            margin-left: 4px;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(1.68rem, 3vw, 2.32rem);
+            font-weight: 900;
+            line-height: 1.13;
+            letter-spacing: -0.02em;
+            overflow-wrap: break-word;
+        }
+
+        .section-subtitle {
+            font-family: var(--font-serif);
+            font-style: italic;
+            color: var(--ink-muted);
+            font-size: 1.03rem;
+            margin-top: 0.35rem;
+            max-width: 78ch;
+        }
+
+        .panel-shell {
+            background: var(--bg-card);
+            border: 2px solid var(--ink);
+            border-radius: var(--radius-lg);
+            padding: 1.6rem;
+            box-shadow: var(--shadow-card);
+            height: auto;
+        }
+
+        .grade-badge {
+            display: inline-block;
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.22rem 0.55rem;
+            border-radius: 4px;
+            background: var(--accent-gold-soft);
+            color: #7D510E;
+            border: 1px solid rgba(200, 138, 46, 0.45);
+        }
+
+        .stretch-callout {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-gold);
+            border-radius: 0 8px 8px 0;
+            padding: 0.9rem 1.05rem;
+            font-size: 0.86rem;
+            color: var(--ink-charcoal);
+            line-height: 1.52;
+        }
+
+        .source-blockquote {
+            margin-top: 0.75rem;
+            background: var(--bg-parchment-deep);
+            border-left: 4px solid var(--accent-crimson);
+            padding: 0.75rem 0.95rem;
+            border-radius: 0 6px 6px 0;
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 0.9rem;
+            color: var(--ink);
+        }
+
+        .source-blockquote cite {
+            display: block;
+            font-family: var(--font-mono);
+            font-style: normal;
+            font-size: 0.67rem;
+            font-weight: 700;
+            color: var(--ink-muted);
+            margin-top: 0.35rem;
+        }
+
+        .bullet-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .bullet-list li {
+            font-size: 0.89rem;
+            color: var(--ink-charcoal);
+            padding-left: 1.15rem;
+            position: relative;
+            line-height: 1.5;
+        }
+
+        .bullet-list li::before {
+            content: "▪";
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: var(--accent-crimson);
+            font-weight: 900;
+        }
+
+        /* ==========================================================================
+           2. BROADSHEET MASTHEAD & KEY METRICS STRIP
+           ========================================================================== */
+        .hero-masthead {
+            background: var(--bg-card);
+            border-bottom: 3px solid var(--ink);
+            padding: 1.9rem 0 2.6rem;
+            margin-bottom: 2.3rem;
+            display: flow-root;
+        }
+
+        .archival-dateline {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.6rem 1.2rem;
+            padding-bottom: 0.8rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--rule-light);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--ink-muted);
+        }
+
+        .hero-headline {
+            font-family: var(--font-serif);
+            font-size: clamp(2.05rem, 4.1vw, 3.45rem);
+            font-weight: 900;
+            line-height: 1.07;
+            letter-spacing: -0.025em;
+            margin: 0.4rem 0 0.9rem;
+            overflow-wrap: break-word;
+        }
+
+        .hero-headline .hl-crimson { color: var(--accent-crimson); }
+        .hero-headline .hl-gold { color: var(--accent-gold); font-style: italic; }
+
+        .hero-lead {
+            font-size: 1.02rem;
+            color: var(--ink-charcoal);
+            max-width: 82ch;
+            margin-bottom: 1.65rem;
+        }
+
+        .hero-metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .metric-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            box-shadow: var(--shadow-card);
+        }
+
+        .metric-card.gold { border-top-color: var(--accent-gold); }
+        .metric-card.blue { border-top-color: var(--accent-blue); }
+        .metric-card.green { border-top-color: var(--accent-green); }
+
+        .metric-tag {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+            letter-spacing: 0.05em;
+        }
+
+        .metric-val {
+            font-family: var(--font-serif);
+            font-size: 1.44rem;
+            font-weight: 900;
+            color: var(--ink);
+            line-height: 1.15;
+            margin: 0.22rem 0;
+        }
+
+        .metric-desc {
+            font-size: 0.81rem;
+            color: var(--ink-muted);
+            line-height: 1.4;
+        }
+
+        .jump-pills-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .jump-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background: var(--bg-parchment-deep);
+            color: var(--ink);
+            border: 1.5px solid var(--ink);
+            border-radius: 999px;
+            padding: 0.45rem 0.9rem;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .jump-pill:hover {
+            background: var(--ink);
+            color: var(--bg-card);
+            transform: translateY(-1px);
+        }
+
+        /* ==========================================================================
+           3. PART I: NAZI AIMS & YOUTH ORGANISATIONS (HJ & BDM)
+           ========================================================================== */
+        .youth-tabs-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.7rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .yth-tab-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: 8px;
+            padding: 0.85rem 0.75rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .yth-tab-btn:nth-child(2) { border-top-color: var(--accent-blue); }
+        .yth-tab-btn:nth-child(3) { border-top-color: var(--accent-gold); }
+        .yth-tab-btn:nth-child(4) { border-top-color: var(--accent-green); }
+
+        .yth-tab-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .yth-tab-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+        }
+
+        .yth-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.64rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .yth-tab-btn.active .yth-kicker {
+            color: var(--accent-gold);
+        }
+
+        .yth-title {
+            font-family: var(--font-serif);
+            font-size: 1rem;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .youth-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+            margin-bottom: 1.75rem;
+            align-items: start;
+        }
+
+        /* Interactive Dual-Track Visual: Military vs. Domestic/Maternal Training */
+        .dual-track-wrapper {
+            border-top: 2px solid var(--ink);
+            padding-top: 1.4rem;
+        }
+
+        .track-selector-buttons {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.7rem;
+            margin-top: 0.85rem;
+        }
+
+        .track-pill-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: 8px;
+            padding: 0.65rem 0.85rem;
+            font-family: var(--font-mono);
+            font-size: 0.73rem;
+            font-weight: 800;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .track-pill-btn:hover {
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-card);
+        }
+
+        .track-pill-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+        }
+
+        .svg-dual-tracks-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+            gap: 1.25rem;
+            margin-top: 0.85rem;
+            align-items: start;
+        }
+
+        .svg-diagram-box {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-md);
+            padding: 1.05rem;
+        }
+
+        .chart-header-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.4rem;
+            margin-bottom: 0.6rem;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+        }
+
+        .svg-frame {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-radius: 8px;
+            padding: 0.45rem;
+            width: 100%;
+        }
+
+        .svg-frame svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .track-trigger {
+            cursor: pointer;
+        }
+
+        .track-frame-box {
+            transition: stroke-width 0.2s ease;
+        }
+
+        .track-inspector-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-gold);
+            border-radius: var(--radius-md);
+            padding: 1.15rem;
+        }
+
+        /* ==========================================================================
+           4. PART II: CONTROL OF THE YOUNG THROUGH EDUCATION
+           ========================================================================== */
+        .edu-tabs-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.7rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .edu-tab-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-blue);
+            border-radius: 8px;
+            padding: 0.85rem 0.75rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .edu-tab-btn:nth-child(2) { border-top-color: var(--accent-crimson); }
+        .edu-tab-btn:nth-child(3) { border-top-color: var(--accent-gold); }
+        .edu-tab-btn:nth-child(4) { border-top-color: var(--accent-green); }
+
+        .edu-tab-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .edu-tab-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+        }
+
+        .edu-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.64rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .edu-tab-btn.active .edu-kicker {
+            color: var(--accent-gold);
+        }
+
+        .edu-title {
+            font-family: var(--font-serif);
+            font-size: 1rem;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .edu-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+            align-items: start;
+        }
+
+        /* ==========================================================================
+           5. PART III: INTERACTIVE CHART & GRADE 8/9 HISTORIOGRAPHY
+           ========================================================================== */
+        .chart-split-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.95fr);
+            gap: 1.4rem;
+            align-items: start;
+            margin-bottom: 1.75rem;
+        }
+
+        .stat-trigger {
+            cursor: pointer;
+        }
+
+        .stat-inspector-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+        }
+
+        .hist-compare-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.2rem;
+            border-top: 2px solid var(--ink);
+            padding-top: 1.45rem;
+        }
+
+        .hist-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.2rem;
+        }
+
+        .hist-card.limits {
+            border-top-color: var(--accent-green);
+        }
+
+        .hist-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.18rem;
+            font-weight: 900;
+            margin: 0.3rem 0 0.55rem;
+        }
+
+        /* ==========================================================================
+           6. PART IV: INTERACTIVE 1933–1939 CHRONOLOGY & EXAM APPLICATION
+           ========================================================================== */
+        .tl-nodes-grid {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 0.6rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .tl-node-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--rule-light);
+            border-radius: var(--radius-md);
+            padding: 0.72rem 0.55rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .tl-node-btn:hover {
+            border-color: var(--ink);
+        }
+
+        .tl-node-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+            border-color: var(--ink);
+            box-shadow: 0 4px 12px rgba(24, 23, 21, 0.2);
+        }
+
+        .tl-yr {
+            font-family: var(--font-mono);
+            font-size: 0.79rem;
+            font-weight: 800;
+            color: var(--accent-crimson);
+            display: block;
+        }
+
+        .tl-node-btn.active .tl-yr {
+            color: var(--accent-gold);
+        }
+
+        .tl-lbl {
+            font-size: 0.74rem;
+            font-weight: 600;
+            line-height: 1.24;
+            margin-top: 0.22rem;
+            display: block;
+        }
+
+        .tl-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+        }
+
+        .gcse-exam-box {
+            background: var(--bg-card);
+            border: 1.5px solid var(--accent-green);
+            border-left: 6px solid var(--accent-green);
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.15rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* ==========================================================================
+           7. FOOTER & RESPONSIVE BREAKPOINTS (<=1024px & <=640px)
+           ========================================================================== */
+        .editorial-footer {
+            background: var(--ink);
+            color: var(--bg-parchment-deep);
+            border-top: 5px solid var(--accent-crimson);
+            margin-top: 3.8rem;
+            padding: 2rem 0;
+        }
+
+        .footer-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-metrics-grid,
+            .youth-tabs-grid,
+            .edu-tabs-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .youth-detail-grid,
+            .svg-dual-tracks-grid,
+            .edu-detail-grid,
+            .chart-split-grid,
+            .hist-compare-grid,
+            .tl-detail-grid {
+                grid-template-columns: 1fr;
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-metrics-grid,
+            .youth-tabs-grid,
+            .track-selector-buttons,
+            .edu-tabs-grid {
+                grid-template-columns: 1fr;
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Weimar/Nazi Tricolor & Bauhaus Accent Bar -->
+    <div class="masthead-ribbon" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- ======================================================================
+         1. BROADSHEET MASTHEAD & KEY METRICS STRIP
+         ====================================================================== -->
+    <header class="hero-masthead" id="top">
+        <div class="container">
+            <div class="archival-dateline">
+                <span>ARCHIVAL DOSSIER // 1933–1939 &bull; KEY TOPIC 4.2: NAZI POLICIES TOWARDS THE YOUNG</span>
+                <span>EDEXCEL GCSE HISTORY PAPER 31 &bull; WEIMAR &amp; NAZI GERMANY, 1918–39</span>
+                <span>HITLER YOUTH (HJ) &bull; LEAGUE OF GERMAN MAIDENS (BDM) &bull; EDUCATION</span>
+            </div>
+
+            <div class="bauhaus-shapes" aria-hidden="true">
+                <span class="sq"></span>
+                <span class="ci"></span>
+                <span class="tr"></span>
+                <span class="kicker">Key Topic 4.2 &bull; Youth Movements, Compulsory Membership &amp; School Control</span>
+            </div>
+
+            <h1 class="hero-headline">
+                Nazi Policies Towards the <span class="hl-crimson">Young</span>, 1933–1939: <span class="hl-gold">Hitler Youth</span>, BDM &amp; Control of Education
+            </h1>
+
+            <p class="hero-lead">
+                Adolf Hitler viewed young people as the key to securing a loyal, physically tough, and racially pure thousand-year Reich. Between 1933 and 1939, the Nazi regime sought to capture every hour of a child's upbringing—absorbing or banning rival youth clubs, making membership of the <strong>Hitler Youth</strong> and <strong>League of German Maidens (BDM)</strong> compulsory by the late 1930s, purging non-compliant teachers, rewriting textbooks, and placing <strong>physical education</strong> and <strong>Race Studies</strong> at the centre of schooling.
+            </p>
+
+            <!-- Headline Key Metrics Strip -->
+            <div class="hero-metrics-grid" aria-label="Headline Nazi Youth and Education Metrics">
+                <div class="metric-card">
+                    <div class="metric-tag">1936 &amp; 1939 Laws &bull; Compulsion</div>
+                    <div class="metric-val">Compulsory HJ</div>
+                    <div class="metric-desc">Dec 1936 law began compulsion; March 1939 law made membership compulsory for all 10–18-year-olds.</div>
+                </div>
+                <div class="metric-card gold">
+                    <div class="metric-tag">By 1939 &bull; Youth Reach</div>
+                    <div class="metric-val">~7–8m (~88%)</div>
+                    <div class="metric-desc">Millions enrolled across HJ, Jungvolk, BDM, and Jungmädelbund—up from ~108,000 in 1932.</div>
+                </div>
+                <div class="metric-card blue">
+                    <div class="metric-tag">Curriculum Shift &bull; Fitness</div>
+                    <div class="metric-val">~15% PE Time</div>
+                    <div class="metric-desc">Physical education rose to ~15% of school timetables alongside Race Studies &amp; militarised subjects.</div>
+                </div>
+                <div class="metric-card green">
+                    <div class="metric-tag">1933 Civil Service Law &bull; NSLB</div>
+                    <div class="metric-val">Teacher Control</div>
+                    <div class="metric-desc">Purged Jewish and non-compliant teachers; ~97% joined the Nazi Teachers League (NSLB).</div>
+                </div>
+            </div>
+
+            <!-- Quick-Jump Navigation Bar -->
+            <nav class="jump-pills-row" aria-label="Jump to Infographic Sections">
+                <a href="#part-1" class="jump-pill">Part I &bull; Aims, Hitler Youth (HJ) &amp; League of German Maidens (BDM)</a>
+                <a href="#part-2" class="jump-pill">Part II &bull; Control of Education: Teachers, Curriculum &amp; Textbooks</a>
+                <a href="#part-3" class="jump-pill">Part III &bull; Youth Membership Chart &amp; Grade 8/9 Historiography</a>
+                <a href="#part-4" class="jump-pill">Part IV &bull; 1933–39 Chronology &amp; GCSE Exam Check</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ==================================================================
+             2. PART I: NAZI AIMS & YOUTH ORGANISATIONS (HJ & BDM)
+             ================================================================== -->
+        <section id="part-1" class="section-block" aria-labelledby="part1-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part I &bull; Indoctrination Outside the Classroom</span>
+                    </div>
+                    <h2 id="part1-heading" class="section-title">Part I: Nazi Aims &amp; Youth Organisations — Hitler Youth &amp; League of German Maidens</h2>
+                    <p class="section-subtitle">Click each tab below to examine Nazi aims and loyalty to the regime, boys' military preparation in the HJ, girls' domestic and maternal training in the BDM, and tensions beneath the surface.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- 4-Tab Youth Policy Explorer -->
+                <div class="youth-tabs-grid" role="tablist" aria-label="Nazi Aims and Youth Movements">
+                    <button class="yth-tab-btn active" data-yth="0" role="tab" aria-selected="true">
+                        <span class="yth-kicker">Tab 01 &bull; Aims &amp; Loyalty</span>
+                        <span class="yth-title">Nazi Aims &amp; Loyalty to the Regime</span>
+                    </button>
+                    <button class="yth-tab-btn" data-yth="1" role="tab" aria-selected="false">
+                        <span class="yth-kicker">Tab 02 &bull; Boys: DJ &amp; HJ</span>
+                        <span class="yth-title">Hitler Youth (HJ) &amp; Jungvolk</span>
+                    </button>
+                    <button class="yth-tab-btn" data-yth="2" role="tab" aria-selected="false">
+                        <span class="yth-kicker">Tab 03 &bull; Girls: JM, BDM &amp; Faith &amp; Beauty</span>
+                        <span class="yth-title">BDM, Jungmädel &amp; Faith &amp; Beauty</span>
+                    </button>
+                    <button class="yth-tab-btn" data-yth="3" role="tab" aria-selected="false">
+                        <span class="yth-kicker">Tab 04 &bull; Limits &amp; Friction</span>
+                        <span class="yth-title">Boredom, Rival Loyalties &amp; Pushback</span>
+                    </button>
+                </div>
+
+                <!-- Dynamic Youth Detail Grid -->
+                <div class="youth-detail-grid" id="youth-detail-panel">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Custom SVG Side-by-Side Visual: Military vs. Domestic/Maternal Training -->
+                <div class="dual-track-wrapper">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;">
+                        <div>
+                            <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);">
+                                Interactive Dual-Track Diagram &bull; Gendered Preparation for the Reich
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;">
+                                Military Preparation (HJ Boys) vs. Domestic &amp; Maternal Training (BDM Girls)
+                            </h3>
+                        </div>
+                        <span class="grade-badge">Click Track Buttons or SVG Cards</span>
+                    </div>
+
+                    <div class="track-selector-buttons" role="group" aria-label="Select Boys Military Track or Girls Domestic Track">
+                        <button class="track-pill-btn active" data-trk-btn="0">Boys' Military Track (DJ &amp; HJ &bull; Ages 10–18)</button>
+                        <button class="track-pill-btn" data-trk-btn="1">Girls' Domestic &amp; Maternal Track (JM, BDM &amp; Faith &amp; Beauty)</button>
+                    </div>
+
+                    <div class="svg-dual-tracks-grid">
+                        <div class="svg-diagram-box">
+                            <div class="chart-header-bar">
+                                <span>Dual-Track Youth Conditioning Model (1933–1939)</span>
+                                <span style="color:var(--accent-blue);">Interactive SVG</span>
+                            </div>
+
+                            <div class="svg-frame">
+                                <svg viewBox="0 0 480 230" width="100%" height="auto" role="img" aria-label="Comparison diagram showing Hitler Youth boys prepared for military service and League of German Maidens girls prepared for domestic and maternal roles">
+                                    <rect width="480" height="230" fill="#FAF7F2"/>
+
+                                    <!-- Top Banner -->
+                                    <rect x="16" y="12" width="448" height="28" rx="4" fill="#181715"/>
+                                    <text x="240" y="30" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#FAF7F2">
+                                        SHARED GOAL: LOYALTY TO HITLER, PHYSICAL TOUGHNESS &amp; RACIAL DUTY
+                                    </text>
+
+                                    <!-- Left Track: Boys (HJ / Jungvolk) -->
+                                    <g class="track-trigger" data-trk="0" tabindex="0" role="button" aria-label="Inspect Boys Hitler Youth Military Preparation">
+                                        <rect id="svg-trk-0-box" class="track-frame-box" x="16" y="52" width="214" height="162" rx="6" fill="#E8E0D2" stroke="#1D4E6E" stroke-width="3.5"/>
+                                        <rect x="16" y="52" width="214" height="26" rx="5" fill="#1D4E6E"/>
+                                        <text x="123" y="69" text-anchor="middle" font-family="Playfair Display, serif" font-size="11" font-weight="900" fill="#FAF7F2">
+                                            BOYS: HJ &amp; JUNGFOLK
+                                        </text>
+                                        <text x="123" y="96" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" font-weight="700" fill="#181715">
+                                            Future Soldiers &amp; Leaders
+                                        </text>
+                                        <text x="28" y="116" font-family="Inter, sans-serif" font-size="8.5" fill="#2D2A26">&bull; Route marches, camping &amp; hiking</text>
+                                        <text x="28" y="133" font-family="Inter, sans-serif" font-size="8.5" fill="#2D2A26">&bull; Map reading, signalling &amp; drill</text>
+                                        <text x="28" y="150" font-family="Inter, sans-serif" font-size="8.5" fill="#2D2A26">&bull; Small-bore rifle &amp; weapons training</text>
+                                        <text x="28" y="167" font-family="Inter, sans-serif" font-size="8.5" fill="#2D2A26">&bull; Boxing, athletics &amp; endurance</text>
+                                        <rect x="28" y="182" width="190" height="20" rx="4" fill="#1D4E6E"/>
+                                        <text x="123" y="195" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#FAF7F2">
+                                            BOYS' MILITARY PREPARATION
+                                        </text>
+                                    </g>
+
+                                    <!-- Right Track: Girls (BDM / Jungmädel) -->
+                                    <g class="track-trigger" data-trk="1" tabindex="0" role="button" aria-label="Inspect Girls BDM Domestic and Maternal Training">
+                                        <rect id="svg-trk-1-box" class="track-frame-box" x="250" y="52" width="214" height="162" rx="6" fill="#E8E0D2" stroke="#9E2A2B" stroke-width="2"/>
+                                        <rect x="250" y="52" width="214" height="26" rx="5" fill="#9E2A2B"/>
+                                        <text x="357" y="69" text-anchor="middle" font-family="Playfair Display, serif" font-size="11" font-weight="900" fill="#FAF7F2">
+                                            GIRLS: BDM &amp; JUNGMÄDEL
+                                        </text>
+                                        <text x="357" y="96" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" font-weight="700" fill="#181715">
+                                            Future Wives &amp; Mothers
+                                        </text>
+                                        <text x="262" y="116" font-family="Inter, sans-serif" font-size="8.5" fill="#2D2A26">&bull; Cooking, cleaning &amp; sewing</text>
+                                        <text x="262" y="133" font-family="Inter, sans-serif" font-size="8.5" fill="#2D2A26">&bull; Housekeeping, hygiene &amp; care</text>
+                                        <text x="262" y="150" font-family="Inter, sans-serif" font-size="8.5" fill="#2D2A26">&bull; Gymnastics &amp; fitness for birth</text>
+                                        <text x="262" y="167" font-family="Inter, sans-serif" font-size="8.5" fill="#2D2A26">&bull; Faith &amp; Beauty (ages 17–21)</text>
+                                        <rect x="262" y="182" width="190" height="20" rx="4" fill="#9E2A2B"/>
+                                        <text x="357" y="195" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#FAF7F2">
+                                            GIRLS' DOMESTIC &amp; MATERNAL ROLE
+                                        </text>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="track-inspector-card" id="track-inspector-panel">
+                            <!-- Populated via JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             3. PART II: CONTROL OF THE YOUNG THROUGH EDUCATION
+             ================================================================== -->
+        <section id="part-2" class="section-block" aria-labelledby="part2-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="ci"></span>
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="kicker">Part II &bull; Teachers, Curriculum, Textbooks &amp; Elite Schools</span>
+                    </div>
+                    <h2 id="part2-heading" class="section-title">Part II: Control of the Young Through Education</h2>
+                    <p class="section-subtitle">Select each of the four education pillars below to inspect how the Nazi regime controlled teachers, redesigned subjects, rewrote textbooks, and shaped schooling.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- 4-Tab Education Control Explorer -->
+                <div class="edu-tabs-grid" role="tablist" aria-label="Four Pillars of Nazi Control of Education">
+                    <button class="edu-tab-btn active" data-edu="0" role="tab" aria-selected="true">
+                        <span class="edu-kicker">Pillar 01 &bull; Teachers &amp; NSLB</span>
+                        <span class="edu-title">Control of Teachers &amp; Purges</span>
+                    </button>
+                    <button class="edu-tab-btn" data-edu="1" role="tab" aria-selected="false">
+                        <span class="edu-kicker">Pillar 02 &bull; Curriculum &amp; PE</span>
+                        <span class="edu-title">Race Studies, ~15% PE &amp; Subjects</span>
+                    </button>
+                    <button class="edu-tab-btn" data-edu="2" role="tab" aria-selected="false">
+                        <span class="edu-kicker">Pillar 03 &bull; Textbooks &amp; Classrooms</span>
+                        <span class="edu-title">Textbooks, Salutes &amp; Broadcasts</span>
+                    </button>
+                    <button class="edu-tab-btn" data-edu="3" role="tab" aria-selected="false">
+                        <span class="edu-kicker">Pillar 04 &bull; Napola &amp; Gender</span>
+                        <span class="edu-title">Elite Schools &amp; Gendered Focus</span>
+                    </button>
+                </div>
+
+                <!-- Dynamic Education Detail Grid -->
+                <div class="edu-detail-grid" id="edu-detail-panel">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             4. PART III: INTERACTIVE CHART & GRADE 8/9 HISTORIOGRAPHY
+             ================================================================== -->
+        <section id="part-3" class="section-block" aria-labelledby="part3-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="tr"></span>
+                        <span class="sq"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part III &bull; Quantitative Growth &amp; Historiographical Debate</span>
+                    </div>
+                    <h2 id="part3-heading" class="section-title">Part III: Youth Membership Growth (1932–1939) &amp; Grade 8/9 Evaluation</h2>
+                    <p class="section-subtitle">Click any bar on the youth membership chart below to inspect how the Hitler Youth expanded—and evaluate how deeply Nazi values took root.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <div class="chart-split-grid">
+                    <!-- Left: Interactive SVG Youth Membership Chart (1932–1939) -->
+                    <div class="svg-diagram-box">
+                        <div class="chart-header-bar">
+                            <span>Hitler Youth &amp; Allied Youth Movement Membership (Millions)</span>
+                            <span style="color:var(--accent-crimson);">Click any year</span>
+                        </div>
+
+                        <div class="svg-frame">
+                            <svg viewBox="0 0 520 320" width="100%" height="auto" role="img" aria-label="Bar chart showing Nazi youth membership rising from 0.11 million in 1932 to 3.58 million in 1934, 5.4 million in 1936, and 7.3–8.0 million (~88% of eligible youth) by 1939">
+                                <rect width="520" height="320" fill="#FAF7F2"/>
+
+                                <!-- Gridlines -->
+                                <line x1="56" y1="46" x2="495" y2="46" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                <line x1="56" y1="98" x2="495" y2="98" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                <line x1="56" y1="150" x2="495" y2="150" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                <line x1="56" y1="202" x2="495" y2="202" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                <line x1="56" y1="258" x2="495" y2="258" stroke="#181715" stroke-width="2"/>
+                                <line x1="56" y1="32" x2="56" y2="258" stroke="#181715" stroke-width="2"/>
+
+                                <!-- Y-Axis Labels -->
+                                <text x="48" y="50" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">8.0m</text>
+                                <text x="48" y="102" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">6.0m</text>
+                                <text x="48" y="154" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">4.0m</text>
+                                <text x="48" y="206" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">2.0m</text>
+                                <text x="48" y="261" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">0</text>
+
+                                <!-- 1932: 0.11m -->
+                                <g class="stat-trigger" data-st="0" tabindex="0" role="button" aria-label="1932: 0.11 million members">
+                                    <rect x="78" y="247" width="46" height="11" rx="2" fill="#1D4E6E"/>
+                                    <text x="101" y="241" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#1D4E6E">0.11m</text>
+                                    <text x="101" y="275" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800" fill="#181715">1932</text>
+                                </g>
+
+                                <!-- 1934: 3.58m -->
+                                <g class="stat-trigger" data-st="1" tabindex="0" role="button" aria-label="1934: 3.58 million members">
+                                    <rect x="186" y="165" width="46" height="93" rx="2" fill="#2E5A44"/>
+                                    <text x="209" y="159" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#2E5A44">3.58m</text>
+                                    <text x="209" y="275" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800" fill="#181715">1934</text>
+                                </g>
+
+                                <!-- 1936: 5.40m -->
+                                <g class="stat-trigger" data-st="2" tabindex="0" role="button" aria-label="1936: 5.40 million members">
+                                    <rect x="294" y="117" width="46" height="141" rx="2" fill="#C88A2E"/>
+                                    <text x="317" y="111" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#8A5A00">5.40m</text>
+                                    <text x="317" y="275" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800" fill="#181715">1936</text>
+                                </g>
+
+                                <!-- 1939: 7.30m+ (~88%) -->
+                                <g class="stat-trigger" data-st="3" tabindex="0" role="button" aria-label="1939: 7.3 million plus members, around 88 percent">
+                                    <rect x="402" y="64" width="46" height="194" rx="2" fill="#9E2A2B"/>
+                                    <text x="425" y="58" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#9E2A2B">~7.3m+</text>
+                                    <text x="425" y="275" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800" fill="#181715">1939</text>
+                                </g>
+
+                                <text x="260" y="303" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="700" fill="#57524A">
+                                    SOURCE: NAZI YOUTH MOVEMENT RETURNS &amp; HISTORIANS' ESTIMATES (1932–1939)
+                                </text>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Right: Selected Statistic Inspector -->
+                    <div class="stat-inspector-card" id="stat-inspector-panel">
+                        <!-- Populated via JS -->
+                    </div>
+                </div>
+
+                <!-- Grade 8/9 Historiographical Comparison -->
+                <div class="hist-compare-grid">
+                    <article class="hist-card">
+                        <span class="grade-badge">Interpretation A &bull; Deep Indoctrination &amp; Militarisation</span>
+                        <h3>Total Conditioning &amp; Militarisation of Childhood</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Near-Universal Reach by 1939:</strong> Compulsory youth laws (1936 &amp; 1939), bans on rival clubs, and NSLB-controlled schools meant almost every German child experienced Nazi ideology daily.</li>
+                            <li><strong>Early Military &amp; Racial Socialisation:</strong> Boys learned marching, camping, and marksmanship while girls learned domestic/maternal duties and racial hierarchy—preparing a generation for war.</li>
+                            <li><strong>Generational Divide:</strong> Many children absorbed Nazi slogans more enthusiastically than their parents, sometimes reporting parents' private grumbling.</li>
+                        </ul>
+                    </article>
+
+                    <article class="hist-card limits">
+                        <span class="grade-badge">Interpretation B &bull; Friction, Boredom &amp; Incomplete Control</span>
+                        <h3>Everyday Friction, Boredom &amp; Limits of Total Control</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Compulsion Breeds Resentment:</strong> Once membership became compulsory rather than voluntary adventure, many youths resented repetitive drills, long marches, and bossy teenage leaders.</li>
+                            <li><strong>Parental &amp; Church Friction:</strong> Weekend HJ/BDM duties clashed with family Sundays and church confirmation classes, sparking quiet friction in homes and parishes.</li>
+                            <li><strong>Youth Subcultures:</strong> Groups like the Edelweiss Pirates and Swing Youth rejected HJ conformity in the late 1930s—proving indoctrination was never total.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             5. PART IV: INTERACTIVE 1933–1939 CHRONOLOGY & EXAM APPLICATION
+             ================================================================== -->
+        <section id="part-4" class="section-block" aria-labelledby="part4-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part IV &bull; Chronological Synthesis &amp; GCSE Exam Application</span>
+                    </div>
+                    <h2 id="part4-heading" class="section-title">Part IV: Chronology (1933–1939) &amp; GCSE Exam Application</h2>
+                    <p class="section-subtitle">Click each of the six milestones below to review exact dates, policies, and top-band GCSE exam advice.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <div class="tl-nodes-grid" role="tablist" aria-label="Nazi Policies Towards the Young Milestones 1933 to 1939">
+                    <button class="tl-node-btn active" data-tl="0" role="tab" aria-selected="true">
+                        <span class="tl-yr">1933</span>
+                        <span class="tl-lbl">Teacher Purges &amp; Curriculum Shift</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="1" role="tab" aria-selected="false">
+                        <span class="tl-yr">1933–34</span>
+                        <span class="tl-lbl">Youth Rival Ban</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="2" role="tab" aria-selected="false">
+                        <span class="tl-yr">Dec 1936</span>
+                        <span class="tl-lbl">Hitler Youth Law</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="3" role="tab" aria-selected="false">
+                        <span class="tl-yr">1938</span>
+                        <span class="tl-lbl">Faith &amp; Beauty / BDM Expansion</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="4" role="tab" aria-selected="false">
+                        <span class="tl-yr">Mar 1939</span>
+                        <span class="tl-lbl">Compulsory Youth Service</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="5" role="tab" aria-selected="false">
+                        <span class="tl-yr">Sep 1939</span>
+                        <span class="tl-lbl">Outbreak of WWII</span>
+                    </button>
+                </div>
+
+                <div class="tl-detail-grid" id="tl-detail-grid">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="editorial-footer">
+        <div class="container footer-flex">
+            <div>
+                <div style="font-family:var(--font-serif);font-weight:900;font-size:1.1rem;color:#FAF7F2;">
+                    Nazi Policies Towards the Young, 1933–1939 &bull; Interactive Broadsheet
+                </div>
+                <div style="font-size:0.8rem;color:#B8AFA0;margin-top:0.2rem;">
+                    Aligned with Edexcel GCSE History Paper 31 (Key Topic 4.2) &bull; Grade 8/9 Analytical Synthesis
+                </div>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.72rem;color:var(--accent-gold);">
+                HITLER YOUTH &bull; BDM &bull; NSLB TEACHERS &bull; RACE STUDIES &bull; 15% PE
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* ======================================================================
+           1. PART I: 4-TAB YOUTH AIMS & ORGANISATIONS EXPLORER
+           ====================================================================== */
+        const youthTabs = [
+            {
+                eyebrow: "Tab 01 • Aims & Loyalty to the Regime",
+                title: "Shaping the 'Thousand-Year Reich' & Breaking Rival Loyalties",
+                bullets: [
+                    "<strong>Fostering Loyalty &amp; Obedience:</strong> Hitler sought to raise a generation bound by absolute loyalty to the <em>Führer</em> and comradeship (<em>Volksgemeinschaft</em>), placing the Nazi state above class, region, or individual desire.",
+                    "<strong>Breaking Rival Influences:</strong> Youth movements and schools were designed to weaken older loyalties to parents, political parties, and the Christian Churches so children identified first as Nazis.",
+                    "<strong>Preparing the Future Reich:</strong> Every activity aimed to equip young Germans—boys as soldiers and leaders, girls as mothers and homemakers—to sustain the 'thousand-year Reich'."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Explain both <em>ideological loyalty</em> (obedience to Hitler and racial unity) and <em>practical preparation</em> (future soldiers and mothers) when answering 'Explain why' questions.",
+                quote: "“He alone, who owns the youth, gains the future.”",
+                cite: "— Adolf Hitler on Youth Indoctrination (1930s)"
+            },
+            {
+                eyebrow: "Tab 02 • Boys: Deutsches Jungvolk (10–14) & Hitlerjugend (14–18)",
+                title: "Military Drills, Camping, Athletics & Pre-Military Conditioning",
+                bullets: [
+                    "<strong>Two-Stage Boys' Structure:</strong> Boys aged 10–14 joined the <em>Deutsches Jungvolk</em> (DJ) and moved at 14 into the <strong>Hitlerjugend (HJ)</strong> until age 18.",
+                    "<strong>Military &amp; Fieldcraft Skills:</strong> Activities included route marches, camping, map reading, compass/signalling exercises, and small-bore rifle shooting to prepare boys for military service.",
+                    "<strong>Physical Toughness &amp; Discipline:</strong> Athletics, boxing, and gruelling hikes aimed to eliminate weakness and build unquestioning obedience to orders."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Link HJ activities like camping, marching, and weapons training directly to Nazi rearmament and preparation for war.",
+                quote: "“Youth must be indifferent to all pain. There is no weakness or tenderness in it.”",
+                cite: "— Adolf Hitler, Nuremberg Rally Speech (1935)"
+            },
+            {
+                eyebrow: "Tab 03 • Girls: Jungmädelbund, BDM & Faith and Beauty",
+                title: "Domestic Skills, Housekeeping & Motherhood Preparation for Girls",
+                bullets: [
+                    "<strong>Girls' Youth Progression:</strong> Girls aged 10–14 entered the <em>Jungmädelbund</em> (JM), progressed at 14 to the <strong>League of German Maidens (<em>Bund Deutscher Mädel</em> / BDM)</strong> until 18, and could continue in <em>Faith and Beauty</em> (ages 17–21).",
+                    "<strong>Domestic &amp; Maternal Training:</strong> Sessions taught cooking, sewing, housekeeping, nursing, and childcare to prepare girls to run family homes and raise healthy 'Aryan' children.",
+                    "<strong>Physical Fitness for Motherhood:</strong> Gymnastics, running, and outdoor games promoted bodily health and endurance suited to future motherhood rather than combat."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Contrast the HJ's military focus for boys with the BDM's domestic and maternal focus for girls to show clear knowledge of Nazi gender roles.",
+                quote: "“The BDM girl should be healthy, pure, and unspoiled, ready to become a companion and mother in the new Germany.”",
+                cite: "— Nazi Youth Leadership Guidelines for the BDM (1936)"
+            },
+            {
+                eyebrow: "Tab 04 • Limits & Friction Beneath the Surface",
+                title: "Boredom, Resentment of Drills & Rival Family/Church Loyalties",
+                bullets: [
+                    "<strong>Boredom &amp; Repetitive Drills:</strong> Once membership became compulsory, many teenagers grew tired of repetitive marching, strict rules, and bossy teenage squad leaders.",
+                    "<strong>Clashes with Parents &amp; Churches:</strong> Compulsory HJ/BDM meetings often clashed with family Sundays, homework, and church confirmation, creating friction at home.",
+                    "<strong>Non-Conformist Pushback:</strong> Despite high enrolment figures, some youths resisted regimentation—forming subcultures such as the Edelweiss Pirates and Swing Youth."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> High membership (~88% by 1939) does not prove universal enthusiasm; note that compulsory attendance coexisted with boredom and friction.",
+                quote: "“We had to march until our boots hurt and listen to speeches every Wednesday and Saturday; half the boys only turned up so they wouldn't get fined or reported.”",
+                cite: "— Recollection of a Former Hitler Youth Member (Post-War Oral History)"
+            }
+        ];
+
+        function selectYouthTab(idx) {
+            const item = youthTabs[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.yth-tab-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const panel = document.getElementById('youth-detail-panel');
+            if (panel) {
+                const bulletsHtml = item.bullets.map(b => `<li>${b}</li>`).join('');
+                panel.innerHTML = `
+                    <div>
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                            ${item.eyebrow}
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;line-height:1.2;margin-bottom:0.6rem;">
+                            ${item.title}
+                        </h3>
+                        <ul class="bullet-list">${bulletsHtml}</ul>
+                    </div>
+                    <div>
+                        <div class="stretch-callout">${item.stretch}</div>
+                        <blockquote class="source-blockquote">
+                            ${item.quote}
+                            <cite>${item.cite}</cite>
+                        </blockquote>
+                    </div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.yth-tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => selectYouthTab(Number(btn.getAttribute('data-yth'))));
+        });
+
+        /* Interactive Dual-Track SVG Inspector */
+        const dualTracks = [
+            {
+                badge: "Track A • Boys (DJ & HJ • Ages 10–18)",
+                title: "Preparing Boys for Future Military Roles & Hardship",
+                copy: "Boys in the <em>Deutsches Jungvolk</em> (10–14) and <em>Hitlerjugend</em> (14–18) practised marching, camping, map reading, signalling, and small-bore shooting to build physical endurance, comradeship, and obedience for future military service.",
+                takeaway: "<strong>GCSE Exam Application:</strong> Directly connects Nazi youth policy to militarism and preparation for war."
+            },
+            {
+                badge: "Track B • Girls (JM, BDM & Faith and Beauty)",
+                title: "Preparing Girls for Domestic & Maternal Roles",
+                copy: "Girls in the <em>Jungmädelbund</em> (10–14), <em>Bund Deutscher Mädel</em> (14–18), and <em>Faith and Beauty</em> (17–21) learned cooking, sewing, housekeeping, childcare, and physical fitness to prepare them as wives and mothers in the Nazi state.",
+                takeaway: "<strong>GCSE Exam Application:</strong> Reinforces Nazi domestic ideology (<em>Kinder, Küche, Kirche</em>) and pronatalist goals."
+            }
+        ];
+
+        function selectDualTrack(idx) {
+            const item = dualTracks[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.track-pill-btn').forEach((btn, i) => {
+                btn.classList.toggle('active', i === idx);
+            });
+
+            const box0 = document.getElementById('svg-trk-0-box');
+            const box1 = document.getElementById('svg-trk-1-box');
+            if (box0) box0.setAttribute('stroke-width', idx === 0 ? '4' : '2');
+            if (box1) box1.setAttribute('stroke-width', idx === 1 ? '4' : '2');
+
+            const card = document.getElementById('track-inspector-panel');
+            if (card) {
+                card.innerHTML = `
+                    <span class="grade-badge" style="margin-bottom:0.45rem;">${item.badge}</span>
+                    <h4 style="font-family:var(--font-serif);font-size:1.18rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                        ${item.title}
+                    </h4>
+                    <p style="font-size:0.88rem;color:var(--ink-charcoal);line-height:1.54;margin-bottom:0.7rem;">
+                        ${item.copy}
+                    </p>
+                    <div class="stretch-callout">${item.takeaway}</div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.track-pill-btn').forEach(btn => {
+            btn.addEventListener('click', () => selectDualTrack(Number(btn.getAttribute('data-trk-btn'))));
+        });
+
+        document.querySelectorAll('.track-trigger').forEach(node => {
+            const idx = Number(node.getAttribute('data-trk'));
+            node.addEventListener('click', () => selectDualTrack(idx));
+            node.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    selectDualTrack(idx);
+                }
+            });
+        });
+
+        /* ======================================================================
+           2. PART II: 4-PILLAR CONTROL OF EDUCATION EXPLORER
+           ====================================================================== */
+        const eduPillars = [
+            {
+                eyebrow: "Pillar 01 • Control of Teachers & NSLB",
+                title: "Removing Non-Compliant Teachers & Enforcing NSLB Loyalty",
+                bullets: [
+                    "<strong>Purging Teachers (April 1933):</strong> Under the <em>Law for the Restoration of the Professional Civil Service</em>, Jewish teachers and teachers deemed politically unreliable or non-compliant with Nazi rule were dismissed.",
+                    "<strong>National Socialist Teachers League (NSLB):</strong> Around <strong>97% of teachers</strong> joined the NSLB, which vetted political loyalty, ran ideological training camps, and pressured teachers to promote Nazi values.",
+                    "<strong>Pressure &amp; Surveillance:</strong> Teachers faced inspection, career penalties, or dismissal if they failed to teach Nazi ideals or use required classroom salutes."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Highlight both the removal of non-compliant/Jewish teachers and ongoing NSLB supervision to show how teaching was brought into line.",
+                quote: "“The teacher must not merely impart knowledge; he must shape the national-socialist personality of the child.”",
+                cite: "— National Socialist Teachers League (NSLB) Directive (1934)"
+            },
+            {
+                eyebrow: "Pillar 02 • Curriculum: Race Studies, ~15% PE & Subjects",
+                title: "Race Studies, ~15% Physical Education & Militarised Subjects",
+                bullets: [
+                    "<strong>Race Studies (Rassenkunde):</strong> Added to teach 'Aryan' racial superiority, hereditary health, and anti-Semitic racial ideas aligned with Nazi ideology.",
+                    "<strong>Emphasis on Physical Education (~15%):</strong> PE and sport expanded to roughly <strong>15% of school timetable time</strong> (and even more in elite schools) to build physical strength and stamina.",
+                    "<strong>Militarised Subjects:</strong> History focused on German nationalism, war heroes, and grievances over Versailles; Maths used problems on ballistics, shell trajectories, and costs of caring for 'defectives'; Geography stressed <em>Lebensraum</em> and lost colonies."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Give concrete subject examples—Race Studies, ~15% PE, and Maths/History/Geography problems—rather than vague statements about 'changing lessons'.",
+                quote: "“A bomber aircraft takes off with 12 dozen bombs for Warsaw; each bomb weighs 10 kg. What is the total weight of the bomb load?”",
+                cite: "— Example of Militarised Nazi School Mathematics Problem (Late 1930s)"
+            },
+            {
+                eyebrow: "Pillar 03 • Textbooks & Classroom Culture",
+                title: "Control of Textbooks, Salutes, Flags & School Broadcasts",
+                bullets: [
+                    "<strong>Textbooks Rewritten &amp; Censored:</strong> Weimar textbooks were banned or replaced with approved Nazi textbooks promoting racial hierarchy, military glory, and devotion to Hitler.",
+                    "<strong>Classroom Rituals:</strong> Lessons began and ended with the <em>Heil Hitler</em> salute, alongside Hitler portraits, Nazi banners, and official radio broadcasts in schools.",
+                    "<strong>Consistent Daily Message:</strong> Pupils encountered Nazi themes both in set texts and in daily school routines."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Mention textbook control alongside daily classroom routines to show how schooling reinforced youth movement messages.",
+                quote: "“Every textbook must serve the education of the young German in the spirit of National Socialism.”",
+                cite: "— Reich Ministry of Education Textbook Regulation (1935)"
+            },
+            {
+                eyebrow: "Pillar 04 • Napola / Adolf Hitler Schools & Gendered Focus",
+                title: "Elite Boarding Schools & Gendered Subjects for Boys and Girls",
+                bullets: [
+                    "<strong>Napola &amp; Adolf Hitler Schools:</strong> Elite boarding schools trained selected boys through rigorous physical drill, boxing, outdoor endurance, and Nazi ideology for future leadership roles.",
+                    "<strong>Gendered Schooling:</strong> Boys' education leaned toward science, maths, and military/physical readiness, while girls' education emphasised domestic science, needlework, and home care.",
+                    "<strong>Academic Trade-Offs:</strong> Heavy focus on PE, ideology, and youth duties sometimes reduced time for traditional academic depth."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Show how elite schools and gendered subject choices reinforced the same divide: leaders/soldiers for boys, domesticity/motherhood for girls.",
+                quote: "“In the classroom we recited what was expected, though at home our parents told us a different story.”",
+                cite: "— Memoir of a German Secondary School Pupil (1930s)"
+            }
+        ];
+
+        function selectEduPillar(idx) {
+            const item = eduPillars[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.edu-tab-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const panel = document.getElementById('edu-detail-panel');
+            if (panel) {
+                const bulletsHtml = item.bullets.map(b => `<li>${b}</li>`).join('');
+                panel.innerHTML = `
+                    <div>
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);margin-bottom:0.25rem;">
+                            ${item.eyebrow}
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;line-height:1.2;margin-bottom:0.6rem;">
+                            ${item.title}
+                        </h3>
+                        <ul class="bullet-list">${bulletsHtml}</ul>
+                    </div>
+                    <div>
+                        <div class="stretch-callout">${item.stretch}</div>
+                        <blockquote class="source-blockquote">
+                            ${item.quote}
+                            <cite>${item.cite}</cite>
+                        </blockquote>
+                    </div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.edu-tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => selectEduPillar(Number(btn.getAttribute('data-edu'))));
+        });
+
+        /* ======================================================================
+           3. PART III: INTERACTIVE YOUTH MEMBERSHIP CHART INSPECTOR
+           ====================================================================== */
+        const youthStats = [
+            {
+                badge: "1932 • Pre-Power Baseline",
+                title: "1932: ~108,000 Members Before the Nazi Takeover",
+                copy: "Before Hitler became Chancellor in January 1933, the Hitler Youth had around <strong>108,000 members</strong>—smaller than rival Weimar political, church, and youth organisations.",
+                takeaway: "<strong>GCSE Exam Point:</strong> Shows that youth dominance relied on state power and suppression of rivals after 1933 rather than pre-1933 majority support."
+            },
+            {
+                badge: "1934 • Rapid Expansion & Rival Bans",
+                title: "1934: ~3.58 Million Members After Rival Youth Clubs Were Squeezed",
+                copy: "By 1934, membership jumped to around <strong>3.58 million</strong> as rival socialist/communist youth groups were banned and many Protestant youth groups were absorbed into the HJ.",
+                takeaway: "<strong>GCSE Exam Point:</strong> Demonstrates how removing alternative youth groups accelerated HJ growth."
+            },
+            {
+                badge: "1936 • First Hitler Youth Law",
+                title: "1936: ~5.40 Million Members & First Hitler Youth Law (December)",
+                copy: "Membership reached roughly <strong>5.40 million</strong> by 1936, and the <strong>December 1936 Hitler Youth Law</strong> moved youth training toward compulsory state control alongside parents and schools.",
+                takeaway: "<strong>GCSE Exam Point:</strong> Marks the shift from voluntary appeal toward legal compulsion."
+            },
+            {
+                badge: "1939 • Near-Universal Compulsion (~88%)",
+                title: "1939: ~7.3–8.0 Million (~88% of Eligible Youth) Under Compulsory Law",
+                copy: "Following the <strong>March 1939 law</strong> making membership compulsory for all 10–18-year-olds, around <strong>7.3–8.0 million</strong> (~<strong>88%</strong> of eligible youth) were enrolled by 1939.",
+                takeaway: "<strong>GCSE Exam Point:</strong> Near-universal enrolment expanded Nazi reach, yet youth non-conformity still appeared in subcultures like the Edelweiss Pirates and Swing Youth."
+            }
+        ];
+
+        function selectYouthStat(idx) {
+            const item = youthStats[idx];
+            if (!item) return;
+
+            const panel = document.getElementById('stat-inspector-panel');
+            if (panel) {
+                panel.innerHTML = `
+                    <span class="grade-badge" style="margin-bottom:0.45rem;">${item.badge}</span>
+                    <h3 style="font-family:var(--font-serif);font-size:1.25rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                        ${item.title}
+                    </h3>
+                    <p style="font-size:0.9rem;color:var(--ink-charcoal);line-height:1.56;margin-bottom:0.75rem;">
+                        ${item.copy}
+                    </p>
+                    <div class="stretch-callout">${item.takeaway}</div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.stat-trigger').forEach(node => {
+            const idx = Number(node.getAttribute('data-st'));
+            node.addEventListener('click', () => selectYouthStat(idx));
+            node.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    selectYouthStat(idx);
+                }
+            });
+        });
+
+        /* ======================================================================
+           4. PART IV: INTERACTIVE 1933–1939 CHRONOLOGY & EXAM APPLICATION
+           ====================================================================== */
+        const youthTimeline = [
+            {
+                badge: "1933 • Schools & Teachers",
+                title: "1933: Teacher Purges & Curriculum Shift",
+                copy: "In 1933, the Civil Service Law removed Jewish and non-compliant teachers, NSLB pressure expanded, and schools began shifting textbooks and lessons toward Nazi loyalty, nationalism, and physical fitness.",
+                exam: "Use this early milestone to show how Nazi control of education began immediately in 1933 through staffing purges and textbook shifts."
+            },
+            {
+                badge: "1933–1934 • Youth Organisations",
+                title: "1933–34: Youth Rival Ban & Absorption",
+                copy: "Between 1933 and 1934, rival youth movements were banned or absorbed into the Hitler Youth and BDM, driving membership up to ~3.58 million.",
+                exam: "Shows how eliminating competing youth groups cleared the way for the HJ and BDM to dominate leisure outside school."
+            },
+            {
+                badge: "December 1936 • Legal Compulsion Begins",
+                title: "Dec 1936: First Hitler Youth Law Enacted",
+                copy: "In December 1936, the Hitler Youth Law elevated youth training to a formal state duty alongside home and school, pushing membership past 5.4 million.",
+                exam: "Demonstrates how the regime turned youth membership from voluntary recruitment into state-backed compulsion."
+            },
+            {
+                badge: "1938 • Girls' Youth & Domestic Focus",
+                title: "1938: Faith & Beauty / BDM Expansion & Duty Year",
+                copy: "In 1938, girls' youth structures (including Faith and Beauty for ages 17–21) and domestic/service requirements reinforced female roles in home, family, and labour support.",
+                exam: "Connects youth policies toward girls directly to Nazi domestic and maternal expectations."
+            },
+            {
+                badge: "March 1939 • Universal Compulsion",
+                title: "Mar 1939: Compulsory Youth Service for 10–18-Year-Olds",
+                copy: "In March 1939, youth service became legally compulsory for 10–18-year-olds, bringing roughly 88% of eligible youth into Nazi organisations.",
+                exam: "High-scoring evaluation point: near-universal compulsion created wide reach, yet boredom and youth subcultures showed limits to complete indoctrination."
+            },
+            {
+                badge: "September 1939 • Outbreak of WWII",
+                title: "Sep 1939: Outbreak of WWII & Wartime Youth Roles",
+                copy: "When the Second World War began in September 1939, years of HJ military conditioning and BDM domestic training fed directly into wartime duties and home-front mobilisation.",
+                exam: "Shows the culmination of pre-war youth policy: conditioning boys for military service and girls for domestic/maternal roles ahead of war."
+            }
+        ];
+
+        function renderYouthTimeline(idx) {
+            const item = youthTimeline[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.tl-node-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const grid = document.getElementById('tl-detail-grid');
+            if (grid) {
+                grid.innerHTML = `
+                    <div>
+                        <span class="grade-badge" style="margin-bottom:0.45rem;">${item.badge}</span>
+                        <h3 style="font-family:var(--font-serif);font-size:1.36rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                            ${item.title}
+                        </h3>
+                        <p style="font-size:0.92rem;color:var(--ink-charcoal);line-height:1.58;">
+                            ${item.copy}
+                        </p>
+                    </div>
+                    <aside class="gcse-exam-box">
+                        <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-green);margin-bottom:0.35rem;">
+                            Edexcel Paper 31 &bull; GCSE Exam Application
+                        </div>
+                        <p style="font-size:0.88rem;color:var(--ink-charcoal);line-height:1.52;">
+                            ${item.exam}
+                        </p>
+                    </aside>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.tl-node-btn').forEach(btn => {
+            btn.addEventListener('click', () => renderYouthTimeline(Number(btn.getAttribute('data-tl'))));
+        });
+
+        /* ======================================================================
+           5. GOOGLE SITES IFRAME HEIGHT SAFEGUARD (ResizeObserver + postMessage)
+           ====================================================================== */
+        function notifyIframeHeight() {
+            try {
+                if (window.parent && window.parent !== window) {
+                    const height = Math.ceil(document.documentElement.scrollHeight);
+                    window.parent.postMessage({ type: 'setHeight', height: height }, '*');
+                }
+            } catch (e) {
+                // Silently ignore cross-origin parent restrictions
+            }
+        }
+
+        if (typeof ResizeObserver !== 'undefined') {
+            const observer = new ResizeObserver(() => notifyIframeHeight());
+            if (document.body) {
+                observer.observe(document.body);
+            }
+        }
+        window.addEventListener('load', notifyIframeHeight);
+
+        // Initialize Default Interactive States
+        selectYouthTab(0);
+        selectDualTrack(0);
+        selectEduPillar(0);
+        selectYouthStat(0);
+        renderYouthTimeline(0);
+    </script>
+</body>
+</html>

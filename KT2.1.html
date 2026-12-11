@@ -1,0 +1,1580 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Early Development of the Nazi Party, 1920–1922: From Munich Beer Halls to Paramilitary Power</title>
+    <!-- Google Fonts: Playfair Display, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           1. ARCHIVAL EDITORIAL + BAUHAUS TOKENS & GOOGLE SITES SAFE FLOW
+           ========================================================================== */
+        :root {
+            --bg-parchment: #F6F2E7;
+            --bg-parchment-deep: #ECE4D3;
+            --bg-card: #FFFDF7;
+            --ink-black: #1C1B18;
+            --ink-charcoal: #2F2C27;
+            --ink-muted: #4E4A42;
+            --ink-faint: #7E776B;
+            --rule-light: #D5CBB7;
+            --rule-heavy: #1C1B18;
+
+            --accent-crimson: #B8332A;
+            --accent-crimson-soft: rgba(184, 51, 42, 0.12);
+            --accent-gold: #C58B2A;
+            --accent-gold-soft: rgba(197, 139, 42, 0.16);
+            --accent-blue: #23486A;
+            --accent-blue-soft: rgba(35, 72, 106, 0.12);
+            --accent-forest: #245E44;
+            --accent-forest-soft: rgba(36, 94, 68, 0.12);
+
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+
+            --shadow-card: 0 4px 16px rgba(28, 27, 24, 0.06), 0 1px 3px rgba(28, 27, 24, 0.08);
+            --shadow-elevated: 0 12px 26px rgba(28, 27, 24, 0.14);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 14px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            height: auto;
+            min-height: 0;
+        }
+
+        body {
+            background-color: var(--bg-parchment);
+            color: var(--ink-black);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.62;
+            -webkit-font-smoothing: antialiased;
+            background-image: radial-gradient(rgba(28, 27, 24, 0.045) 1px, transparent 0);
+            background-size: 24px 24px;
+            display: flow-root;
+        }
+
+        /* Prevent Grid & Flex children from causing horizontal overflow inside iframes */
+        .hero-grid > *,
+        .hero-pillars-grid > *,
+        .programme-layout > *,
+        .programme-grid > *,
+        .leadership-grid > *,
+        .sa-role-grid > *,
+        .sa-matrix-grid > *,
+        .tl-nodes-grid > *,
+        .tl-detail-grid > * {
+            min-width: 0;
+        }
+
+        /* Top Archival & Bauhaus Accent Bar */
+        .masthead-ribbon {
+            display: flex;
+            width: 100%;
+            height: 9px;
+        }
+        .masthead-ribbon span:nth-child(1) { flex: 2; background: var(--ink-black); }
+        .masthead-ribbon span:nth-child(2) { flex: 2; background: var(--accent-crimson); }
+        .masthead-ribbon span:nth-child(3) { flex: 2; background: var(--accent-gold); }
+        .masthead-ribbon span:nth-child(4) { flex: 1; background: var(--accent-blue); }
+
+        .container {
+            width: 100%;
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+            min-width: 0;
+        }
+
+        .section-block {
+            margin-top: 3.4rem;
+            position: relative;
+            clear: both;
+        }
+
+        .section-header {
+            border-top: 3px solid var(--ink-black);
+            border-bottom: 1.5px solid var(--rule-light);
+            padding: 1.2rem 0;
+            margin-bottom: 1.75rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 1rem;
+        }
+
+        .bauhaus-shapes {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 0.45rem;
+        }
+        .bauhaus-shapes .sq { width: 10px; height: 10px; background: var(--accent-crimson); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .ci { width: 10px; height: 10px; border-radius: 50%; background: var(--accent-blue); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .tr {
+            width: 0; height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-bottom: 10px solid var(--accent-gold);
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .kicker {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            margin-left: 4px;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(1.68rem, 3vw, 2.3rem);
+            font-weight: 900;
+            line-height: 1.13;
+            letter-spacing: -0.02em;
+            overflow-wrap: break-word;
+        }
+
+        .section-subtitle {
+            font-family: var(--font-serif);
+            font-style: italic;
+            color: var(--ink-muted);
+            font-size: 1.03rem;
+            margin-top: 0.35rem;
+            max-width: 76ch;
+        }
+
+        .panel-shell {
+            background: var(--bg-card);
+            border: 2px solid var(--ink-black);
+            border-radius: var(--radius-lg);
+            padding: 1.6rem;
+            box-shadow: var(--shadow-card);
+            height: auto;
+        }
+
+        /* ==========================================================================
+           2. SECTION 1: HERO BANNER & HITLER'S ENTRY INTO DAP POLITICS (1919–1921)
+           ========================================================================== */
+        .hero-masthead {
+            background: var(--bg-card);
+            border-bottom: 3px solid var(--ink-black);
+            padding: 1.9rem 0 2.6rem;
+            margin-bottom: 2.3rem;
+            display: flow-root;
+        }
+
+        .archival-dateline {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.6rem 1.2rem;
+            padding-bottom: 0.8rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--rule-light);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--ink-muted);
+        }
+
+        .hero-headline {
+            font-family: var(--font-serif);
+            font-size: clamp(2.05rem, 4.1vw, 3.4rem);
+            font-weight: 900;
+            line-height: 1.07;
+            letter-spacing: -0.025em;
+            margin: 0.4rem 0 0.9rem;
+            overflow-wrap: break-word;
+        }
+
+        .hero-headline .hl-crimson { color: var(--accent-crimson); }
+        .hero-headline .hl-gold { color: var(--accent-gold); font-style: italic; }
+
+        .hero-lead {
+            font-size: 1.02rem;
+            color: var(--ink-charcoal);
+            max-width: 80ch;
+            margin-bottom: 1.4rem;
+        }
+
+        /* Quick Section Jump Pills */
+        .jump-pills-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.75rem;
+        }
+
+        .jump-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: var(--bg-parchment-deep);
+            color: var(--ink-black);
+            border: 1.5px solid var(--ink-black);
+            border-radius: 999px;
+            padding: 0.45rem 0.95rem;
+            font-family: var(--font-mono);
+            font-size: 0.73rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .jump-pill:hover {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            transform: translateY(-1px);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.95fr);
+            gap: 1.5rem;
+            align-items: start;
+        }
+
+        .hero-dossier-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.35rem;
+        }
+
+        .dossier-title {
+            font-family: var(--font-serif);
+            font-size: 1.32rem;
+            font-weight: 900;
+            margin-bottom: 0.6rem;
+        }
+
+        .bullet-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+        }
+
+        .bullet-list li {
+            font-size: 0.92rem;
+            color: var(--ink-charcoal);
+            padding-left: 1.2rem;
+            position: relative;
+        }
+
+        .bullet-list li::before {
+            content: "▪";
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: var(--accent-crimson);
+            font-weight: 900;
+        }
+
+        .propaganda-stage {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 5px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+        }
+
+        .stage-top-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+        }
+
+        .poster-svg-box {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-radius: 8px;
+            padding: 0.35rem;
+            width: 100%;
+        }
+
+        .poster-svg-box svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .poster-caption-box {
+            margin-top: 0.8rem;
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-gold);
+            border-radius: 0 7px 7px 0;
+            padding: 0.75rem 0.9rem;
+            font-size: 0.86rem;
+            color: var(--ink-charcoal);
+        }
+
+        /* ==========================================================================
+           3. SECTION 2: TWENTY-FIVE POINT PROGRAMME & RENAMING TO NSDAP
+           ========================================================================== */
+        .filter-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin-bottom: 1.4rem;
+        }
+
+        .filter-btn {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--rule-light);
+            border-radius: 999px;
+            padding: 0.48rem 0.95rem;
+            font-family: var(--font-mono);
+            font-size: 0.73rem;
+            font-weight: 700;
+            color: var(--ink-black);
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--ink-black);
+        }
+
+        .filter-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            border-color: var(--ink-black);
+        }
+
+        .programme-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+            gap: 1.5rem;
+            align-items: start;
+        }
+
+        .points-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.95rem;
+        }
+
+        .point-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.05rem;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .point-card.cat-lebensraum { border-top-color: var(--accent-gold); }
+        .point-card.cat-antisemitism { border-top-color: var(--ink-black); }
+        .point-card.cat-economic { border-top-color: var(--accent-blue); }
+
+        .point-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .point-card.selected {
+            background: var(--bg-card);
+            outline: 2px solid var(--accent-blue);
+        }
+
+        .point-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.4rem;
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            margin-bottom: 0.35rem;
+        }
+
+        .point-num {
+            color: var(--accent-crimson);
+        }
+
+        .point-cat {
+            color: var(--ink-muted);
+        }
+
+        .point-title {
+            font-family: var(--font-serif);
+            font-size: 1.08rem;
+            font-weight: 900;
+            line-height: 1.22;
+            margin-bottom: 0.45rem;
+        }
+
+        .point-summary {
+            font-size: 0.87rem;
+            color: var(--ink-charcoal);
+            line-height: 1.48;
+        }
+
+        .point-inspect-hint {
+            margin-top: 0.65rem;
+            padding-top: 0.5rem;
+            border-top: 1px dashed var(--rule-light);
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+            font-weight: 700;
+            color: var(--accent-blue);
+        }
+
+        /* Right Column: Point Inspector + DAP to NSDAP Renaming Card */
+        .side-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .inspector-box {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-left: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.2rem;
+        }
+
+        .renaming-card {
+            background: var(--bg-parchment-deep);
+            border: 1.5px solid var(--ink-black);
+            border-top: 5px solid var(--accent-gold);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+        }
+
+        .acronym-strip {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            margin: 0.7rem 0 0.85rem;
+        }
+
+        .acronym-chip {
+            background: var(--bg-card);
+            border: 1.5px solid var(--ink-black);
+            border-radius: 6px;
+            padding: 0.35rem 0.6rem;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 800;
+        }
+
+        /* ==========================================================================
+           4. SECTION 3: JULY 1921 LEADERSHIP CRISIS & FÜHRERPRINZIP
+           ========================================================================== */
+        .crisis-banner {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-left: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .leadership-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .leader-col {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 6px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+        }
+
+        .leader-col.post-1921 {
+            border-top-color: var(--accent-crimson);
+        }
+
+        .leader-col h3 {
+            font-family: var(--font-serif);
+            font-size: 1.25rem;
+            font-weight: 900;
+            margin-bottom: 0.65rem;
+        }
+
+        .key-figures-strip {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.85rem;
+        }
+
+        .figure-badge-card {
+            background: var(--bg-parchment);
+            border: 1px solid var(--rule-light);
+            border-top: 4px solid var(--accent-gold);
+            border-radius: 8px;
+            padding: 0.9rem;
+        }
+
+        .figure-name {
+            font-family: var(--font-serif);
+            font-size: 1.02rem;
+            font-weight: 900;
+            color: var(--ink-black);
+        }
+
+        .figure-role {
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            margin: 0.15rem 0 0.4rem;
+        }
+
+        .figure-note {
+            font-size: 0.83rem;
+            color: var(--ink-charcoal);
+            line-height: 1.45;
+        }
+
+        /* ==========================================================================
+           5. SECTION 4: THE STURMABTEILUNG (SA / 'STORMTROOPERS', 1920–1922)
+           ========================================================================== */
+        .sa-mode-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            background: var(--bg-parchment-deep);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 5px;
+            margin-bottom: 1.4rem;
+        }
+
+        .sa-tab-btn {
+            flex: 1 1 220px;
+            border: none;
+            background: transparent;
+            padding: 0.65rem 1rem;
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            font-weight: 700;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            color: var(--ink-muted);
+            transition: all 0.2s ease;
+        }
+
+        .sa-tab-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+        }
+
+        .sa-role-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.3rem;
+            margin-bottom: 1.4rem;
+        }
+
+        .sa-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 6px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+            transition: opacity 0.2s ease, transform 0.2s ease;
+        }
+
+        .sa-card.disruptive {
+            border-top-color: var(--accent-crimson);
+        }
+
+        .sa-card.dimmed {
+            opacity: 0.52;
+        }
+
+        .sa-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.25rem;
+            font-weight: 900;
+            margin-bottom: 0.55rem;
+        }
+
+        .sa-matrix-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0.95rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .sa-tactic-box {
+            background: var(--bg-parchment);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-gold);
+            border-radius: 0 8px 8px 0;
+            padding: 0.95rem;
+        }
+
+        .sa-tactic-title {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            margin-bottom: 0.3rem;
+        }
+
+        .exam-callout {
+            background: var(--bg-parchment-deep);
+            border: 1.5px solid var(--ink-black);
+            border-left: 6px solid var(--accent-forest);
+            border-radius: 0 var(--radius-md) var(--radius-md) 0;
+            padding: 1rem 1.2rem;
+            font-size: 0.91rem;
+            color: var(--ink-charcoal);
+        }
+
+        /* ==========================================================================
+           6. SECTION 5: INTERACTIVE CHRONOLOGICAL TIMELINE (1919–1922)
+           ========================================================================== */
+        .tl-nodes-grid {
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+            gap: 0.65rem;
+            margin-bottom: 1.4rem;
+        }
+
+        .tl-node-btn {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--rule-light);
+            border-radius: var(--radius-md);
+            padding: 0.75rem 0.65rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .tl-node-btn:hover {
+            border-color: var(--ink-black);
+        }
+
+        .tl-node-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            border-color: var(--ink-black);
+            box-shadow: 0 4px 12px rgba(28, 27, 24, 0.2);
+        }
+
+        .tl-yr {
+            font-family: var(--font-mono);
+            font-size: 0.85rem;
+            font-weight: 800;
+            color: var(--accent-crimson);
+            display: block;
+        }
+
+        .tl-node-btn.active .tl-yr {
+            color: var(--accent-gold);
+        }
+
+        .tl-short {
+            font-size: 0.76rem;
+            font-weight: 600;
+            line-height: 1.25;
+            margin-top: 0.25rem;
+            display: block;
+        }
+
+        .tl-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+            gap: 1.4rem;
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+        }
+
+        .tl-badge {
+            display: inline-block;
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            padding: 0.2rem 0.55rem;
+            border-radius: 4px;
+            background: var(--accent-crimson-soft);
+            color: var(--accent-crimson);
+            margin-bottom: 0.45rem;
+        }
+
+        .tl-heading {
+            font-family: var(--font-serif);
+            font-size: 1.38rem;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 0.5rem;
+        }
+
+        .tl-copy {
+            font-size: 0.93rem;
+            color: var(--ink-charcoal);
+            line-height: 1.58;
+        }
+
+        .tl-exam-box {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 5px solid var(--accent-gold);
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.1rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* ==========================================================================
+           7. FOOTER & RESPONSIVE RULES
+           ========================================================================== */
+        .editorial-footer {
+            background: var(--ink-black);
+            color: var(--bg-parchment-deep);
+            border-top: 5px solid var(--accent-crimson);
+            margin-top: 3.8rem;
+            padding: 2rem 0;
+        }
+
+        .footer-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-grid,
+            .programme-layout,
+            .leadership-grid,
+            .sa-role-grid,
+            .tl-detail-grid {
+                grid-template-columns: 1fr;
+            }
+            .key-figures-strip {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 640px) {
+            .points-grid,
+            .key-figures-strip,
+            .sa-matrix-grid {
+                grid-template-columns: 1fr;
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="masthead-ribbon" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- ======================================================================
+         SECTION 1: HEADER & HERO BANNER — HITLER'S ENTRY INTO DAP POLITICS
+         ====================================================================== -->
+    <header class="hero-masthead" id="top">
+        <div class="container">
+            <div class="archival-dateline">
+                <span>WEIMAR ARCHIVE &bull; EDITION V &bull; EARLY NAZI PARTY (1919–1922)</span>
+                <span>GCSE HISTORY &bull; WEIMAR &amp; NAZI GERMANY</span>
+                <span>MUNICH &bull; BAVARIA</span>
+            </div>
+
+            <div class="bauhaus-shapes" aria-hidden="true">
+                <span class="sq"></span>
+                <span class="ci"></span>
+                <span class="tr"></span>
+                <span class="kicker">Key Topic 2.1 &bull; Munich Beer Halls &bull; From Fringe Sect to Militant Party</span>
+            </div>
+
+            <h1 class="hero-headline">
+                Early Development of the <span class="hl-crimson">Nazi Party</span>, 1920–1922:<br>
+                From Munich Beer Halls to <span class="hl-gold">Paramilitary Power</span>
+            </h1>
+
+            <p class="hero-lead">
+                In post-war Munich, Adolf Hitler moved from an Army Intelligence (<em>Reichswehr</em>) informant investigating a tiny nationalist group to the dominant voice of the rebranded <strong>NSDAP</strong>. Between 1920 and 1922, Hitler reshaped party propaganda, published the <strong>Twenty-Five Point Programme</strong>, seized dictatorial control in July 1921, and used the <strong>SA ("Stormtroopers")</strong> to both guard rallies and violently disrupt political rivals.
+            </p>
+
+            <!-- Quick Section Jump Pills -->
+            <nav class="jump-pills-row" aria-label="Jump to Sections">
+                <a href="#sec-programme" class="jump-pill">2. 25-Point Programme &amp; NSDAP</a>
+                <a href="#sec-leadership" class="jump-pill">3. July 1921 Leadership &amp; Führerprinzip</a>
+                <a href="#sec-sa" class="jump-pill">4. The SA (Stormtroopers)</a>
+                <a href="#sec-timeline" class="jump-pill">5. Timeline (1919–1922)</a>
+            </nav>
+
+            <div class="hero-grid">
+                <!-- Left: Hitler's Entry & Rapid Influence in the DAP -->
+                <div class="hero-dossier-card">
+                    <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                        Post-WWI Munich &bull; September 1919 Onwards
+                    </div>
+                    <h2 class="dossier-title">Hitler's Entry into Politics &amp; Rapid Influence on the DAP</h2>
+                    <ul class="bullet-list">
+                        <li><strong>Army Informant to Member:</strong> After World War I, the Bavarian <em>Reichswehr</em> (army) employed Hitler as an educational/intelligence agent in Munich to monitor socialist and nationalist groups. Sent to inspect the tiny <strong>German Workers' Party (DAP)</strong> in September 1919, Hitler clashed forcefully with a speaker advocating Bavarian separatism, impressing founder <strong>Anton Drexler</strong>, who invited him to join.</li>
+                        <li><strong>Chief Propagandist &amp; Orator:</strong> Hitler quickly took charge of propaganda and recruitment. Unlike quiet back-room discussions among a few dozen men, Hitler discovered his ability to hold angry Munich beer-hall crowds spellbound through dramatic gestures, booming volume, and simple slogans.</li>
+                        <li><strong>Theatrical Beer-Hall Rallies:</strong> Hitler moved meetings to larger Munich beer halls (such as the <em>Bürgerbräukeller</em> and <em>Hofbräuhaus</em>), advertised them widely in local papers and the party's <em>Völkischer Beobachter</em> ("People's Observer" newspaper, acquired late 1920), and used high admission fees to fund bigger events.</li>
+                        <li><strong>Focused Scapegoating:</strong> Hitler sharpened the party's message around three constant targets: the <strong>Treaty of Versailles</strong> (and the "November Criminals" who signed it), <strong>Communists/Marxists</strong>, and <strong>Jews</strong>—blaming them for Germany's defeat and post-war humiliation.</li>
+                    </ul>
+                </div>
+
+                <!-- Right: Interactive SVG Propaganda & Rally Transformation Diagram -->
+                <div class="propaganda-stage">
+                    <div class="stage-top-bar">
+                        <span>How Hitler Reshaped DAP Propaganda</span>
+                        <span style="color:var(--accent-blue);">Click a pillar</span>
+                    </div>
+
+                    <div class="poster-svg-box">
+                        <svg id="propaganda-svg" viewBox="0 0 500 285" width="100%" height="auto" role="img" aria-label="Diagram comparing traditional small DAP meetings with Hitler's mass beer-hall propaganda model">
+                            <!-- Background & Header -->
+                            <rect width="500" height="285" fill="#FFFDF7"/>
+                            <rect x="14" y="12" width="472" height="32" rx="4" fill="#1C1B18"/>
+                            <text x="250" y="32" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="800" fill="#FFFDF7">BEER-HALL PROPAGANDA SHIFT &bull; DAP (1919) &rarr; NSDAP (1920–22)</text>
+
+                            <!-- Pillar 1: Visual Branding -->
+                            <g class="prop-node" data-prop="branding" style="cursor:pointer;">
+                                <rect x="18" y="56" width="224" height="98" rx="6" fill="#F6F2E7" stroke="#1C1B18" stroke-width="1.8"/>
+                                <rect x="18" y="56" width="8" height="98" rx="2" fill="#B8332A"/>
+                                <!-- Bold Red-White-Black Geometric Emblem -->
+                                <circle cx="58" cy="92" r="21" fill="#FFFDF7" stroke="#1C1B18" stroke-width="2"/>
+                                <polygon points="58,76 72,102 44,102" fill="#B8332A"/>
+                                <text x="90" y="80" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#B8332A">1. VISUAL BRANDING</text>
+                                <text x="90" y="95" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#1C1B18">High-Contrast Posters</text>
+                                <text x="90" y="110" font-family="Inter, sans-serif" font-size="9.5" fill="#4E4A42">Red, white &amp; black designs</text>
+                                <text x="90" y="124" font-family="Inter, sans-serif" font-size="9.5" fill="#4E4A42">catch eyes in crowded halls.</text>
+                            </g>
+
+                            <!-- Pillar 2: Mass Venues & Press -->
+                            <g class="prop-node" data-prop="venues" style="cursor:pointer;">
+                                <rect x="258" y="56" width="224" height="98" rx="6" fill="#F6F2E7" stroke="#1C1B18" stroke-width="1.8"/>
+                                <rect x="258" y="56" width="8" height="98" rx="2" fill="#23486A"/>
+                                <rect x="276" y="74" width="34" height="36" rx="4" fill="#23486A"/>
+                                <text x="293" y="96" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800" fill="#FFFDF7">UFA/VB</text>
+                                <text x="320" y="80" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#23486A">2. VENUES &amp; PRESS</text>
+                                <text x="320" y="95" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#1C1B18">Large Beer Halls &amp; Ads</text>
+                                <text x="320" y="110" font-family="Inter, sans-serif" font-size="9.5" fill="#4E4A42">Moved from tiny rooms to</text>
+                                <text x="320" y="124" font-family="Inter, sans-serif" font-size="9.5" fill="#4E4A42">hundreds/thousands + press.</text>
+                            </g>
+
+                            <!-- Pillar 3: Emotional Oratory -->
+                            <g class="prop-node" data-prop="oratory" style="cursor:pointer;">
+                                <rect x="18" y="168" width="224" height="98" rx="6" fill="#F6F2E7" stroke="#1C1B18" stroke-width="1.8"/>
+                                <rect x="18" y="168" width="8" height="98" rx="2" fill="#C58B2A"/>
+                                <polygon points="38,224 76,186 76,224" fill="#C58B2A"/>
+                                <text x="90" y="192" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#9A6814">3. EMOTIONAL ORATORY</text>
+                                <text x="90" y="207" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#1C1B18">Repetition &amp; Drama</text>
+                                <text x="90" y="222" font-family="Inter, sans-serif" font-size="9.5" fill="#4E4A42">Simple slogans repeated</text>
+                                <text x="90" y="236" font-family="Inter, sans-serif" font-size="9.5" fill="#4E4A42">for maximum emotional impact.</text>
+                            </g>
+
+                            <!-- Pillar 4: Scapegoating -->
+                            <g class="prop-node" data-prop="scapegoats" style="cursor:pointer;">
+                                <rect x="258" y="168" width="224" height="98" rx="6" fill="#F6F2E7" stroke="#1C1B18" stroke-width="1.8"/>
+                                <rect x="258" y="168" width="8" height="98" rx="2" fill="#1C1B18"/>
+                                <rect x="276" y="186" width="34" height="36" rx="4" fill="#1C1B18"/>
+                                <text x="293" y="208" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800" fill="#C58B2A">VS.</text>
+                                <text x="320" y="192" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="800" fill="#1C1B18">4. SCAPEGOATING</text>
+                                <text x="320" y="207" font-family="Inter, sans-serif" font-size="10.5" font-weight="700" fill="#1C1B18">Clear Blame Targets</text>
+                                <text x="320" y="222" font-family="Inter, sans-serif" font-size="9.5" fill="#4E4A42">Versailles, Communists &amp;</text>
+                                <text x="320" y="236" font-family="Inter, sans-serif" font-size="9.5" fill="#4E4A42">antisemitic conspiracy claims.</text>
+                            </g>
+                        </svg>
+                    </div>
+
+                    <div class="poster-caption-box" id="propaganda-note">
+                        <strong>Propaganda Principle — Visual Branding:</strong> Hitler insisted on stark red, white, and black posters and banners so rallies stood out immediately in smoke-filled Munich beer halls and street advertisements.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ==================================================================
+             SECTION 2: TWENTY-FIVE POINT PROGRAMME & RENAMING TO NSDAP
+             ================================================================== -->
+        <section id="sec-programme" class="section-block" aria-labelledby="prog-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">February 1920 &bull; Party Manifesto &amp; Rebranding</span>
+                    </div>
+                    <h2 id="prog-heading" class="section-title">2. The Twenty-Five Point Programme (Feb 1920) &amp; Renaming to the NSDAP</h2>
+                    <p class="section-subtitle">Announced at Munich's Hofbräuhaus on 24 February 1920, the programme blended extreme nationalism, racial antisemitism, expansionism, and anti-capitalist appeals.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- Filter Buttons -->
+                <div class="filter-row" role="group" aria-label="Filter Twenty-Five Point Programme themes">
+                    <button class="filter-btn active" data-prog="all">All Key Points (6)</button>
+                    <button class="filter-btn" data-prog="versailles">Treaty of Versailles &amp; Sovereignty</button>
+                    <button class="filter-btn" data-prog="lebensraum">Lebensraum &amp; Borders</button>
+                    <button class="filter-btn" data-prog="antisemitism">Antisemitism &amp; Citizenship</button>
+                    <button class="filter-btn" data-prog="economic">Economic &amp; Social Demands</button>
+                </div>
+
+                <div class="programme-layout">
+                    <!-- Left: Filterable Programme Cards -->
+                    <div class="points-grid" id="programme-grid">
+                        <article class="point-card cat-versailles" data-cat="versailles" data-idx="0" tabindex="0">
+                            <div>
+                                <div class="point-meta">
+                                    <span class="point-num">Points 1–2</span>
+                                    <span class="point-cat">Versailles &amp; Unity</span>
+                                </div>
+                                <h3 class="point-title">Scrap the Treaty of Versailles &amp; Unify Germans</h3>
+                                <p class="point-summary">
+                                    Demanded scrapping the Versailles peace treaty and uniting all ethnic Germans into a "Greater Germany" (<em>Großdeutschland</em>).
+                                </p>
+                            </div>
+                            <div class="point-inspect-hint">Click to inspect historical detail &rarr;</div>
+                        </article>
+
+                        <article class="point-card cat-lebensraum" data-cat="lebensraum" data-idx="1" tabindex="0">
+                            <div>
+                                <div class="point-meta">
+                                    <span class="point-num">Point 3</span>
+                                    <span class="point-cat">Lebensraum &amp; Borders</span>
+                                </div>
+                                <h3 class="point-title">Living Space (<em>Lebensraum</em>) &amp; Colonies</h3>
+                                <p class="point-summary">
+                                    Called for land and territory (<em>Lebensraum</em>, or "living space") to feed Germany's growing population and resettle surplus people.
+                                </p>
+                            </div>
+                            <div class="point-inspect-hint">Click to inspect historical detail &rarr;</div>
+                        </article>
+
+                        <article class="point-card cat-antisemitism" data-cat="antisemitism" data-idx="2" tabindex="0">
+                            <div>
+                                <div class="point-meta">
+                                    <span class="point-num">Points 4–8</span>
+                                    <span class="point-cat">Antisemitism &amp; Citizenship</span>
+                                </div>
+                                <h3 class="point-title">Racial Citizenship &amp; Anti-Jewish Laws</h3>
+                                <p class="point-summary">
+                                    Stated only those of "German blood" could be citizens; barred Jews from citizenship, public office, and newspapers, and demanded halting non-German immigration.
+                                </p>
+                            </div>
+                            <div class="point-inspect-hint">Click to inspect historical detail &rarr;</div>
+                        </article>
+
+                        <article class="point-card cat-economic" data-cat="economic" data-idx="3" tabindex="0">
+                            <div>
+                                <div class="point-meta">
+                                    <span class="point-num">Points 11–14</span>
+                                    <span class="point-cat">Economic &amp; Social</span>
+                                </div>
+                                <h3 class="point-title">End "Unearned Income" &amp; Profit-Sharing</h3>
+                                <p class="point-summary">
+                                    Promised abolishing "unearned income" (interest/speculation), profit-sharing in large industries, and land reform without compensation for big estates.
+                                </p>
+                            </div>
+                            <div class="point-inspect-hint">Click to inspect historical detail &rarr;</div>
+                        </article>
+
+                        <article class="point-card cat-economic" data-cat="economic" data-idx="4" tabindex="0">
+                            <div>
+                                <div class="point-meta">
+                                    <span class="point-num">Points 15–20</span>
+                                    <span class="point-cat">Welfare &amp; State</span>
+                                </div>
+                                <h3 class="point-title">Generous Pensions &amp; National Education</h3>
+                                <p class="point-summary">
+                                    Promised expanded old-age pensions, support for small shops/crafts over giant department stores, and schooling shaped by nationalist pride.
+                                </p>
+                            </div>
+                            <div class="point-inspect-hint">Click to inspect historical detail &rarr;</div>
+                        </article>
+
+                        <article class="point-card cat-versailles" data-cat="versailles" data-idx="5" tabindex="0">
+                            <div>
+                                <div class="point-meta">
+                                    <span class="point-num">Points 22–25</span>
+                                    <span class="point-cat">Strength &amp; Authority</span>
+                                </div>
+                                <h3 class="point-title">Abolish Mercenary Army &amp; Strong Central State</h3>
+                                <p class="point-summary">
+                                    Called for replacing the small Versailles army with a people's force and creating a powerful central authority in Germany.
+                                </p>
+                            </div>
+                            <div class="point-inspect-hint">Click to inspect historical detail &rarr;</div>
+                        </article>
+                    </div>
+
+                    <!-- Right: Selected Point Inspector + Renaming to NSDAP Card -->
+                    <div class="side-stack">
+                        <div class="inspector-box" id="programme-inspector">
+                            <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                                Programme Inspector &bull; Points 1–2
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.25rem;font-weight:900;margin-bottom:0.5rem;">
+                                Abolishing the Treaty of Versailles &amp; Greater Germany
+                            </h3>
+                            <p style="font-size:0.9rem;color:var(--ink-charcoal);margin-bottom:0.65rem;">
+                                For many Germans humiliated by the 1919 peace settlement, demanding the end of Versailles—including reparations, territorial losses, and military limits—gave the party instant nationalist appeal.
+                            </p>
+                            <div style="background:var(--bg-card);border:1px solid var(--rule-light);border-radius:6px;padding:0.65rem 0.8rem;font-size:0.84rem;color:var(--ink-muted);">
+                                <strong>GCSE Link:</strong> Shows how the Nazi Party turned widespread anger over Versailles into a core political platform from its earliest days.
+                            </div>
+                        </div>
+
+                        <!-- Renaming DAP to NSDAP Card -->
+                        <div class="renaming-card">
+                            <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);margin-bottom:0.25rem;">
+                                February 1920 Rebranding
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.25rem;font-weight:900;">
+                                Renaming the DAP to the NSDAP
+                            </h3>
+
+                            <div class="acronym-strip" aria-label="NSDAP meaning">
+                                <span class="acronym-chip"><strong>N</strong>ational</span>
+                                <span class="acronym-chip"><strong>S</strong>ozialistische</span>
+                                <span class="acronym-chip"><strong>D</strong>eutsche</span>
+                                <span class="acronym-chip"><strong>A</strong>rbeiter</span>
+                                <span class="acronym-chip"><strong>P</strong>artei</span>
+                            </div>
+
+                            <ul class="bullet-list">
+                                <li><strong>Why "Nationalist" &amp; "German"?</strong> To attract right-wing patriots, ex-soldiers, and nationalists who despised Weimar democracy and internationalism.</li>
+                                <li><strong>Why "Socialist" &amp; "Workers'"?</strong> To win over industrial workers and lower-income Germans who might otherwise back Social Democrats (SPD) or Communists (KPD).</li>
+                                <li><strong>Hitler's True Priorities:</strong> Hitler used the word "Socialist" as a tactical hook for workers, while prioritizing extreme nationalism, racial antisemitism, and territorial expansion over Marxist class equality.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             SECTION 3: HITLER'S SEIZURE OF LEADERSHIP (JULY 1921) & FÜHRERPRINZIP
+             ================================================================== -->
+        <section id="sec-leadership" class="section-block" aria-labelledby="lead-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="ci"></span>
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="kicker">July 1921 &bull; Party Crisis &amp; Authoritarian Control</span>
+                    </div>
+                    <h2 id="lead-heading" class="section-title">3. Hitler's Leadership of the Party (July 1921) &amp; the Führerprinzip</h2>
+                    <p class="section-subtitle">How a summer 1921 power struggle in Munich allowed Hitler to force through dictatorial control as party chairman—replacing committee debate with top-down command.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <div class="crisis-banner">
+                    <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                        The July 1921 Munich Leadership Crisis
+                    </div>
+                    <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;margin-bottom:0.45rem;">
+                        "All or Nothing": How Hitler Forced Through Dictatorial Authority
+                    </h3>
+                    <p style="font-size:0.93rem;color:var(--ink-charcoal);">
+                        By mid-1921, Hitler's booming rallies had swelled NSDAP membership to over 3,000, but some founding committee members (including Anton Drexler) grew wary of Hitler's dominance and explored merging with rival Bavarian nationalist groups. Away in Berlin, Hitler learned of the talks, rushed back to Munich, and <strong>resigned</strong> in fury. Realizing that without Hitler's crowd-pulling speeches the party would shrink back to obscurity, members panicked and recalled him—agreeing in <strong>July 1921</strong> to make Hitler <strong>first chairman (<em>Vorsitzender</em>)</strong> with sweeping, virtually dictatorial powers.
+                    </p>
+                </div>
+
+                <!-- Side-by-Side Comparison: Early DAP vs Hitler's NSDAP -->
+                <div class="leadership-grid">
+                    <div class="leader-col">
+                        <div style="font-family:var(--font-mono);font-size:0.67rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);margin-bottom:0.2rem;">
+                            1919 – Early 1921
+                        </div>
+                        <h3>Early DAP Committee Structure</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Shared Committee Decisions:</strong> Power rested with a small group of Munich founders and committee members who debated policy and strategy collectively.</li>
+                            <li><strong>Modest Scale &amp; Reach:</strong> Focused heavily on local Munich meetings with limited funds and a small membership base.</li>
+                            <li><strong>Vulnerable to Rival Mergers:</strong> Committee leaders could negotiate alliances or mergers with other nationalist circles without Hitler's sole veto.</li>
+                        </ul>
+                    </div>
+
+                    <div class="leader-col post-1921">
+                        <div style="font-family:var(--font-mono);font-size:0.67rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.2rem;">
+                            July 1921 Onwards
+                        </div>
+                        <h3>Hitler's Centralized NSDAP &amp; Führerprinzip</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Führerprinzip ("Leader Principle"):</strong> Authority flowed strictly downward from the leader—Hitler made key strategic decisions, controlled speakers and agendas, and demanded unquestioning obedience.</li>
+                            <li><strong>No Committee Votes Against Hitler:</strong> Hitler could appoint or remove subordinates and overrule internal opposition, turning the party into a personal movement.</li>
+                            <li><strong>Blueprint for Nazi Rule:</strong> This 1921 party model established the authoritarian leadership style Hitler later applied across Nazi Germany.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Key Early Figures Strip -->
+                <div class="key-figures-strip" aria-label="Key Early Figures in the NSDAP">
+                    <div class="figure-badge-card">
+                        <div class="figure-name">Anton Drexler</div>
+                        <div class="figure-role">DAP Co-Founder</div>
+                        <div class="figure-note">Helped launch the DAP in 1919 and co-presented the 25 Points in 1920, but was sidelined as Hitler took supreme command in July 1921.</div>
+                    </div>
+                    <div class="figure-badge-card">
+                        <div class="figure-name">Dietrich Eckart</div>
+                        <div class="figure-role">Mentor &amp; Editor</div>
+                        <div class="figure-note">Well-connected nationalist writer and editor of the <em>Völkischer Beobachter</em> who introduced Hitler to Munich society and helped fund early party media.</div>
+                    </div>
+                    <div class="figure-badge-card">
+                        <div class="figure-name">Ernst Röhm</div>
+                        <div class="figure-role">Army &amp; Paramilitary Link</div>
+                        <div class="figure-note">Bavarian army officer with ties to <em>Freikorps</em> and paramilitary networks who helped supply weapons, recruits, and street muscle to the early movement.</div>
+                    </div>
+                    <div class="figure-badge-card">
+                        <div class="figure-name">Hermann Esser</div>
+                        <div class="figure-role">Aggressive Propagandist</div>
+                        <div class="figure-note">Loud, controversial Munich agitator and speaker who allied closely with Hitler during the July 1921 crisis to push out rival moderates.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             SECTION 4: THE STURMABTEILUNG (SA / 'STORMTROOPERS', 1920–1922)
+             ================================================================== -->
+        <section id="sec-sa" class="section-block" aria-labelledby="sa-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="ci"></span>
+                        <span class="tr"></span>
+                        <span class="kicker">1920–1922 &bull; Paramilitary Muscle &amp; Street Politics</span>
+                    </div>
+                    <h2 id="sa-heading" class="section-title">4. The Sturmabteilung (SA / 'Stormtroopers'): Protection &amp; Disruption</h2>
+                    <p class="section-subtitle">Formed from former Freikorps soldiers, brawlers, and Munich street fighters (initially organized around 1920–21 as stewards/gymnastic squads and named the SA), the Stormtroopers gave the NSDAP physical force.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- Interactive Dual-Role Focus Bar -->
+                <div class="sa-mode-tabs" role="group" aria-label="Highlight SA role">
+                    <button class="sa-tab-btn active" data-sa="both">Show Both Core Functions</button>
+                    <button class="sa-tab-btn" data-sa="protect">Focus: Protective Organisation</button>
+                    <button class="sa-tab-btn" data-sa="disrupt">Focus: Purposefully Disruptive Force</button>
+                </div>
+
+                <div class="sa-role-grid">
+                    <!-- Protective Role -->
+                    <div class="sa-card" id="sa-card-protect">
+                        <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);margin-bottom:0.2rem;">
+                            Function I &bull; Rally Security &amp; Order
+                        </div>
+                        <h3>Protective Organisation for the NSDAP</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Guarding Speakers &amp; Halls:</strong> SA squads patrolled doors, aisles, and platforms at NSDAP beer-hall meetings so Hitler and party speakers could address packed audiences without fear.</li>
+                            <li><strong>Ejecting Hecklers &amp; Rivals:</strong> When socialist or communist hecklers shouted down speakers, SA brawlers physically threw them out—often violently—enforcing "order" inside the hall.</li>
+                            <li><strong>Projecting Strength:</strong> Uniformed/militant stewards made the NSDAP look disciplined, tough, and capable of defending itself in turbulent post-war streets.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Disruptive Role -->
+                    <div class="sa-card disruptive" id="sa-card-disrupt">
+                        <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.2rem;">
+                            Function II &bull; Street Intimidation &amp; Chaos
+                        </div>
+                        <h3>Purposefully Disruptive Force in German Politics</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Breaking Up Rival Meetings:</strong> SA squads marched into meetings held by rival parties—especially Social Democrats (SPD) and Communists (KPD)—to shout down speakers, start brawls, and shut events down.</li>
+                            <li><strong>Street Marches &amp; Intimidation:</strong> Parading through working-class and rival districts signaled that the NSDAP contested the streets aggressively rather than relying only on speeches.</li>
+                            <li><strong>Undermining Weimar Credibility:</strong> Constant street clashes and political disorder made the Weimar government appear weak and unable to keep peace, while advertising the NSDAP as ruthless and active.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Tactics & Consequences Matrix -->
+                <div class="sa-matrix-grid">
+                    <div class="sa-tactic-box">
+                        <div class="sa-tactic-title">Recruits &amp; Background</div>
+                        <p style="font-size:0.86rem;color:var(--ink-charcoal);">
+                            Drew heavily on bitter ex-soldiers, <em>Freikorps</em> fighters, unemployed youths, and street brawlers accustomed to violence after WWI.
+                        </p>
+                    </div>
+                    <div class="sa-tactic-box">
+                        <div class="sa-tactic-title">Tactics Used (1920–1922)</div>
+                        <p style="font-size:0.86rem;color:var(--ink-charcoal);">
+                            Bouncers/stewards at rallies, coordinated heckling, rubber truncheons/fists, intimidating marches, and clashes with rival political groups.
+                        </p>
+                    </div>
+                    <div class="sa-tactic-box">
+                        <div class="sa-tactic-title">Political Consequence</div>
+                        <p style="font-size:0.86rem;color:var(--ink-charcoal);">
+                            Made the NSDAP a feared force in Munich—attracting militant recruits, but also earning a reputation for thuggery and political violence.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="exam-callout">
+                    <strong>GCSE Exam Tip (Explain / Importance Questions):</strong> Always link the SA to <em>both</em> defense and offense: the SA protected NSDAP meetings so Hitler could build his reputation as a powerful orator, while purposefully disrupting rivals and spreading street intimidation in Munich politics.
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             SECTION 5: INTERACTIVE CHRONOLOGICAL TIMELINE (1919–1922)
+             ================================================================== -->
+        <section id="sec-timeline" class="section-block" aria-labelledby="tl-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="tr"></span>
+                        <span class="sq"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Chronology &bull; Key Milestones (1919–1922)</span>
+                    </div>
+                    <h2 id="tl-heading" class="section-title">5. Interactive Timeline: Early Nazi Party (1919–1922)</h2>
+                    <p class="section-subtitle">Select any milestone below to review how the party formed, defined its ideology, centralized under Hitler, and built paramilitary muscle before 1923.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <div class="tl-nodes-grid" role="tablist" aria-label="Milestones 1919 to 1922">
+                    <button class="tl-node-btn active" data-tl="0" role="tab" aria-selected="true">
+                        <span class="tl-yr">Sept 1919</span>
+                        <span class="tl-short">Army Agent &amp; Joins DAP</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="1" role="tab" aria-selected="false">
+                        <span class="tl-yr">Feb 1920</span>
+                        <span class="tl-short">25 Points &amp; NSDAP Name</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="2" role="tab" aria-selected="false">
+                        <span class="tl-yr">1920–1921</span>
+                        <span class="tl-short">Press &amp; Early SA Squads</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="3" role="tab" aria-selected="false">
+                        <span class="tl-yr">July 1921</span>
+                        <span class="tl-short">Leadership Crisis &amp; Chairman</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="4" role="tab" aria-selected="false">
+                        <span class="tl-yr">1921–1922</span>
+                        <span class="tl-short">Mass Rallies &amp; Street Force</span>
+                    </button>
+                </div>
+
+                <div class="tl-detail-grid" id="tl-detail-box">
+                    <!-- Populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="editorial-footer">
+        <div class="container footer-flex">
+            <div>
+                <div style="font-family:var(--font-serif);font-weight:900;font-size:1.1rem;color:#FFFDF7;">
+                    Early Development of the Nazi Party, 1920–1922 &bull; Interactive Study Broadsheet
+                </div>
+                <div style="font-size:0.8rem;color:#B8AFA0;margin-top:0.2rem;">
+                    GCSE History &bull; Weimar &amp; Nazi Germany &bull; DAP to NSDAP, 25-Point Programme, July 1921 &amp; SA
+                </div>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.72rem;color:var(--accent-gold);">
+                DAP &rarr; NSDAP &bull; 25 POINTS &bull; FÜHRERPRINZIP &bull; SA
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* ======================================================================
+           1. PROPAGANDA DIAGRAM INTERACTION (SECTION 1)
+           ====================================================================== */
+        const propagandaDetails = {
+            branding: "<strong>Propaganda Principle — Visual Branding:</strong> Hitler insisted on stark red, white, and black posters and banners so rallies stood out immediately in smoke-filled Munich beer halls and street advertisements.",
+            venues: "<strong>Propaganda Principle — Large Beer Halls &amp; Press:</strong> Moving beyond tiny back rooms, Hitler staged rallies in large Munich beer halls and promoted them through newspapers, including the party's <em>Völkischer Beobachter</em>.",
+            oratory: "<strong>Propaganda Principle — Emotional Oratory:</strong> Hitler used dramatic pacing, volume, and repeated core slogans to stir anger and excitement among audiences feeling bitter after World War I.",
+            scapegoats: "<strong>Propaganda Principle — Scapegoating:</strong> Rather than nuanced policy debate, Hitler offered simple blame targets—attacking the Treaty of Versailles, Communists, and Jews—to unite grievances behind the party."
+        };
+
+        document.querySelectorAll('.prop-node').forEach(node => {
+            node.addEventListener('click', () => {
+                const key = node.getAttribute('data-prop');
+                const noteEl = document.getElementById('propaganda-note');
+                if (noteEl && propagandaDetails[key]) {
+                    noteEl.innerHTML = propagandaDetails[key];
+                }
+                notifyIframeHeight();
+            });
+        });
+
+        /* ======================================================================
+           2. TWENTY-FIVE POINT PROGRAMME FILTER & INSPECTOR (SECTION 2)
+           ====================================================================== */
+        const programmeDetails = [
+            {
+                meta: "Programme Inspector • Points 1–2",
+                title: "Abolishing the Treaty of Versailles & Greater Germany",
+                body: "Demanded overturning the 1919 Treaty of Versailles—which Germans blamed for territorial losses, military restrictions, and war guilt—and uniting ethnic Germans into a single 'Greater Germany' (Großdeutschland).",
+                link: "Appealed strongly to ex-soldiers and nationalists who viewed the Weimar government as traitors for accepting Versailles."
+            },
+            {
+                meta: "Programme Inspector • Point 3",
+                title: "Living Space (Lebensraum) & Land/Colonies",
+                body: "Called for 'land and territory' (Lebensraum, or living space) to feed Germany's growing population and provide areas for resettlement—a demand that became central to Hitler's later foreign policy and expansionism.",
+                link: "Connects early 1920 party ideology directly to aggressive territorial expansion later in the Nazi era."
+            },
+            {
+                meta: "Programme Inspector • Points 4–8",
+                title: "Racial Citizenship & Policies Against Jews",
+                body: "Declared that only people of 'German blood' could be citizens of the nation, meaning no Jew could be a German citizen. It sought to bar Jews from public office and newspapers and halt further non-German immigration.",
+                link: "Shows that extreme racial antisemitism was written into the party's official manifesto from the very beginning in February 1920."
+            },
+            {
+                meta: "Programme Inspector • Points 11–14",
+                title: "Ending 'Unearned Income' & Profit-Sharing",
+                body: "Targeted what the programme called 'unearned income' (such as interest or financial speculation) and called for profit-sharing in large industrial enterprises and land reform for national needs.",
+                link: "Designed to attract workers and struggling small producers who resented big banks, profiteers, and war wealth."
+            },
+            {
+                meta: "Programme Inspector • Points 15–20",
+                title: "Pensions, Small Business Support & Education",
+                body: "Promised generous old-age pensions, protection for small shopkeepers and artisans against giant department stores, and schools shaped by nationalist values.",
+                link: "Blended social welfare promises with traditionalist appeals to Germany's lower-middle class (Mittelstand)."
+            },
+            {
+                meta: "Programme Inspector • Points 22–25",
+                title: "People's Force & Strong Central Authority",
+                body: "Called for abolishing the small professional/mercenary army set by Versailles in favor of a national force, alongside a strong central state authority in Germany.",
+                link: "Rejected both Versailles disarmament and weak, fragmented democratic politics."
+            }
+        ];
+
+        function selectProgrammePoint(idx) {
+            const detail = programmeDetails[idx];
+            if (!detail) return;
+
+            document.querySelectorAll('.point-card').forEach(card => {
+                card.classList.toggle('selected', Number(card.getAttribute('data-idx')) === idx);
+            });
+
+            const inspector = document.getElementById('programme-inspector');
+            if (inspector) {
+                inspector.innerHTML = `
+                    <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                        ${detail.meta}
+                    </div>
+                    <h3 style="font-family:var(--font-serif);font-size:1.25rem;font-weight:900;margin-bottom:0.5rem;">
+                        ${detail.title}
+                    </h3>
+                    <p style="font-size:0.9rem;color:var(--ink-charcoal);margin-bottom:0.65rem;">
+                        ${detail.body}
+                    </p>
+                    <div style="background:var(--bg-card);border:1px solid var(--rule-light);border-radius:6px;padding:0.65rem 0.8rem;font-size:0.84rem;color:var(--ink-muted);">
+                        <strong>GCSE Link:</strong> ${detail.link}
+                    </div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.point-card').forEach(card => {
+            const onSelect = () => selectProgrammePoint(Number(card.getAttribute('data-idx')));
+            card.addEventListener('click', onSelect);
+            card.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    onSelect();
+                }
+            });
+        });
+
+        document.querySelectorAll('.filter-btn[data-prog]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn[data-prog]').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-prog');
+                document.querySelectorAll('.point-card').forEach(card => {
+                    const cat = card.getAttribute('data-cat');
+                    card.style.display = (filter === 'all' || filter === cat) ? 'flex' : 'none';
+                });
+                notifyIframeHeight();
+            });
+        });
+
+        /* ======================================================================
+           3. SA DUAL-ROLE FOCUS TOGGLE (SECTION 4)
+           ====================================================================== */
+        document.querySelectorAll('.sa-tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.sa-tab-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const mode = btn.getAttribute('data-sa');
+                const protectCard = document.getElementById('sa-card-protect');
+                const disruptCard = document.getElementById('sa-card-disrupt');
+
+                if (protectCard && disruptCard) {
+                    protectCard.classList.toggle('dimmed', mode === 'disrupt');
+                    disruptCard.classList.toggle('dimmed', mode === 'protect');
+                }
+                notifyIframeHeight();
+            });
+        });
+
+        /* ======================================================================
+           4. INTERACTIVE TIMELINE 1919–1922 (SECTION 5)
+           ====================================================================== */
+        const timelineItems = [
+            {
+                badge: "September 1919 • Munich",
+                title: "Sept 1919: Hitler Investigates & Joins the Small DAP",
+                copy: "Working for Bavarian Army Intelligence (Reichswehr), Hitler attended a meeting of Anton Drexler's tiny German Workers' Party (DAP) in Munich. After speaking forcefully against a rival speaker, Hitler was invited to join, became member #555 (in early party numbering), and soon took over propaganda and recruitment.",
+                exam: "Marks Hitler's shift from soldier/informant to political agitator inside a fringe Munich group with fewer than a hundred members."
+            },
+            {
+                badge: "February 1920 • Hofbräuhaus",
+                title: "Feb 1920: Twenty-Five Point Programme & Renaming to NSDAP",
+                copy: "At a large Munich beer-hall meeting on 24 February 1920, the party announced its Twenty-Five Point Programme—demanding the abolition of the Treaty of Versailles, living space (Lebensraum), and anti-Jewish citizenship rules—and renamed itself the National Socialist German Workers' Party (NSDAP).",
+                exam: "Shows how the party combined extreme nationalism, antisemitism, and worker-targeted slogans to broaden its appeal beyond a tiny club."
+            },
+            {
+                badge: "1920–1921 • Media & Paramilitary Roots",
+                title: "1920–1921: Völkischer Beobachter & Early Stormtrooper Squads",
+                copy: "The NSDAP acquired the Völkischer Beobachter newspaper (late 1920), giving Hitler a regular press outlet alongside bold posters and beer-hall rallies. Simultaneously, militant stewards and ex-Freikorps fighters organized into protective and disruptive squads that became the SA (Sturmabteilung).",
+                exam: "Demonstrates that Hitler paired persuasion (press and speeches) with physical force (SA brawlers) from the start."
+            },
+            {
+                badge: "July 1921 • Party Power Struggle",
+                title: "July 1921: Leadership Crisis & Hitler Becomes Party Chairman",
+                copy: "When committee members pursued rival merger talks in Munich, Hitler resigned and demanded supreme control. Forced to choose between losing Hitler's crowd appeal or surrendering power, the party made Hitler chairman (Vorsitzender) in July 1921 with sweeping authority—cementing the Führerprinzip.",
+                exam: "A turning point in party organization: Hitler ended committee-style rivalry and established top-down leader control."
+            },
+            {
+                badge: "1921–1922 • Munich Street Profile",
+                title: "1921–1922: Mass Beer-Hall Rallies & Violent Disruption",
+                copy: "By 1922, Hitler's fiery speeches drew large Munich crowds while the SA guarded NSDAP meetings and violently broke up rival socialist and communist gatherings—giving the NSDAP a loud, aggressive profile in Bavaria ahead of the 1923 crisis.",
+                exam: "Explains how the NSDAP became a prominent extremist force in Munich even before hyperinflation and the 1923 Munich Putsch."
+            }
+        ];
+
+        function renderTimelineNode(index) {
+            const item = timelineItems[index];
+            if (!item) return;
+
+            document.querySelectorAll('.tl-node-btn').forEach((btn, i) => {
+                const active = i === index;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const box = document.getElementById('tl-detail-box');
+            if (box) {
+                box.innerHTML = `
+                    <div>
+                        <span class="tl-badge">${item.badge}</span>
+                        <h3 class="tl-heading">${item.title}</h3>
+                        <p class="tl-copy">${item.copy}</p>
+                    </div>
+                    <aside class="tl-exam-box">
+                        <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.35rem;">
+                            GCSE Significance
+                        </div>
+                        <p style="font-size:0.88rem;color:var(--ink-charcoal);line-height:1.5;">
+                            ${item.exam}
+                        </p>
+                    </aside>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.tl-node-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                renderTimelineNode(Number(btn.getAttribute('data-tl')));
+            });
+        });
+
+        /* ======================================================================
+           5. GOOGLE SITES IFRAME HEIGHT SAFEGUARD (ResizeObserver + postMessage)
+           ====================================================================== */
+        function notifyIframeHeight() {
+            try {
+                if (window.parent && window.parent !== window) {
+                    const height = Math.ceil(document.documentElement.scrollHeight);
+                    window.parent.postMessage({ type: 'setHeight', height: height }, '*');
+                }
+            } catch (e) {
+                // Ignore cross-origin parent restrictions
+            }
+        }
+
+        if (typeof ResizeObserver !== 'undefined') {
+            const observer = new ResizeObserver(() => notifyIframeHeight());
+            if (document.body) {
+                observer.observe(document.body);
+            }
+        }
+        window.addEventListener('load', notifyIframeHeight);
+
+        // Initialize default interactive states
+        selectProgrammePoint(0);
+        renderTimelineNode(0);
+    </script>
+</body>
+</html>

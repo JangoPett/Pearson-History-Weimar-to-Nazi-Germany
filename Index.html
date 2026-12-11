@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weimar and Nazi Germany, 1918–1939: Curriculum Index &amp; Broadsheet Hub — Edexcel GCSE Paper 31</title>
+    <!-- Google Fonts: Playfair Display, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           1. ARCHIVAL 1920s BROADSHEET + BAUHAUS TOKENS & GOOGLE SITES SAFE FLOW
+           ========================================================================== */
+        :root {
+            --bg-paper: #F4EFE6;
+            --bg-paper-dark: #E8E0D2;
+            --bg-card: #FAF7F2;
+            --ink: #181715;
+            --ink-charcoal: #2D2A26;
+            --ink-muted: #57524A;
+            --ink-faint: #847B6F;
+            --rule-light: #CFC4B0;
+            --rule-heavy: #181715;
+
+            --accent-crimson: #9E2A2B;
+            --accent-crimson-soft: rgba(158, 42, 43, 0.11);
+            --accent-gold: #C88A2E;
+            --accent-gold-soft: rgba(200, 138, 46, 0.16);
+            --accent-blue: #1D4E6E;
+            --accent-blue-soft: rgba(29, 78, 110, 0.12);
+            --accent-green: #2E5A44;
+            --accent-green-soft: rgba(46, 90, 68, 0.12);
+
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+
+            --shadow-card: 0 4px 16px rgba(24, 23, 21, 0.06), 0 1px 3px rgba(24, 23, 21, 0.08);
+            --shadow-elevated: 0 12px 26px rgba(24, 23, 21, 0.14);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 14px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            height: auto;
+            min-height: 0;
+        }
+
+        body {
+            background-color: var(--bg-paper);
+            color: var(--ink);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.62;
+            -webkit-font-smoothing: antialiased;
+            background-image: radial-gradient(rgba(24, 23, 21, 0.045) 1px, transparent 0);
+            background-size: 24px 24px;
+            display: flow-root;
+        }
+
+        /* Prevent Grid & Flex blowout inside constrained Google Sites iframes */
+        .hero-metrics-grid > *,
+        .timeline-feature-grid > *,
+        .subtopics-grid > *,
+        .exam-grid > * {
+            min-width: 0;
+        }
+
+        /* Top Weimar/Nazi Tricolor & Bauhaus Accent Bar */
+        .masthead-ribbon {
+            display: flex;
+            width: 100%;
+            height: 9px;
+        }
+        .masthead-ribbon span:nth-child(1) { flex: 2; background: #181715; }
+        .masthead-ribbon span:nth-child(2) { flex: 2; background: #9E2A2B; }
+        .masthead-ribbon span:nth-child(3) { flex: 2; background: #C88A2E; }
+        .masthead-ribbon span:nth-child(4) { flex: 1; background: #1D4E6E; }
+
+        .container {
+            width: 100%;
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+            min-width: 0;
+        }
+
+        .section-block {
+            margin-top: 3rem;
+            position: relative;
+            clear: both;
+        }
+
+        .bauhaus-shapes {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 0.45rem;
+        }
+        .bauhaus-shapes .sq { width: 10px; height: 10px; background: var(--accent-crimson); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .ci { width: 10px; height: 10px; border-radius: 50%; background: var(--accent-blue); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .tr {
+            width: 0; height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-bottom: 10px solid var(--accent-gold);
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .kicker {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            margin-left: 4px;
+        }
+
+        .grade-badge {
+            display: inline-block;
+            font-family: var(--font-mono);
+            font-size: 0.65rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.22rem 0.55rem;
+            border-radius: 4px;
+            background: var(--accent-gold-soft);
+            color: #7D510E;
+            border: 1px solid rgba(200, 138, 46, 0.45);
+        }
+
+        /* ==========================================================================
+           2. MASTHEAD, METRICS STRIP & QUICK-JUMP PILLS
+           ========================================================================== */
+        .hero-masthead {
+            background: var(--bg-card);
+            border-bottom: 3px solid var(--ink);
+            padding: 1.85rem 0 2.45rem;
+            margin-bottom: 2rem;
+            display: flow-root;
+        }
+
+        .archival-dateline {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem 1.2rem;
+            padding-bottom: 0.75rem;
+            margin-bottom: 1.35rem;
+            border-bottom: 1px solid var(--rule-light);
+            font-family: var(--font-mono);
+            font-size: 0.71rem;
+            font-weight: 600;
+            color: var(--ink-muted);
+        }
+
+        .hero-headline {
+            font-family: var(--font-serif);
+            font-size: clamp(2.1rem, 4.2vw, 3.5rem);
+            font-weight: 900;
+            line-height: 1.07;
+            letter-spacing: -0.025em;
+            margin: 0.35rem 0 0.85rem;
+            overflow-wrap: break-word;
+        }
+
+        .hero-headline .hl-crimson { color: var(--accent-crimson); }
+        .hero-headline .hl-gold { color: var(--accent-gold); font-style: italic; }
+
+        .hero-lead {
+            font-size: 1.02rem;
+            color: var(--ink-charcoal);
+            max-width: 82ch;
+            margin-bottom: 1.45rem;
+        }
+
+        .hero-metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.95rem;
+            margin-bottom: 1.45rem;
+        }
+
+        .metric-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 0.95rem 1.05rem;
+            box-shadow: var(--shadow-card);
+        }
+
+        .metric-card.gold { border-top-color: var(--accent-gold); }
+        .metric-card.crimson { border-top-color: var(--accent-crimson); }
+        .metric-card.green { border-top-color: var(--accent-green); }
+
+        .metric-tag {
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+            letter-spacing: 0.05em;
+        }
+
+        .metric-val {
+            font-family: var(--font-serif);
+            font-size: 1.42rem;
+            font-weight: 900;
+            color: var(--ink);
+            line-height: 1.15;
+            margin: 0.2rem 0;
+        }
+
+        .metric-desc {
+            font-size: 0.81rem;
+            color: var(--ink-muted);
+            line-height: 1.4;
+        }
+
+        .jump-pills-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .jump-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background: var(--bg-paper-dark);
+            color: var(--ink);
+            border: 1.5px solid var(--ink);
+            border-radius: 999px;
+            padding: 0.44rem 0.92rem;
+            font-family: var(--font-mono);
+            font-size: 0.71rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .jump-pill:hover {
+            background: var(--ink);
+            color: var(--bg-card);
+            transform: translateY(-1px);
+        }
+
+        /* ==========================================================================
+           3. FEATURED MASTER OVERVIEW TIMELINE BANNER CARD
+           ========================================================================== */
+        .timeline-feature-card {
+            background: var(--bg-card);
+            border: 2.5px solid var(--ink);
+            border-left: 10px solid var(--accent-crimson);
+            border-radius: var(--radius-lg);
+            padding: 1.6rem 1.75rem;
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .timeline-feature-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.85fr);
+            gap: 1.5rem;
+            align-items: center;
+        }
+
+        .timeline-cta-box {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-md);
+            padding: 1.2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        /* Clean, high-contrast text link styling */
+        .primary-text-link {
+            display: inline-block;
+            font-family: var(--font-serif);
+            font-size: 1.15rem;
+            font-weight: 900;
+            color: var(--accent-crimson);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 4px;
+            line-height: 1.3;
+            transition: color 0.18s ease;
+        }
+
+        .primary-text-link:hover {
+            color: var(--ink);
+        }
+
+        /* ==========================================================================
+           4. KEY TOPIC FILTER & KEYWORD SEARCH BAR
+           ========================================================================== */
+        .filter-bar-shell {
+            background: var(--bg-card);
+            border: 2px solid var(--ink);
+            border-radius: var(--radius-lg);
+            padding: 1.2rem 1.4rem;
+            margin-top: 2rem;
+            box-shadow: var(--shadow-card);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.9rem;
+        }
+
+        .kt-filter-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+        }
+
+        .kt-filter-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: 999px;
+            padding: 0.44rem 0.88rem;
+            font-family: var(--font-mono);
+            font-size: 0.71rem;
+            font-weight: 800;
+            color: var(--ink);
+            cursor: pointer;
+            transition: all 0.18s ease;
+        }
+
+        .kt-filter-btn:hover {
+            background: var(--bg-paper-dark);
+        }
+
+        .kt-filter-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+        }
+
+        .directory-search {
+            flex: 1 1 280px;
+            max-width: 420px;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-sm);
+            padding: 0.54rem 0.85rem;
+            font-family: var(--font-sans);
+            font-size: 0.9rem;
+            color: var(--ink);
+        }
+
+        .directory-search:focus {
+            outline: 2px solid var(--accent-blue);
+            outline-offset: 1px;
+        }
+
+        /* ==========================================================================
+           5. KEY TOPIC CURRICULUM SECTIONS & EDITABLE TEXT-LINK CARDS
+           ========================================================================== */
+        .kt-section {
+            margin-top: 2.65rem;
+        }
+
+        .kt-section-header {
+            border-top: 3px solid var(--ink);
+            border-bottom: 1.5px solid var(--rule-light);
+            padding: 1.05rem 0;
+            margin-bottom: 1.35rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 0.8rem;
+        }
+
+        .kt-section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+            font-weight: 900;
+            line-height: 1.14;
+            letter-spacing: -0.02em;
+        }
+
+        .kt-section-desc {
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 0.98rem;
+            color: var(--ink-muted);
+            margin-top: 0.25rem;
+        }
+
+        .subtopics-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.15rem;
+        }
+
+        .subtopic-card {
+            background: var(--bg-card);
+            border: 1.5px solid var(--ink);
+            border-top: 6px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1.25rem 1.35rem;
+            box-shadow: var(--shadow-card);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 0.85rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .subtopic-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .subtopic-card.kt2 { border-top-color: var(--accent-gold); }
+        .subtopic-card.kt3 { border-top-color: var(--accent-crimson); }
+        .subtopic-card.kt4 { border-top-color: var(--accent-green); }
+
+        .subtopic-code-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.4rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .subtopic-code {
+            font-family: var(--font-mono);
+            font-size: 0.69rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--accent-blue);
+        }
+
+        .subtopic-card.kt2 .subtopic-code { color: #8A5A00; }
+        .subtopic-card.kt3 .subtopic-code { color: var(--accent-crimson); }
+        .subtopic-card.kt4 .subtopic-code { color: var(--accent-green); }
+
+        .subtopic-years {
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+            font-weight: 700;
+            background: var(--bg-paper-dark);
+            color: var(--ink);
+            padding: 0.14rem 0.48rem;
+            border-radius: 4px;
+        }
+
+        /* Editable Text Link Heading inside each Sub-Topic Card */
+        .topic-link {
+            font-family: var(--font-serif);
+            font-size: 1.24rem;
+            font-weight: 900;
+            line-height: 1.22;
+            color: var(--ink);
+            text-decoration: underline;
+            text-decoration-color: var(--accent-crimson);
+            text-decoration-thickness: 2px;
+            text-underline-offset: 4px;
+            display: inline-block;
+            margin-bottom: 0.55rem;
+            transition: color 0.18s ease;
+        }
+
+        .topic-link:hover {
+            color: var(--accent-crimson);
+        }
+
+        .subtopic-summary {
+            font-size: 0.89rem;
+            color: var(--ink-charcoal);
+            line-height: 1.54;
+        }
+
+        .subtopic-footer-bar {
+            padding-top: 0.7rem;
+            border-top: 1px solid var(--rule-light);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .inline-open-link {
+            font-family: var(--font-mono);
+            font-size: 0.73rem;
+            font-weight: 800;
+            color: var(--accent-blue);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .inline-open-link:hover {
+            color: var(--accent-crimson);
+        }
+
+        .extra-link-row {
+            margin-top: 0.35rem;
+            font-size: 0.84rem;
+        }
+
+        /* ==========================================================================
+           6. PAPER 31 EXAM ASSESSMENT GUIDE & SPECIFICATION BOUNDARY STRIP
+           ========================================================================== */
+        .exam-panel {
+            background: var(--bg-card);
+            border: 2px solid var(--ink);
+            border-radius: var(--radius-lg);
+            padding: 1.6rem;
+            box-shadow: var(--shadow-card);
+        }
+
+        .exam-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.95rem;
+            margin-top: 1.1rem;
+        }
+
+        .exam-q-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 0.95rem 1rem;
+        }
+
+        .exam-q-card:nth-child(2) { border-left-color: var(--accent-blue); }
+        .exam-q-card:nth-child(3) { border-left-color: var(--accent-gold); }
+        .exam-q-card:nth-child(4) { border-left-color: var(--accent-green); }
+
+        .exam-q-tag {
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            margin-bottom: 0.25rem;
+        }
+
+        .exam-q-title {
+            font-family: var(--font-serif);
+            font-size: 1.05rem;
+            font-weight: 900;
+            margin-bottom: 0.35rem;
+        }
+
+        .exam-q-desc {
+            font-size: 0.83rem;
+            color: var(--ink-charcoal);
+            line-height: 1.46;
+        }
+
+        /* ==========================================================================
+           7. FOOTER & RESPONSIVE BREAKPOINTS (<=1024px & <=640px)
+           ========================================================================== */
+        .editorial-footer {
+            background: var(--ink);
+            color: var(--bg-paper-dark);
+            border-top: 5px solid var(--accent-crimson);
+            margin-top: 3.5rem;
+            padding: 2rem 0;
+        }
+
+        .footer-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-metrics-grid,
+            .exam-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .timeline-feature-grid,
+            .subtopics-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-metrics-grid,
+            .exam-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Weimar/Nazi Tricolor & Bauhaus Accent Bar -->
+    <div class="masthead-ribbon" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- ======================================================================
+         1. BROADSHEET MASTHEAD & COURSE OVERVIEW METRICS
+         ====================================================================== -->
+    <header class="hero-masthead" id="top">
+        <div class="container">
+            <div class="archival-dateline">
+                <span>CURRICULUM INDEX // PEARSON EDEXCEL GCSE (9–1) HISTORY OPTION 31</span>
+                <span>WEIMAR AND NAZI GERMANY, 1918–1939 &bull; INTERACTIVE BROADSHEET ARCHIVE</span>
+                <span>4 KEY TOPICS &bull; 16 SUB-TOPICS &bull; MASTER TIMELINE</span>
+            </div>
+
+            <div class="bauhaus-shapes" aria-hidden="true">
+                <span class="sq"></span>
+                <span class="ci"></span>
+                <span class="tr"></span>
+                <span class="kicker">Modern Depth Study &bull; Complete Course Directory (1918–1939)</span>
+            </div>
+
+            <h1 class="hero-headline">
+                Weimar and <span class="hl-crimson">Nazi Germany</span>, 1918–1939: <span class="hl-gold">Curriculum Index</span> &amp; Broadsheet Hub
+            </h1>
+
+            <p class="hero-lead">
+                Welcome to the complete interactive study archive for <strong>Edexcel GCSE History Paper 31 (Weimar and Nazi Germany, 1918–39)</strong>. Use the links below to explore the master 1918–1939 chronological timeline or jump directly into any of the sixteen specification sub-topic broadsheets across Key Topics 1 to 4.
+            </p>
+
+            <!-- Course Metrics Strip -->
+            <div class="hero-metrics-grid" aria-label="Course Overview Metrics">
+                <div class="metric-card">
+                    <div class="metric-tag">Key Topic 1 &bull; 1918–1929</div>
+                    <div class="metric-val">Weimar Republic</div>
+                    <div class="metric-desc">Post-war revolution, Versailles, 1923 crises, Stresemann's Golden Years &amp; cultural change.</div>
+                </div>
+                <div class="metric-card gold">
+                    <div class="metric-tag">Key Topic 2 &bull; 1919–1933</div>
+                    <div class="metric-val">Rise of Hitler</div>
+                    <div class="metric-desc">NSDAP formation, Munich Putsch, the Great Depression &amp; 1932–33 political intrigue.</div>
+                </div>
+                <div class="metric-card crimson">
+                    <div class="metric-tag">Key Topic 3 &bull; 1933–1939</div>
+                    <div class="metric-val">Nazi Dictatorship</div>
+                    <div class="metric-desc">Enabling Act, Night of the Long Knives, SS/Gestapo police state, propaganda &amp; opposition.</div>
+                </div>
+                <div class="metric-card green">
+                    <div class="metric-tag">Key Topic 4 &bull; 1933–1939</div>
+                    <div class="metric-val">Life in Nazi Germany</div>
+                    <div class="metric-desc">Policies toward women, youth, employment &amp; escalating persecution of minorities.</div>
+                </div>
+            </div>
+
+            <!-- Quick-Jump Section Links -->
+            <nav class="jump-pills-row" aria-label="Jump to Curriculum Sections">
+                <a href="#overview-timeline" class="jump-pill">Master Timeline (1918–39)</a>
+                <a href="#key-topic-1" class="jump-pill">Key Topic 1 (1918–29)</a>
+                <a href="#key-topic-2" class="jump-pill">Key Topic 2 (1919–33)</a>
+                <a href="#key-topic-3" class="jump-pill">Key Topic 3 (1933–39)</a>
+                <a href="#key-topic-4" class="jump-pill">Key Topic 4 (1933–39)</a>
+                <a href="#exam-guide" class="jump-pill">Paper 31 Exam Guide</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ==================================================================
+             2. FEATURED MASTER OVERVIEW TIMELINE CARD
+             ================================================================== -->
+        <!-- ==================================================================
+             TEACHER EDITING GUIDE:
+             To link any page on your Google Site, simply replace the placeholder
+             href="#REPLACE-URL-..." value with your Google Sites page URL
+             (for example: href="https://sites.google.com/view/yoursite/timeline").
+             Keep target="_top" so clicking a link opens the full Google Site page!
+             ================================================================== -->
+        <section id="overview-timeline" aria-labelledby="timeline-card-heading">
+            <div class="timeline-feature-card">
+                <div class="timeline-feature-grid">
+                    <div>
+                        <div class="bauhaus-shapes" aria-hidden="true">
+                            <span class="sq"></span>
+                            <span class="tr"></span>
+                            <span class="ci"></span>
+                            <span class="kicker">Course-Wide Chronology &bull; All 21 Specification Milestones</span>
+                        </div>
+                        <h2 id="timeline-card-heading" style="font-family:var(--font-serif);font-size:1.68rem;font-weight:900;line-height:1.15;margin-bottom:0.5rem;">
+                            Master Overview Timeline: Weimar &amp; Nazi Germany (1918–1939)
+                        </h2>
+                        <p style="font-size:0.95rem;color:var(--ink-charcoal);line-height:1.56;">
+                            Trace every key event from the November 1918 Armistice and Kaiser's abdication through the 1923 Ruhr crisis, Stresemann's Golden Years, the 1929 Wall Street Crash, Hitler's 1933–34 dictatorship, the Nuremberg Laws, and the November 1938 <em>Kristallnacht</em> pogrom—complete with Key Topic filters, keyword search, and a side-by-side Turning Point Comparator.
+                        </p>
+                    </div>
+
+                    <div class="timeline-cta-box">
+                        <span class="grade-badge">Start Here &bull; Full Course Overview</span>
+                        <!-- EDITABLE LINK: Master Overview Timeline -->
+                        <a class="primary-text-link" href="Timeline.html" target="_self">
+                            Open the Interactive 1918–1939 Master Timeline &rarr;
+                        </a>
+                        <p style="font-size:0.81rem;color:var(--ink-muted);">
+                            Covers Key Topics 1, 2, 3 &amp; 4 in chronological sequence up to the September 1939 specification boundary.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             3. KEY TOPIC FILTER & KEYWORD SEARCH BAR
+             ================================================================== -->
+        <section aria-label="Filter Curriculum Directory">
+            <div class="filter-bar-shell">
+                <div class="kt-filter-group" role="group" aria-label="Filter by Key Topic">
+                    <button type="button" class="kt-filter-btn active" data-filter="all">All Key Topics (16)</button>
+                    <button type="button" class="kt-filter-btn" data-filter="kt1">Key Topic 1 (1918–29)</button>
+                    <button type="button" class="kt-filter-btn" data-filter="kt2">Key Topic 2 (1919–33)</button>
+                    <button type="button" class="kt-filter-btn" data-filter="kt3">Key Topic 3 (1933–39)</button>
+                    <button type="button" class="kt-filter-btn" data-filter="kt4">Key Topic 4 (1933–39)</button>
+                </div>
+
+                <input type="search" id="directory-search" class="directory-search" placeholder="Filter topics by keyword (e.g. Versailles, Hyperinflation, Munich, Gestapo, Youth, Minorities)..." aria-label="Filter sub-topics by keyword">
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             4. KEY TOPIC 1: THE WEIMAR REPUBLIC, 1918–29
+             ================================================================== -->
+        <section id="key-topic-1" class="kt-section" data-kt-section="kt1" aria-labelledby="kt1-heading">
+            <div class="kt-section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="ci"></span>
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="kicker">Key Topic 1 &bull; 1918–1929</span>
+                    </div>
+                    <h2 id="kt1-heading" class="kt-section-title">Key Topic 1: The Weimar Republic, 1918–29</h2>
+                    <p class="kt-section-desc">Fragile democratic origins, early uprisings and the 1923 crises, followed by Stresemann's recovery and Weimar cultural experimentation.</p>
+                </div>
+                <span class="grade-badge">4 Sub-Topic Broadsheets</span>
+            </div>
+
+            <div class="subtopics-grid">
+                <!-- Sub-topic 1.1 -->
+                <article class="subtopic-card" data-kt="kt1">
+                    <div>
+                        <div class="subtopic-code-row">
+                            <span class="subtopic-code">Key Topic 1.1 &bull; Origins</span>
+                            <span class="subtopic-years">1918–1919</span>
+                        </div>
+                        <!-- EDITABLE LINK: Key Topic 1.1 -->
+                        <a class="topic-link" href="#REPLACE-URL-KT1-1" target="_top">
+                            1.1 The Origins of the Republic, 1918–19
+                        </a>
+                        <p class="subtopic-summary">
+                            Post-war unrest, the Kaiser's abdication, the Armistice, and the new Weimar Constitution—evaluating universal suffrage and checks and balances against Proportional Representation and Article 48.
+                        </p>
+                    </div>
+                    <div class="subtopic-footer-bar">
+                        <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--ink-muted);">Abdication &bull; Constitution &bull; Article 48</span>
+                        <!-- EDITABLE LINK: Key Topic 1.1 -->
+                        <a class="inline-open-link" href="#REPLACE-URL-KT1-1" target="_top">Read Broadsheet &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Sub-topic 1.2 -->
+                <article class="subtopic-card" data-kt="kt1">
+                    <div>
+                        <div class="subtopic-code-row">
+                            <span class="subtopic-code">Key Topic 1.2 &bull; Early Challenges</span>
+                            <span class="subtopic-years">1919–1923</span>
+                        </div>
+                        <!-- EDITABLE LINK: Key Topic 1.2 -->
+                        <a class="topic-link" href="#REPLACE-URL-KT1-2" target="_top">
+                            1.2 Early Challenges to the Weimar Republic, 1919–23
+                        </a>
+                        <p class="subtopic-summary">
+                            The 'stab in the back' myth, the Treaty of Versailles, left-wing Spartacists, right-wing Freikorps and the Kapp Putsch, plus the 1923 Ruhr occupation and hyperinflation crisis.
+                        </p>
+                        <!-- Optional Secondary Link for 1923 Hyperinflation Deep-Dive -->
+                        <div class="extra-link-row">
+                            <!-- EDITABLE LINK: Optional 1923 Hyperinflation Deep-Dive -->
+                            <a class="inline-open-link" href="#REPLACE-URL-KT1-2B" target="_top">1.2b The Challenges of 1923: Ruhr &amp; Hyperinflation &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="subtopic-footer-bar">
+                        <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--ink-muted);">Versailles &bull; Kapp Putsch &bull; Hyperinflation</span>
+                        <!-- EDITABLE LINK: Key Topic 1.2 -->
+                        <a class="inline-open-link" href="#REPLACE-URL-KT1-2" target="_top">Read Broadsheet &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Sub-topic 1.3 -->
+                <article class="subtopic-card" data-kt="kt1">
+                    <div>
+                        <div class="subtopic-code-row">
+                            <span class="subtopic-code">Key Topic 1.3 &bull; Recovery</span>
+                            <span class="subtopic-years">1924–1929</span>
+                        </div>
+                        <!-- EDITABLE LINK: Key Topic 1.3 -->
+                        <a class="topic-link" href="#REPLACE-URL-KT1-3" target="_top">
+                            1.3 The 'Golden Years': Recovery of the Republic, 1924–29
+                        </a>
+                        <p class="subtopic-summary">
+                            Gustav Stresemann's economic and diplomatic recovery: the Rentenmark, the Dawes and Young Plans, US loans, the 1925 Locarno Pact, and Germany joining the League of Nations in 1926.
+                        </p>
+                    </div>
+                    <div class="subtopic-footer-bar">
+                        <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--ink-muted);">Stresemann &bull; Dawes Plan &bull; Locarno</span>
+                        <!-- EDITABLE LINK: Key Topic 1.3 -->
+                        <a class="inline-open-link" href="#REPLACE-URL-KT1-3" target="_top">Read Broadsheet &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Sub-topic 1.4 -->
+                <article class="subtopic-card" data-kt="kt1">
+                    <div>
+                        <div class="subtopic-code-row">
+                            <span class="subtopic-code">Key Topic 1.4 &bull; Society &amp; Culture</span>
+                            <span class="subtopic-years">1924–1929</span>
+                        </div>
+                        <!-- EDITABLE LINK: Key Topic 1.4 -->
+                        <a class="topic-link" href="#REPLACE-URL-KT1-4" target="_top">
+                            1.4 Changes in Society, 1924–29
+                        </a>
+                        <p class="subtopic-summary">
+                            Rising real wages, housing and unemployment insurance, new freedoms for Weimar women in work, politics and leisure, and avant-garde culture in Bauhaus architecture, art, and cinema.
+                        </p>
+                    </div>
+                    <div class="subtopic-footer-bar">
+                        <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--ink-muted);">Weimar Women &bull; Bauhaus &bull; Cinema</span>
+                        <!-- EDITABLE LINK: Key Topic 1.4 -->
+                        <a class="inline-open-link" href="#REPLACE-URL-KT1-4" target="_top">Read Broadsheet &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             5. KEY TOPIC 2: HITLER'S RISE TO POWER, 1919–33
+             ================================================================== -->
+        <section id="key-topic-2" class="kt-section" data-kt-section="kt2" aria-labelledby="kt2-heading">
+            <div class="kt-section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="tr"></span>
+                        <span class="sq"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Key Topic 2 &bull; 1919–1933</span>
+                    </div>
+                    <h2 id="kt2-heading" class="kt-section-title">Key Topic 2: Hitler's Rise to Power, 1919–33</h2>
+                    <p class="kt-section-desc">From a fringe Munich party to Germany's largest political movement amid the Great Depression and elite political intrigue.</p>
+                </div>
+                <span class="grade-badge">4 Sub-Topic Broadsheets</span>
+            </div>
+
+            <div class="subtopics-grid">
+                <!-- Sub-topic 2.1 -->
+                <article class="subtopic-card kt2" data-kt="kt2">
+                    <div>
+                        <div class="subtopic-code-row">
+                            <span class="subtopic-code">Key Topic 2.1 &bull; Party Origins</span>
+                            <span class="subtopic-years">1919–1922</span>
+                        </div>
+                        <!-- EDITABLE LINK: Key Topic 2.1 -->
+                        <a class="topic-link" href="#REPLACE-URL-KT2-1" target="_top">
+                            2.1 Early Development of the Nazi Party, 1920–22
+                        </a>
+                        <p class="subtopic-summary">
+                            Hitler joining the German Workers' Party (DAP), the 1920 Twenty-Five Point Programme, renaming the party the NSDAP, Hitler becoming leader in 1921, and the founding of the SA.
+                        </p>
+                    </div>
+                    <div class="subtopic-footer-bar">
+                        <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--ink-muted);">25-Point Programme &bull; NSDAP &bull; SA</span>
+                        <!-- EDITABLE LINK: Key Topic 2.1 -->
+                        <a class="inline-open-link" href="#REPLACE-URL-KT2-1" target="_top">Read Broadsheet &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Sub-topic 2.2 -->
+                <article class="subtopic-card kt2" data-kt="kt2">
+                    <div>
+                        <div class="subtopic-code-row">
+                            <span class="subtopic-code">Key Topic 2.2 &bull; Putsch &amp; Lean Years</span>
+                            <span class="subtopic-years">1923–1928</span>
+                        </div>
+                        <!-- EDITABLE LINK: Key Topic 2.2 -->
+                        <a class="topic-link" href="#REPLACE-URL-KT2-2" target="_top">
+                            2.2 The Munich Putsch and the Nazi Party, 1923–28
+                        </a>
+                        <p class="subtopic-summary">
+                            Causes, events and consequences of the November 1923 Munich Putsch, writing <em>Mein Kampf</em>, reorganising the party at the 1926 Bamberg Conference, and why support remained low in 1924–28.
+                        </p>
+                    </div>
+                    <div class="subtopic-footer-bar">
+                        <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--ink-muted);">Munich Putsch &bull; Mein Kampf &bull; Bamberg</span>
+                        <!-- EDITABLE LINK: Key Topic 2.2 -->
+                        <a class="inline-open-link" href="#REPLACE-URL-KT2-2" target="_top">Read Broadsheet &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Sub-topic 2.3 -->
+                <article class="subtopic-card kt2" data-kt="kt2">
+                    <div>
+                        <div class="subtopic-code-row">
+                            <span class="subtopic-code">Key Topic 2.3 &bull; Mass Surge</span>
+                            <span class="subtopic-years">1929–1932</span>
+                        </div>
+                        <!-- EDITABLE LINK: Key Topic 2.3 -->
+                        <a class="topic-link" href="#REPLACE-URL-KT2-3" target="_top">
+                            2.3 The Growth in Support for the Nazis, 1929–32
+                        </a>
+                        <p class="subtopic-summary">
+                            The Wall Street Crash, 6 million unemployed, Weimar political paralysis, rising Communist (KPD) support, and how Hitler's appeal, Goebbels' propaganda, and SA street power won millions of votes.
+                        </p>
+                    </div>
+                    <div class="subtopic-footer-bar">
+                        <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--ink-muted);">Great Depression &bull; Propaganda &bull; KPD</span>
+                        <!-- EDITABLE LINK: Key Topic 2.3 -->
+                        <a class="inline-open-link" href="#REPLACE-URL-KT2-3" target="_top">Read Broadsheet &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Sub-topic 2.4 -->
+                <article class="subtopic-card kt2" data-kt="kt2">
+                    <div>
+                        <div class="subtopic-code-row">
+                            <span class="subtopic-code">Key Topic 2.4 &bull; Backstairs Intrigue</span>
+                            <span class="subtopic-years">1932–1933</span>
+                        </div>
+                        <!-- EDITABLE LINK: Key Topic 2.4 -->
+                        <a class="topic-link" href="#REPLACE-URL-KT2-4" target="_top">
+                            2.4 How Hitler Became Chancellor, 1932–33
+                        </a>
+                        <p class="subtopic-summary">
+                            The 1932 Presidential and July/November Reichstag elections, the failures of Brüning, von Papen and von Schleicher, and Hindenburg and von Papen's fatal decision to appoint Hitler on 30 January 1933.
+                        </p>
+                    </div>
+                    <div class="subtopic-footer-bar">
+                        <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--ink-muted);">1932 Elections &bull; Hindenburg &bull; Von Papen</span>
+                        <!-- EDITABLE LINK: Key Topic 2.4 -->
+                        <a class="inline-open-link" href="#REPLACE-URL-KT2-4" target="_top">Read Broadsheet &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             6. KEY TOPIC 3: NAZI CONTROL AND DICTATORSHIP, 1933–39
+             ================================================================== -->
+        <section id="key-topic-3" class="kt-section" data-kt-section="kt3" aria-labelledby="kt3-heading">
+            <div class="kt-section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="ci"></span>
+                        <span class="tr"></span>
+                        <span class="kicker">Key Topic 3 &bull; 1933–1939</span>
+                    </div>
+                    <h2 id="kt3-heading" class="kt-section-title">Key Topic 3: Nazi Control and Dictatorship, 1933–39</h2>
+                    <p class="kt-section-desc">How Hitler dismantled democracy within 18 months and maintained power through terror, censorship, culture, and church control.</p>
+                </div>
+                <span class="grade-badge">4 Sub-Topic Broadsheets</span>
+            </div>
+
+            <div class="subtopics-grid">
+                <!-- Sub-topic 3.1 -->
+                <article class="subtopic-card kt3" data-kt="kt3">
+                    <div>
+                        <div class="subtopic-code-row">
+                            <span class="subtopic-code">Key Topic 3.1 &bull; One-Party State</span>
+                            <span class="subtopic-years">1933–1934</span>
+                        </div>
+                        <!-- EDITABLE LINK: Key Topic 3.1 -->
+                        <a class="topic-link" href="#REPLACE-URL-KT3-1" target="_top">
+                            3.1 The Creation of a Dictatorship, 1933–34
+                        </a>
+                        <p class="subtopic-summary">
+                            The Reichstag Fire, the Enabling Act, banning trade unions and rival parties, purging Ernst Röhm and the SA in the Night of the Long Knives, Hindenburg's death, and Hitler becoming <em>Führer</em>.
+                        </p>
+                    </div>
+                    <div class="subtopic-footer-bar">
+                        <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--ink-muted);">Enabling Act &bull; Long Knives &bull; Führer</span>
+                        <!-- EDITABLE LINK: Key Topic 3.1 -->
+                        <a class="inline-open-link" href="#REPLACE-URL-KT3-1" target="_top">Read Broadsheet &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Sub-topic 3.2 -->
+                <article class="subtopic-card kt3" data-kt="kt3">
+                    <div>
+                        <div class="subtopic-code-row">
+                            <span class="subtopic-code">Key Topic 3.2 &bull; Terror Apparatus</span>
+                            <span class="subtopic-years">1933–1939</span>
+                        </div>
+                        <!-- EDITABLE LINK: Key Topic 3.2 -->
+                        <a class="topic-link" href="#REPLACE-URL-KT3-2" target="_top">
+                            3.2 The Police State
+                        </a>
+                        <p class="subtopic-summary">
+                            Himmler's SS, Heydrich's Gestapo secret police and informant network, early concentration camps such as Dachau, and Nazi control over judges and the People's Court.
+                        </p>
+                    </div>
+                    <div class="subtopic-footer-bar">
+                        <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--ink-muted);">SS &bull; Gestapo &bull; Dachau &bull; People's Court</span>
+                        <!-- EDITABLE LINK: Key Topic 3.2 -->
+                        <a class="inline-open-link" href="#REPLACE-URL-KT3-2" target="_top">Read Broadsheet &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Sub-topic 3.3 -->
+                <article class="subtopic-card kt3" data-kt="kt3">
+                    <div>
+                        <div class="subtopic-code-row">
+                            <span class="subtopic-code">Key Topic 3.3 &bull; Hearts &amp; Minds</span>
+                            <span class="subtopic-years">1933–1939</span>
+                        </div>
+                        <!-- EDITABLE LINK: Key Topic 3.3 -->
+                        <a class="topic-link" href="#REPLACE-URL-KT3-3" target="_top">
+                            3.3 Controlling and Influencing Attitudes
+                        </a>
+                        <p class="subtopic-summary">
+                            Goebbels' Ministry of Propaganda, censorship, cheap radios, Nuremberg Rallies, the 1936 Berlin Olympics, the Reich Chamber of Culture, book burnings, and Albert Speer's architecture.
+                        </p>
+                    </div>
+                    <div class="subtopic-footer-bar">
+                        <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--ink-muted);">Goebbels &bull; 1936 Olympics &bull; Censorship</span>
+                        <!-- EDITABLE LINK: Key Topic 3.3 -->
+                        <a class="inline-open-link" href="#REPLACE-URL-KT3-3" target="_top">Read Broadsheet &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Sub-topic 3.4 -->
+                <article class="subtopic-card kt3" data-kt="kt3">
+                    <div>
+                        <div class="subtopic-code-row">
+                            <span class="subtopic-code">Key Topic 3.4 &bull; Churches &amp; Dissent</span>
+                            <span class="subtopic-years">1933–1939</span>
+                        </div>
+                        <!-- EDITABLE LINK: Key Topic 3.4 -->
+                        <a class="topic-link" href="#REPLACE-URL-KT3-4" target="_top">
+                            3.4 Opposition, Resistance and Conformity
+                        </a>
+                        <p class="subtopic-summary">
+                            Why most Germans conformed, Nazi policies toward the Catholic Church (Concordat) and Protestant Reich Church, Pastor Niemöller's Confessing Church, and youth dissent from Swing Youth and Edelweiss Pirates.
+                        </p>
+                    </div>
+                    <div class="subtopic-footer-bar">
+                        <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--ink-muted);">Concordat &bull; Niemöller &bull; Edelweiss Pirates</span>
+                        <!-- EDITABLE LINK: Key Topic 3.4 -->
+                        <a class="inline-open-link" href="#REPLACE-URL-KT3-4" target="_top">Read Broadsheet &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             7. KEY TOPIC 4: LIFE IN NAZI GERMANY, 1933–39
+             ================================================================== -->
+        <section id="key-topic-4" class="kt-section" data-kt-section="kt4" aria-labelledby="kt4-heading">
+            <div class="kt-section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="ci"></span>
+                        <span class="tr"></span>
+                        <span class="sq"></span>
+                        <span class="kicker">Key Topic 4 &bull; 1933–1939</span>
+                    </div>
+                    <h2 id="kt4-heading" class="kt-section-title">Key Topic 4: Life in Nazi Germany, 1933–39</h2>
+                    <p class="kt-section-desc">How the regime reshaped daily life for women, young people, and industrial workers while escalating the persecution of minorities.</p>
+                </div>
+                <span class="grade-badge">4 Sub-Topic Broadsheets</span>
+            </div>
+
+            <div class="subtopics-grid">
+                <!-- Sub-topic 4.1 -->
+                <article class="subtopic-card kt4" data-kt="kt4">
+                    <div>
+                        <div class="subtopic-code-row">
+                            <span class="subtopic-code">Key Topic 4.1 &bull; Women &amp; Family</span>
+                            <span class="subtopic-years">1933–1939</span>
+                        </div>
+                        <!-- EDITABLE LINK: Key Topic 4.1 -->
+                        <a class="topic-link" href="#REPLACE-URL-KT4-1" target="_top">
+                            4.1 Nazi Policies Towards Women
+                        </a>
+                        <p class="subtopic-summary">
+                            <em>Kinder, Küche, Kirche</em>, Marriage Loans, the Mother's Cross, Lebensborn, dress and appearance ideals, and the reversal of employment bans during rearmament labour shortages after 1937.
+                        </p>
+                    </div>
+                    <div class="subtopic-footer-bar">
+                        <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--ink-muted);">Kinder, Küche, Kirche &bull; Marriage Loans</span>
+                        <!-- EDITABLE LINK: Key Topic 4.1 -->
+                        <a class="inline-open-link" href="#REPLACE-URL-KT4-1" target="_top">Read Broadsheet &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Sub-topic 4.2 -->
+                <article class="subtopic-card kt4" data-kt="kt4">
+                    <div>
+                        <div class="subtopic-code-row">
+                            <span class="subtopic-code">Key Topic 4.2 &bull; Youth &amp; Schools</span>
+                            <span class="subtopic-years">1933–1939</span>
+                        </div>
+                        <!-- EDITABLE LINK: Key Topic 4.2 -->
+                        <a class="topic-link" href="#REPLACE-URL-KT4-2" target="_top">
+                            4.2 Nazi Policies Towards the Young
+                        </a>
+                        <p class="subtopic-summary">
+                            Indoctrination through the Hitler Youth (HJ) and League of German Maidens (BDM), the 1936 and 1939 Youth Laws, NSLB teacher vetting, and rewritten school curricula (Race Studies, History, and 15% PE).
+                        </p>
+                    </div>
+                    <div class="subtopic-footer-bar">
+                        <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--ink-muted);">Hitler Youth &bull; BDM &bull; Race Studies</span>
+                        <!-- EDITABLE LINK: Key Topic 4.2 -->
+                        <a class="inline-open-link" href="#REPLACE-URL-KT4-2" target="_top">Read Broadsheet &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Sub-topic 4.3 -->
+                <article class="subtopic-card kt4" data-kt="kt4">
+                    <div>
+                        <div class="subtopic-code-row">
+                            <span class="subtopic-code">Key Topic 4.3 &bull; Work &amp; Living Standards</span>
+                            <span class="subtopic-years">1933–1939</span>
+                        </div>
+                        <!-- EDITABLE LINK: Key Topic 4.3 -->
+                        <a class="topic-link" href="#REPLACE-URL-KT4-3" target="_top">
+                            4.3 Employment and Living Standards
+                        </a>
+                        <p class="subtopic-summary">
+                            The Reich Labour Service (RAD), autobahns, rearmament, 'invisible unemployment', the German Labour Front (DAF), Strength Through Joy (KdF), Beauty of Labour (SdA), and real living standards.
+                        </p>
+                    </div>
+                    <div class="subtopic-footer-bar">
+                        <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--ink-muted);">RAD &bull; Rearmament &bull; DAF &bull; KdF</span>
+                        <!-- EDITABLE LINK: Key Topic 4.3 -->
+                        <a class="inline-open-link" href="#REPLACE-URL-KT4-3" target="_top">Read Broadsheet &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Sub-topic 4.4 -->
+                <article class="subtopic-card kt4" data-kt="kt4">
+                    <div>
+                        <div class="subtopic-code-row">
+                            <span class="subtopic-code">Key Topic 4.4 &bull; Racial Persecution</span>
+                            <span class="subtopic-years">1933–1939</span>
+                        </div>
+                        <!-- EDITABLE LINK: Key Topic 4.4 -->
+                        <a class="topic-link" href="#REPLACE-URL-KT4-4" target="_top">
+                            4.4 The Persecution of Minorities
+                        </a>
+                        <p class="subtopic-summary">
+                            <em>Herrenvolk</em> vs. <em>Untermenschen</em>, persecution of people with disabilities, Roma and Sinti, homosexuals, and Slavs, plus escalating antisemitism: the 1933 boycott, 1935 Nuremberg Laws, and 1938 <em>Kristallnacht</em>.
+                        </p>
+                    </div>
+                    <div class="subtopic-footer-bar">
+                        <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--ink-muted);">Sterilisation &bull; Nuremberg Laws &bull; Kristallnacht</span>
+                        <!-- EDITABLE LINK: Key Topic 4.4 -->
+                        <a class="inline-open-link" href="#REPLACE-URL-KT4-4" target="_top">Read Broadsheet &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             8. PAPER 31 EXAM ASSESSMENT GUIDE & SPECIFICATION BOUNDARY
+             ================================================================== -->
+        <section id="exam-guide" class="section-block" aria-labelledby="exam-guide-heading">
+            <div class="exam-panel">
+                <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;">
+                    <div>
+                        <div class="bauhaus-shapes" aria-hidden="true">
+                            <span class="sq"></span>
+                            <span class="tr"></span>
+                            <span class="ci"></span>
+                            <span class="kicker">Edexcel GCSE Paper 31 &bull; Exam Structure &amp; Scope</span>
+                        </div>
+                        <h2 id="exam-guide-heading" style="font-family:var(--font-serif);font-size:1.45rem;font-weight:900;">
+                            How Paper 31 Is Assessed (1 Hour 30 Minutes &bull; 52 Marks)
+                        </h2>
+                    </div>
+                    <span class="grade-badge">Specification Ends Sept 1939</span>
+                </div>
+
+                <p style="font-size:0.9rem;color:var(--ink-charcoal);margin-top:0.45rem;">
+                    <strong>Important Specification Boundary:</strong> The Edexcel Option 31 study ends in 1939 with the outbreak of the Second World War. Wartime events—including the <strong>Holocaust</strong> and wartime resistance such as the <strong>White Rose group (1942–43)</strong>—fall outside the specification and cannot be credited in exam answers.
+                </p>
+
+                <div class="exam-grid">
+                    <div class="exam-q-card">
+                        <div class="exam-q-tag">Question 1 &bull; AO3 (4 Marks)</div>
+                        <div class="exam-q-title">Source Inference</div>
+                        <p class="exam-q-desc">Make two supported inferences from one contemporary historical source, backing each inference with a direct quote or visual detail.</p>
+                    </div>
+                    <div class="exam-q-card">
+                        <div class="exam-q-tag">Question 2 &bull; AO1/AO2 (12 Marks)</div>
+                        <div class="exam-q-title">Explain Why (Causation)</div>
+                        <p class="exam-q-desc">Answer either Q2(a) or Q2(b), writing three analytical PEE paragraphs explaining why a major change or event occurred between 1918 and 1939.</p>
+                    </div>
+                    <div class="exam-q-card">
+                        <div class="exam-q-tag">Question 3(a) &bull; AO3 (8 Marks)</div>
+                        <div class="exam-q-title">Source Utility</div>
+                        <p class="exam-q-desc">Assess how useful two contemporary sources (B and C) are for a specific enquiry, evaluating content, provenance (NOP), and contextual knowledge.</p>
+                    </div>
+                    <div class="exam-q-card">
+                        <div class="exam-q-tag">Questions 3(b)–(d) &bull; AO4 (28 Marks)</div>
+                        <div class="exam-q-title">Historical Interpretations</div>
+                        <p class="exam-q-desc">Compare how Interpretations 1 and 2 differ (4m), explain why they differ (4m), and evaluate how far you agree with one interpretation (16m + 4 SPaG).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="editorial-footer">
+        <div class="container footer-flex">
+            <div>
+                <div style="font-family:var(--font-serif);font-weight:900;font-size:1.1rem;color:#FAF7F2;">
+                    Weimar and Nazi Germany, 1918–1939 &bull; Curriculum Index &amp; Broadsheet Hub
+                </div>
+                <div style="font-size:0.8rem;color:#B8AFA0;margin-top:0.2rem;">
+                    Aligned with Pearson Edexcel GCSE (9–1) History Option 31 &bull; All 4 Key Topics &amp; Master Timeline
+                </div>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.72rem;color:var(--accent-gold);">
+                KT1: 1918–29 &bull; KT2: 1919–33 &bull; KT3: 1933–39 &bull; KT4: 1933–39
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* ======================================================================
+           1. KEY TOPIC FILTER & KEYWORD SEARCH FOR CURRICULUM DIRECTORY
+           ====================================================================== */
+        let activeFilter = "all";
+        let searchQuery = "";
+
+        function filterDirectory() {
+            const query = searchQuery.trim().toLowerCase();
+            const cards = document.querySelectorAll(".subtopic-card");
+            const sections = document.querySelectorAll(".kt-section");
+
+            cards.forEach(card => {
+                const kt = card.getAttribute("data-kt");
+                const matchesKt = activeFilter === "all" || kt === activeFilter;
+                const text = card.textContent.toLowerCase();
+                const matchesQuery = !query || text.includes(query);
+
+                card.style.display = matchesKt && matchesQuery ? "flex" : "none";
+            });
+
+            sections.forEach(sec => {
+                const secKt = sec.getAttribute("data-kt-section");
+                const visibleCards = sec.querySelectorAll('.subtopic-card[style*="display: flex"]').length;
+                const matchesSecKt = activeFilter === "all" || secKt === activeFilter;
+
+                sec.style.display = matchesSecKt && visibleCards > 0 ? "block" : "none";
+            });
+
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll(".kt-filter-btn").forEach(btn => {
+            btn.addEventListener("click", () => {
+                document.querySelectorAll(".kt-filter-btn").forEach(b => b.classList.remove("active"));
+                btn.classList.add("active");
+                activeFilter = btn.getAttribute("data-filter") || "all";
+                filterDirectory();
+            });
+        });
+
+        const dirSearchInput = document.getElementById("directory-search");
+        if (dirSearchInput) {
+            dirSearchInput.addEventListener("input", (e) => {
+                searchQuery = e.target.value;
+                filterDirectory();
+            });
+        }
+
+        /* ======================================================================
+           2. GOOGLE SITES IFRAME HEIGHT SAFEGUARD (ResizeObserver + postMessage)
+           ====================================================================== */
+        function notifyIframeHeight() {
+            try {
+                if (window.parent && window.parent !== window) {
+                    const height = Math.ceil(document.documentElement.scrollHeight);
+                    window.parent.postMessage({ type: "setHeight", height: height }, "*");
+                }
+            } catch (e) {
+                // Silently ignore cross-origin parent restrictions
+            }
+        }
+
+        if (typeof ResizeObserver !== "undefined") {
+            const observer = new ResizeObserver(() => notifyIframeHeight());
+            if (document.body) {
+                observer.observe(document.body);
+            }
+        }
+        window.addEventListener("load", notifyIframeHeight);
+        filterDirectory();
+    </script>
+</body>
+</html>

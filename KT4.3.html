@@ -1,0 +1,1634 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Key Topic 4.3: Employment and Living Standards in Nazi Germany, 1933–1939 — Work, Rearmament &amp; Workers' Lives</title>
+    <!-- Google Fonts: Playfair Display, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           1. ARCHIVAL 1920s BROADSHEET + BAUHAUS TOKENS & GOOGLE SITES SAFE FLOW
+           ========================================================================== */
+        :root {
+            --bg-paper: #F4EFE6;
+            --bg-paper-dark: #E8E0D2;
+            --bg-card: #FAF7F2;
+            --ink: #181715;
+            --ink-charcoal: #2D2A26;
+            --ink-muted: #57524A;
+            --ink-faint: #847B6F;
+            --rule-light: #CFC4B0;
+            --rule-heavy: #181715;
+
+            --accent-crimson: #9E2A2B;
+            --accent-crimson-soft: rgba(158, 42, 43, 0.11);
+            --accent-gold: #C88A2E;
+            --accent-gold-soft: rgba(200, 138, 46, 0.16);
+            --accent-blue: #1D4E6E;
+            --accent-blue-soft: rgba(29, 78, 110, 0.12);
+            --accent-green: #2E5A44;
+            --accent-green-soft: rgba(46, 90, 68, 0.12);
+
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+
+            --shadow-card: 0 4px 16px rgba(24, 23, 21, 0.06), 0 1px 3px rgba(24, 23, 21, 0.08);
+            --shadow-elevated: 0 12px 26px rgba(24, 23, 21, 0.14);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 14px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            height: auto;
+            min-height: 0;
+        }
+
+        body {
+            background-color: var(--bg-paper);
+            color: var(--ink);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.62;
+            -webkit-font-smoothing: antialiased;
+            background-image: radial-gradient(rgba(24, 23, 21, 0.045) 1px, transparent 0);
+            background-size: 24px 24px;
+            display: flow-root;
+        }
+
+        /* Prevent Grid & Flex blowout inside constrained Google Sites iframes */
+        .hero-metrics-grid > *,
+        .emp-tabs-grid > *,
+        .emp-detail-grid > *,
+        .chart-split-grid > *,
+        .liv-tabs-grid > *,
+        .liv-detail-grid > *,
+        .living-matrix-grid > *,
+        .hist-compare-grid > *,
+        .tl-nodes-grid > *,
+        .tl-detail-grid > * {
+            min-width: 0;
+        }
+
+        /* Top Weimar/Nazi Tricolor & Bauhaus Accent Bar */
+        .masthead-ribbon {
+            display: flex;
+            width: 100%;
+            height: 9px;
+        }
+        .masthead-ribbon span:nth-child(1) { flex: 2; background: #181715; }
+        .masthead-ribbon span:nth-child(2) { flex: 2; background: #9E2A2B; }
+        .masthead-ribbon span:nth-child(3) { flex: 2; background: #C88A2E; }
+        .masthead-ribbon span:nth-child(4) { flex: 1; background: #1D4E6E; }
+
+        .container {
+            width: 100%;
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+            min-width: 0;
+        }
+
+        .section-block {
+            margin-top: 3.4rem;
+            position: relative;
+            clear: both;
+        }
+
+        .section-header {
+            border-top: 3px solid var(--ink);
+            border-bottom: 1.5px solid var(--rule-light);
+            padding: 1.2rem 0;
+            margin-bottom: 1.75rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 1rem;
+        }
+
+        .bauhaus-shapes {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 0.45rem;
+        }
+        .bauhaus-shapes .sq { width: 10px; height: 10px; background: var(--accent-crimson); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .ci { width: 10px; height: 10px; border-radius: 50%; background: var(--accent-blue); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .tr {
+            width: 0; height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-bottom: 10px solid var(--accent-gold);
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .kicker {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            margin-left: 4px;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(1.68rem, 3vw, 2.32rem);
+            font-weight: 900;
+            line-height: 1.13;
+            letter-spacing: -0.02em;
+            overflow-wrap: break-word;
+        }
+
+        .section-subtitle {
+            font-family: var(--font-serif);
+            font-style: italic;
+            color: var(--ink-muted);
+            font-size: 1.03rem;
+            margin-top: 0.35rem;
+            max-width: 78ch;
+        }
+
+        .panel-shell {
+            background: var(--bg-card);
+            border: 2px solid var(--ink);
+            border-radius: var(--radius-lg);
+            padding: 1.6rem;
+            box-shadow: var(--shadow-card);
+            height: auto;
+        }
+
+        .grade-badge {
+            display: inline-block;
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.22rem 0.55rem;
+            border-radius: 4px;
+            background: var(--accent-gold-soft);
+            color: #7D510E;
+            border: 1px solid rgba(200, 138, 46, 0.45);
+        }
+
+        .grade-badge.green {
+            background: var(--accent-green-soft);
+            color: var(--accent-green);
+            border-color: rgba(46, 90, 68, 0.4);
+        }
+
+        .grade-badge.crimson {
+            background: var(--accent-crimson-soft);
+            color: var(--accent-crimson);
+            border-color: rgba(158, 42, 43, 0.4);
+        }
+
+        .stretch-callout {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-gold);
+            border-radius: 0 8px 8px 0;
+            padding: 0.9rem 1.05rem;
+            font-size: 0.86rem;
+            color: var(--ink-charcoal);
+            line-height: 1.52;
+        }
+
+        .source-blockquote {
+            margin-top: 0.75rem;
+            background: var(--bg-paper-dark);
+            border-left: 4px solid var(--accent-crimson);
+            padding: 0.75rem 0.95rem;
+            border-radius: 0 6px 6px 0;
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 0.9rem;
+            color: var(--ink);
+        }
+
+        .source-blockquote cite {
+            display: block;
+            font-family: var(--font-mono);
+            font-style: normal;
+            font-size: 0.67rem;
+            font-weight: 700;
+            color: var(--ink-muted);
+            margin-top: 0.35rem;
+        }
+
+        .bullet-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .bullet-list li {
+            font-size: 0.89rem;
+            color: var(--ink-charcoal);
+            padding-left: 1.15rem;
+            position: relative;
+            line-height: 1.5;
+        }
+
+        .bullet-list li::before {
+            content: "▪";
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: var(--accent-crimson);
+            font-weight: 900;
+        }
+
+        /* ==========================================================================
+           2. BROADSHEET MASTHEAD & KEY METRICS STRIP
+           ========================================================================== */
+        .hero-masthead {
+            background: var(--bg-card);
+            border-bottom: 3px solid var(--ink);
+            padding: 1.9rem 0 2.6rem;
+            margin-bottom: 2.3rem;
+            display: flow-root;
+        }
+
+        .archival-dateline {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.6rem 1.2rem;
+            padding-bottom: 0.8rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--rule-light);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--ink-muted);
+        }
+
+        .hero-headline {
+            font-family: var(--font-serif);
+            font-size: clamp(2.05rem, 4.1vw, 3.45rem);
+            font-weight: 900;
+            line-height: 1.07;
+            letter-spacing: -0.025em;
+            margin: 0.4rem 0 0.9rem;
+            overflow-wrap: break-word;
+        }
+
+        .hero-headline .hl-crimson { color: var(--accent-crimson); }
+        .hero-headline .hl-gold { color: var(--accent-gold); font-style: italic; }
+
+        .hero-lead {
+            font-size: 1.02rem;
+            color: var(--ink-charcoal);
+            max-width: 82ch;
+            margin-bottom: 1.65rem;
+        }
+
+        .hero-metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .metric-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            box-shadow: var(--shadow-card);
+        }
+
+        .metric-card.gold { border-top-color: var(--accent-gold); }
+        .metric-card.blue { border-top-color: var(--accent-blue); }
+        .metric-card.green { border-top-color: var(--accent-green); }
+
+        .metric-tag {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+            letter-spacing: 0.05em;
+        }
+
+        .metric-val {
+            font-family: var(--font-serif);
+            font-size: 1.44rem;
+            font-weight: 900;
+            color: var(--ink);
+            line-height: 1.15;
+            margin: 0.22rem 0;
+        }
+
+        .metric-desc {
+            font-size: 0.81rem;
+            color: var(--ink-muted);
+            line-height: 1.4;
+        }
+
+        .jump-pills-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .jump-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background: var(--bg-paper-dark);
+            color: var(--ink);
+            border: 1.5px solid var(--ink);
+            border-radius: 999px;
+            padding: 0.45rem 0.9rem;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .jump-pill:hover {
+            background: var(--ink);
+            color: var(--bg-card);
+            transform: translateY(-1px);
+        }
+
+        /* ==========================================================================
+           3. PART I: NAZI POLICIES TO REDUCE UNEMPLOYMENT + SVG DATA CHART
+           ========================================================================== */
+        .emp-tabs-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.7rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .emp-tab-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: 8px;
+            padding: 0.85rem 0.75rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .emp-tab-btn:nth-child(2) { border-top-color: var(--accent-blue); }
+        .emp-tab-btn:nth-child(3) { border-top-color: var(--accent-green); }
+        .emp-tab-btn:nth-child(4) { border-top-color: var(--accent-gold); }
+
+        .emp-tab-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .emp-tab-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+        }
+
+        .emp-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.64rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .emp-tab-btn.active .emp-kicker {
+            color: var(--accent-gold);
+        }
+
+        .emp-title {
+            font-family: var(--font-serif);
+            font-size: 1rem;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .emp-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+            margin-bottom: 1.75rem;
+            align-items: start;
+        }
+
+        /* Interactive SVG Chart Section */
+        .chart-wrapper {
+            border-top: 2px solid var(--ink);
+            padding-top: 1.45rem;
+        }
+
+        .chart-split-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            margin-top: 0.9rem;
+            align-items: start;
+        }
+
+        .svg-diagram-box {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-md);
+            padding: 1.05rem;
+        }
+
+        .chart-header-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.4rem;
+            margin-bottom: 0.6rem;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+        }
+
+        .svg-frame {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-radius: 8px;
+            padding: 0.45rem;
+            width: 100%;
+        }
+
+        .svg-frame svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .unemp-trigger {
+            cursor: pointer;
+        }
+
+        .unemp-bar-group {
+            transition: opacity 0.2s ease;
+        }
+
+        .unemp-inspector-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+        }
+
+        /* ==========================================================================
+           4. PART II: CHANGES IN WORKERS' LIVING STANDARDS & FILTERABLE MATRIX
+           ========================================================================== */
+        .liv-tabs-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.7rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .liv-tab-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-blue);
+            border-radius: 8px;
+            padding: 0.85rem 0.75rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .liv-tab-btn:nth-child(2) { border-top-color: var(--accent-green); }
+        .liv-tab-btn:nth-child(3) { border-top-color: var(--accent-gold); }
+        .liv-tab-btn:nth-child(4) { border-top-color: var(--accent-crimson); }
+
+        .liv-tab-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .liv-tab-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+        }
+
+        .liv-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.64rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .liv-tab-btn.active .liv-kicker {
+            color: var(--accent-gold);
+        }
+
+        .liv-title {
+            font-family: var(--font-serif);
+            font-size: 1rem;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .liv-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+            margin-bottom: 1.75rem;
+            align-items: start;
+        }
+
+        /* Filterable Winners vs Losers / Improvements vs Limits Matrix */
+        .matrix-wrapper {
+            border-top: 2px solid var(--ink);
+            padding-top: 1.45rem;
+        }
+
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin: 0.85rem 0 1.25rem;
+        }
+
+        .filter-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--rule-light);
+            border-radius: 999px;
+            padding: 0.44rem 0.9rem;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 700;
+            cursor: pointer;
+            color: var(--ink);
+            transition: all 0.2s ease;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--ink);
+        }
+
+        .filter-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+            border-color: var(--ink);
+        }
+
+        .living-matrix-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1rem;
+        }
+
+        .living-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-green);
+            border-radius: var(--radius-md);
+            padding: 1.05rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+        }
+
+        .living-card.limit {
+            border-top-color: var(--accent-crimson);
+        }
+
+        /* ==========================================================================
+           5. PART III: GRADE 8/9 HISTORIOGRAPHY & INTERACTIVE CHRONOLOGY
+           ========================================================================== */
+        .hist-compare-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.2rem;
+            margin-bottom: 1.75rem;
+        }
+
+        .hist-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 6px solid var(--accent-green);
+            border-radius: var(--radius-md);
+            padding: 1.2rem;
+        }
+
+        .hist-card.limits {
+            border-top-color: var(--accent-crimson);
+        }
+
+        .hist-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.18rem;
+            font-weight: 900;
+            margin: 0.35rem 0 0.55rem;
+        }
+
+        .timeline-wrapper {
+            border-top: 2px solid var(--ink);
+            padding-top: 1.45rem;
+        }
+
+        .tl-nodes-grid {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 0.6rem;
+            margin: 0.9rem 0 1.3rem;
+        }
+
+        .tl-node-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--rule-light);
+            border-radius: var(--radius-md);
+            padding: 0.72rem 0.55rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .tl-node-btn:hover {
+            border-color: var(--ink);
+        }
+
+        .tl-node-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+            border-color: var(--ink);
+            box-shadow: 0 4px 12px rgba(24, 23, 21, 0.2);
+        }
+
+        .tl-yr {
+            font-family: var(--font-mono);
+            font-size: 0.79rem;
+            font-weight: 800;
+            color: var(--accent-crimson);
+            display: block;
+        }
+
+        .tl-node-btn.active .tl-yr {
+            color: var(--accent-gold);
+        }
+
+        .tl-lbl {
+            font-size: 0.74rem;
+            font-weight: 600;
+            line-height: 1.24;
+            margin-top: 0.22rem;
+            display: block;
+        }
+
+        .tl-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+        }
+
+        .gcse-exam-box {
+            background: var(--bg-card);
+            border: 1.5px solid var(--accent-green);
+            border-left: 6px solid var(--accent-green);
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.15rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* ==========================================================================
+           6. FOOTER & RESPONSIVE BREAKPOINTS (<=1024px & <=640px)
+           ========================================================================== */
+        .editorial-footer {
+            background: var(--ink);
+            color: var(--bg-paper-dark);
+            border-top: 5px solid var(--accent-crimson);
+            margin-top: 3.8rem;
+            padding: 2rem 0;
+        }
+
+        .footer-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-metrics-grid,
+            .emp-tabs-grid,
+            .liv-tabs-grid,
+            .living-matrix-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .emp-detail-grid,
+            .chart-split-grid,
+            .liv-detail-grid,
+            .hist-compare-grid,
+            .tl-detail-grid {
+                grid-template-columns: 1fr;
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-metrics-grid,
+            .emp-tabs-grid,
+            .liv-tabs-grid,
+            .living-matrix-grid {
+                grid-template-columns: 1fr;
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Weimar/Nazi Tricolor & Bauhaus Accent Bar -->
+    <div class="masthead-ribbon" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- ======================================================================
+         1. BROADSHEET MASTHEAD & KEY METRICS STRIP
+         ====================================================================== -->
+    <header class="hero-masthead" id="top">
+        <div class="container">
+            <div class="archival-dateline">
+                <span>ARCHIVAL DOSSIER // 1933–1939 &bull; KEY TOPIC 4.3: EMPLOYMENT &amp; LIVING STANDARDS</span>
+                <span>EDEXCEL GCSE HISTORY PAPER 31 &bull; WEIMAR &amp; NAZI GERMANY, 1918–39</span>
+                <span>RAD &bull; AUTOBAHNS &bull; REARMAMENT &bull; DAF, KdF &amp; SdA</span>
+            </div>
+
+            <div class="bauhaus-shapes" aria-hidden="true">
+                <span class="sq"></span>
+                <span class="ci"></span>
+                <span class="tr"></span>
+                <span class="kicker">Key Topic 4.3 &bull; Work and Bread, Invisible Unemployment &amp; Workers' Lives</span>
+            </div>
+
+            <h1 class="hero-headline">
+                Employment and <span class="hl-crimson">Living Standards</span> in Nazi Germany, 1933–1939: <span class="hl-gold">Work, Rearmament</span> &amp; Workers' Lives
+            </h1>
+
+            <p class="hero-lead">
+                Adolf Hitler rose to power promising <em>"Arbeit und Brot"</em> ("Work and Bread") to six million unemployed Germans devastated by the Great Depression. By January 1939, official unemployment had plummeted to just 300,000 through the <strong>National Labour Service (RAD)</strong>, <strong>Autobahn construction</strong>, <strong>rearmament</strong>, and statistical <strong>"invisible unemployment"</strong>. Meanwhile, the <strong>German Labour Front (DAF)</strong>, <strong>Strength Through Joy (KdF)</strong>, and <strong>Beauty of Labour (SdA)</strong> reshaped workers' leisure and workplaces—yet stripped away trade unions, froze wages, and prioritised <em>"guns before butter"</em>.
+            </p>
+
+            <!-- Headline Key Metrics Strip -->
+            <div class="hero-metrics-grid" aria-label="Headline Employment and Living Standards Metrics">
+                <div class="metric-card">
+                    <div class="metric-tag">Registered Unemployment &bull; 1933–39</div>
+                    <div class="metric-val">6.1m &rarr; 0.3m</div>
+                    <div class="metric-desc">Official jobless total plummeted from Jan 1933 to Jan 1939—aided by ~1.5m "invisible unemployed".</div>
+                </div>
+                <div class="metric-card blue">
+                    <div class="metric-tag">June 1935 &bull; Labour Service</div>
+                    <div class="metric-val">Compulsory RAD</div>
+                    <div class="metric-desc">6 months' compulsory manual labour service for all young German men aged 18–25.</div>
+                </div>
+                <div class="metric-card green">
+                    <div class="metric-tag">War Economy &bull; By 1938</div>
+                    <div class="metric-val">26bn RM</div>
+                    <div class="metric-desc">Annual rearmament spending by 1938—driving heavy industry, factories, and conscription.</div>
+                </div>
+                <div class="metric-card gold">
+                    <div class="metric-tag">1938 &bull; Workers' Leisure</div>
+                    <div class="metric-val">10.3m</div>
+                    <div class="metric-desc">KdF holidaymakers in 1938 enjoying subsidised trips, cruises, and <em>Volksempfänger</em> access.</div>
+                </div>
+            </div>
+
+            <!-- Quick-Jump Navigation Bar -->
+            <nav class="jump-pills-row" aria-label="Jump to Infographic Sections">
+                <a href="#part-1" class="jump-pill">Part I &bull; Policies to Reduce Unemployment (RAD, Autobahns, Rearmament &amp; Invisible)</a>
+                <a href="#part-2" class="jump-pill">Part II &bull; Workers' Living Standards (DAF, KdF, SdA &amp; Winners vs. Losers)</a>
+                <a href="#part-3" class="jump-pill">Part III &bull; Grade 8/9 Historiographical Evaluation &amp; 1933–39 Chronology</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ==================================================================
+             2. PART I: NAZI POLICIES TO REDUCE UNEMPLOYMENT (1933–1939)
+             ================================================================== -->
+        <section id="part-1" class="section-block" aria-labelledby="part1-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part I &bull; Creating Jobs &amp; Manipulating Statistics</span>
+                    </div>
+                    <h2 id="part1-heading" class="section-title">Part I: Nazi Policies to Reduce Unemployment (1933–1939)</h2>
+                    <p class="section-subtitle">Click each of the four policies below to examine how the Nazi regime tackled mass unemployment—and inspect the interactive unemployment vs. armed forces chart.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- 4-Tab Employment Policy Explorer -->
+                <div class="emp-tabs-grid" role="tablist" aria-label="Four Nazi Policies to Reduce Unemployment">
+                    <button class="emp-tab-btn active" data-emp="0" role="tab" aria-selected="true">
+                        <span class="emp-kicker">Policy 01 &bull; Manual Labour</span>
+                        <span class="emp-title">National Labour Service (RAD)</span>
+                    </button>
+                    <button class="emp-tab-btn" data-emp="1" role="tab" aria-selected="false">
+                        <span class="emp-kicker">Policy 02 &bull; Construction</span>
+                        <span class="emp-title">Public Works &amp; Autobahns</span>
+                    </button>
+                    <button class="emp-tab-btn" data-emp="2" role="tab" aria-selected="false">
+                        <span class="emp-kicker">Policy 03 &bull; War Economy</span>
+                        <span class="emp-title">Rearmament &amp; Conscription</span>
+                    </button>
+                    <button class="emp-tab-btn" data-emp="3" role="tab" aria-selected="false">
+                        <span class="emp-kicker">Policy 04 &bull; Massaged Figures</span>
+                        <span class="emp-title">'Invisible Unemployment'</span>
+                    </button>
+                </div>
+
+                <!-- Dynamic Employment Policy Detail Grid -->
+                <div class="emp-detail-grid" id="emp-detail-panel">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Interactive SVG Chart: Official Unemployment vs. Armed Forces & Rearmament -->
+                <div class="chart-wrapper">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;">
+                        <div>
+                            <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);">
+                                Interactive Archival Data Chart &bull; Official vs. Hidden Figures
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;">
+                                Official Unemployment vs. Armed Forces &amp; Rearmament (1933–1939)
+                            </h3>
+                        </div>
+                        <span class="grade-badge">Click Any Milestone Year</span>
+                    </div>
+
+                    <div class="chart-split-grid">
+                        <!-- Left: SVG Dual-Bar Chart -->
+                        <div class="svg-diagram-box">
+                            <div class="chart-header-bar">
+                                <span>Registered Unemployed vs. Armed Forces (Millions)</span>
+                                <span style="color:var(--accent-blue);">Interactive SVG</span>
+                            </div>
+
+                            <div class="svg-frame">
+                                <svg viewBox="0 0 520 325" width="100%" height="auto" role="img" aria-label="Chart showing registered unemployment falling from 6.1 million in Jan 1933 to 2.9 million in Jan 1935, 1.8 million in Jan 1937, and 0.3 million in Jan 1939, while armed forces rose from 0.1 million to 1.4 million and invisible unemployment stood at around 1.5 million in 1939">
+                                    <rect width="520" height="325" fill="#FAF7F2"/>
+
+                                    <!-- Gridlines -->
+                                    <line x1="56" y1="48" x2="495" y2="48" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                    <line x1="56" y1="100" x2="495" y2="100" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                    <line x1="56" y1="152" x2="495" y2="152" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                    <line x1="56" y1="204" x2="495" y2="204" stroke="#CFC4B0" stroke-dasharray="3 3"/>
+                                    <line x1="56" y1="258" x2="495" y2="258" stroke="#181715" stroke-width="2"/>
+                                    <line x1="56" y1="36" x2="56" y2="258" stroke="#181715" stroke-width="2"/>
+
+                                    <!-- Y-Axis Labels -->
+                                    <text x="48" y="52" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">6.0m</text>
+                                    <text x="48" y="104" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">4.5m</text>
+                                    <text x="48" y="156" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">3.0m</text>
+                                    <text x="48" y="208" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">1.5m</text>
+                                    <text x="48" y="261" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8" fill="#57524A">0</text>
+
+                                    <!-- Legend -->
+                                    <rect x="64" y="14" width="11" height="11" rx="2" fill="#9E2A2B"/>
+                                    <text x="80" y="23" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="700" fill="#181715">Official Unemployed</text>
+
+                                    <rect x="206" y="14" width="11" height="11" rx="2" fill="#1D4E6E"/>
+                                    <text x="222" y="23" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="700" fill="#181715">Armed Forces</text>
+
+                                    <rect x="316" y="14" width="11" height="11" rx="2" fill="#C88A2E"/>
+                                    <text x="332" y="23" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="700" fill="#181715">Est. Invisible Unemp.</text>
+
+                                    <!-- Jan 1933: 6.1m unemp, 0.1m army -->
+                                    <g class="unemp-trigger" data-un="0" tabindex="0" role="button" aria-label="January 1933: 6.1 million registered unemployed, 0.1 million in armed forces">
+                                        <rect x="74" y="45" width="24" height="213" rx="2" fill="#9E2A2B"/>
+                                        <rect x="101" y="253" width="24" height="5" rx="1" fill="#1D4E6E"/>
+                                        <text x="86" y="39" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#9E2A2B">6.1m</text>
+                                        <text x="113" y="247" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7" font-weight="800" fill="#1D4E6E">0.1m</text>
+                                        <text x="99" y="276" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">Jan 1933</text>
+                                    </g>
+
+                                    <!-- Jan 1935: 2.9m unemp, 0.25m army -->
+                                    <g class="unemp-trigger" data-un="1" tabindex="0" role="button" aria-label="January 1935: 2.9 million registered unemployed, 0.25 million in armed forces">
+                                        <rect x="180" y="157" width="24" height="101" rx="2" fill="#9E2A2B"/>
+                                        <rect x="207" y="248" width="24" height="10" rx="1" fill="#1D4E6E"/>
+                                        <text x="192" y="151" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#9E2A2B">2.9m</text>
+                                        <text x="219" y="242" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7" font-weight="800" fill="#1D4E6E">0.25m</text>
+                                        <text x="205" y="276" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">Jan 1935</text>
+                                    </g>
+
+                                    <!-- Jan 1937: 1.8m unemp, 0.9m army -->
+                                    <g class="unemp-trigger" data-un="2" tabindex="0" role="button" aria-label="January 1937: 1.8 million registered unemployed, 0.9 million in armed forces">
+                                        <rect x="286" y="195" width="24" height="63" rx="2" fill="#9E2A2B"/>
+                                        <rect x="313" y="226" width="24" height="32" rx="2" fill="#1D4E6E"/>
+                                        <text x="298" y="189" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="800" fill="#9E2A2B">1.8m</text>
+                                        <text x="325" y="220" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7" font-weight="800" fill="#1D4E6E">0.9m</text>
+                                        <text x="311" y="276" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">Jan 1937</text>
+                                    </g>
+
+                                    <!-- Jan 1939: 0.3m official, 1.4m army, ~1.5m invisible -->
+                                    <g class="unemp-trigger" data-un="3" tabindex="0" role="button" aria-label="January 1939: 0.3 million official unemployed, 1.4 million armed forces, approximately 1.5 million invisible unemployed">
+                                        <rect x="386" y="247" width="20" height="11" rx="2" fill="#9E2A2B"/>
+                                        <rect x="409" y="209" width="20" height="49" rx="2" fill="#1D4E6E"/>
+                                        <rect x="432" y="205" width="20" height="53" rx="2" fill="#C88A2E"/>
+                                        <text x="396" y="241" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7" font-weight="800" fill="#9E2A2B">0.3m</text>
+                                        <text x="419" y="203" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7" font-weight="800" fill="#1D4E6E">1.4m</text>
+                                        <text x="442" y="199" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7" font-weight="800" fill="#8A5A00">~1.5m</text>
+                                        <text x="419" y="276" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">Jan 1939</text>
+                                    </g>
+
+                                    <text x="260" y="307" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.3" font-weight="700" fill="#57524A">
+                                        SOURCE: REICH LABOUR OFFICE &amp; HISTORIANS' ESTIMATES (1933–1939) &bull; CLICK BARS
+                                    </text>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Right: Live Analytical Readout Box -->
+                        <div class="unemp-inspector-card" id="unemp-inspector-panel">
+                            <!-- Populated via JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             3. PART II: CHANGES IN THE STANDARD OF LIVING FOR GERMAN WORKERS
+             ================================================================== -->
+        <section id="part-2" class="section-block" aria-labelledby="part2-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="ci"></span>
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="kicker">Part II &bull; Workers' Control, Leisure &amp; Workplace Conditions</span>
+                    </div>
+                    <h2 id="part2-heading" class="section-title">Part II: Changes in the Standard of Living for German Workers</h2>
+                    <p class="section-subtitle">Select each of the four Nazi labour organisations below, then filter the 6-card matrix to weigh genuine improvements against hidden costs and limits.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- 4-Tab Organisation & Living Standards Explorer -->
+                <div class="liv-tabs-grid" role="tablist" aria-label="Nazi Workers Organisations and Living Standards">
+                    <button class="liv-tab-btn active" data-liv="0" role="tab" aria-selected="true">
+                        <span class="liv-kicker">Organisation 01 &bull; May 1933</span>
+                        <span class="liv-title">German Labour Front (DAF)</span>
+                    </button>
+                    <button class="liv-tab-btn" data-liv="1" role="tab" aria-selected="false">
+                        <span class="liv-kicker">Organisation 02 &bull; Leisure</span>
+                        <span class="liv-title">Strength Through Joy (KdF)</span>
+                    </button>
+                    <button class="liv-tab-btn" data-liv="2" role="tab" aria-selected="false">
+                        <span class="liv-kicker">Organisation 03 &bull; Workplaces</span>
+                        <span class="liv-title">Beauty of Labour (SdA)</span>
+                    </button>
+                    <button class="liv-tab-btn" data-liv="3" role="tab" aria-selected="false">
+                        <span class="liv-kicker">Scheme 04 &bull; 1938 Savings</span>
+                        <span class="liv-title">Volkswagen (KdF-Wagen)</span>
+                    </button>
+                </div>
+
+                <!-- Dynamic Living Standards Detail Grid -->
+                <div class="liv-detail-grid" id="liv-detail-panel">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Filterable Winners vs. Losers / Improvements vs. Limits Matrix -->
+                <div class="matrix-wrapper">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;">
+                        <div>
+                            <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);">
+                                Balanced GCSE Assessment &bull; Did All Workers Benefit?
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;">
+                                Workers' Living Standards: Genuine Improvements vs. Hidden Costs &amp; Limits
+                            </h3>
+                        </div>
+                        <span class="grade-badge">Filter 6 Key Factors</span>
+                    </div>
+
+                    <div class="filter-bar" role="group" aria-label="Filter Living Standards Cards">
+                        <button class="filter-btn active" data-lfil="all">All Points (6)</button>
+                        <button class="filter-btn" data-lfil="gain">Genuine Improvements (3)</button>
+                        <button class="filter-btn" data-lfil="limit">Hidden Costs &amp; Limits (3)</button>
+                    </div>
+
+                    <div class="living-matrix-grid">
+                        <!-- Card 1: Gain -->
+                        <article class="living-card" data-ltype="gain">
+                            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;">
+                                <span class="grade-badge green">Genuine Improvement</span>
+                                <span style="font-family:var(--font-mono);font-size:0.68rem;font-weight:700;color:var(--ink-muted);">01 &bull; Work</span>
+                            </div>
+                            <h4 style="font-family:var(--font-serif);font-size:1.06rem;font-weight:900;">Job Security &amp; Basic Subsistence Restored</h4>
+                            <p style="font-size:0.84rem;color:var(--ink-charcoal);line-height:1.48;">
+                                Millions of families escaped the despair of 1929–32 dole queues. Regular weekly pay packets meant families could afford rent, heating, and basic food once more, boosting workers' self-respect.
+                            </p>
+                        </article>
+
+                        <!-- Card 2: Gain -->
+                        <article class="living-card" data-ltype="gain">
+                            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;">
+                                <span class="grade-badge green">Genuine Improvement</span>
+                                <span style="font-family:var(--font-mono);font-size:0.68rem;font-weight:700;color:var(--ink-muted);">02 &bull; KdF</span>
+                            </div>
+                            <h4 style="font-family:var(--font-serif);font-size:1.06rem;font-weight:900;">Leisure &amp; Cultural Access via KdF</h4>
+                            <p style="font-size:0.84rem;color:var(--ink-charcoal);line-height:1.48;">
+                                Working-class Germans gained unprecedented access to subsidised theatre/concert tickets, sports classes, hiking trips, and holidays (10.3m holidaymakers in 1938), alongside cheap <em>Volksempfänger</em> radios.
+                            </p>
+                        </article>
+
+                        <!-- Card 3: Gain -->
+                        <article class="living-card" data-ltype="gain">
+                            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;">
+                                <span class="grade-badge green">Genuine Improvement</span>
+                                <span style="font-family:var(--font-mono);font-size:0.68rem;font-weight:700;color:var(--ink-muted);">03 &bull; SdA</span>
+                            </div>
+                            <h4 style="font-family:var(--font-serif);font-size:1.06rem;font-weight:900;">Cleaner Workplaces via Beauty of Labour</h4>
+                            <p style="font-size:0.84rem;color:var(--ink-charcoal);line-height:1.48;">
+                                <em>Beauty of Labour (SdA)</em> improved daily factory conditions through better lighting, ventilation, hot canteens, washrooms, and factory gardens—reducing workplace gloom and accidents.
+                            </p>
+                        </article>
+
+                        <!-- Card 4: Limit -->
+                        <article class="living-card limit" data-ltype="limit">
+                            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;">
+                                <span class="grade-badge crimson">Hidden Cost &amp; Limit</span>
+                                <span style="font-family:var(--font-mono);font-size:0.68rem;font-weight:700;color:var(--ink-muted);">04 &bull; Wages</span>
+                            </div>
+                            <h4 style="font-family:var(--font-serif);font-size:1.06rem;font-weight:900;">Stagnant Real Wages &amp; Longer Hours</h4>
+                            <p style="font-size:0.84rem;color:var(--ink-charcoal);line-height:1.48;">
+                                Basic wage rates stayed frozen near 1933 Depression lows; higher weekly earnings came only from longer hours (rising from ~43 hours in 1933 to ~49+ hours by 1939), while compulsory DAF and tax deductions took ~15–20% of pay.
+                            </p>
+                        </article>
+
+                        <!-- Card 5: Limit -->
+                        <article class="living-card limit" data-ltype="limit">
+                            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;">
+                                <span class="grade-badge crimson">Hidden Cost &amp; Limit</span>
+                                <span style="font-family:var(--font-mono);font-size:0.68rem;font-weight:700;color:var(--ink-muted);">05 &bull; Shortages</span>
+                            </div>
+                            <h4 style="font-family:var(--font-serif);font-size:1.06rem;font-weight:900;">Consumer Shortages ("Guns Before Butter")</h4>
+                            <p style="font-size:0.84rem;color:var(--ink-charcoal);line-height:1.48;">
+                                Prioritising rearmament and <em>autarky</em> starved consumer industries of raw materials and imports—causing shortages and higher prices for butter, meat, fruit, coffee, and quality textiles.
+                            </p>
+                        </article>
+
+                        <!-- Card 6: Limit -->
+                        <article class="living-card limit" data-ltype="limit">
+                            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;">
+                                <span class="grade-badge crimson">Hidden Cost &amp; Limit</span>
+                                <span style="font-family:var(--font-mono);font-size:0.68rem;font-weight:700;color:var(--ink-muted);">06 &bull; Freedom</span>
+                            </div>
+                            <h4 style="font-family:var(--font-serif);font-size:1.06rem;font-weight:900;">Loss of Workers' Rights &amp; Mobility</h4>
+                            <p style="font-size:0.84rem;color:var(--ink-charcoal);line-height:1.48;">
+                                With trade unions banned, workers could not strike or negotiate pay; the compulsory <em>Arbeitsbuch</em> (work book, 1935) stopped workers leaving for better-paid jobs, and Jews/minorities were excluded from all benefits.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             4. PART III: GRADE 8/9 HISTORIOGRAPHICAL EVALUATION & CHRONOLOGY
+             ================================================================== -->
+        <section id="part-3" class="section-block" aria-labelledby="part3-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="tr"></span>
+                        <span class="sq"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part III &bull; Historiographical Synthesis &amp; 1933–1939 Timeline</span>
+                    </div>
+                    <h2 id="part3-heading" class="section-title">Part III: Grade 8/9 Historiographical Evaluation &amp; Chronology (1933–1939)</h2>
+                    <p class="section-subtitle">Balance the two historical interpretations of Nazi economic recovery and workers' living standards, and review the six key chronological milestones below.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- Two Balanced Grade 8/9 Analytical Cards -->
+                <div class="hist-compare-grid">
+                    <article class="hist-card">
+                        <span class="grade-badge green">Interpretation A &bull; Economic Miracle &amp; Popular Consent</span>
+                        <h3>Why Many Workers Credited Hitler with Recovery</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Ending the Trauma of 1929–32:</strong> Having endured mass unemployment and Weimar collapse, millions of ordinary workers judged living standards against 1932—seeing regular wages and job security as a dramatic improvement.</li>
+                            <li><strong>Visible Public Works &amp; KdF Perks:</strong> Autobahns, factory canteens, subsidised theatre nights, and KdF holidays provided tangible rewards that won genuine gratitude and strengthened the "Hitler Myth".</li>
+                            <li><strong>Targeted Gains:</strong> Armaments and heavy-industry workers (in steel, chemicals, aircraft, and engineering) enjoyed overtime pay, bonuses, and higher status.</li>
+                        </ul>
+                    </article>
+
+                    <article class="hist-card limits">
+                        <span class="grade-badge crimson">Interpretation B &bull; Guns Before Butter &amp; Coerced Labour</span>
+                        <h3>Structural Limits of the War Economy &amp; Falling Real Standards</h3>
+                        <ul class="bullet-list">
+                            <li><strong>Illusion of Full Employment:</strong> Official figures hid ~1.5 million "invisible unemployed", while RAD and rearmament masked an unsustainable war-driven economy (<em>Wehrwirtschaft</em>).</li>
+                            <li><strong>Regimented, Unfree Labour:</strong> Under the DAF and <em>Arbeitsbuch</em>, workers lost collective bargaining, worked longer hours for frozen wage rates, and did unpaid SdA clean-up shifts.</li>
+                            <li><strong>Unequal &amp; Declining Consumer Quality:</strong> Luxury KdF cruises went mainly to better-off clerks/bosses, workers never received their paid-for <em>Volkswagen</em> cars, and "guns before butter" reduced food and clothing quality.</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <!-- 6-Node Interactive Timeline -->
+                <div class="timeline-wrapper">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;">
+                        <div>
+                            <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);">
+                                Chronological Synthesis &bull; Edexcel Paper 31 Revision
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;">
+                                Six Key Milestones in Employment &amp; Living Standards (1933–1939)
+                            </h3>
+                        </div>
+                        <span class="grade-badge">Click Any Milestone</span>
+                    </div>
+
+                    <div class="tl-nodes-grid" role="tablist" aria-label="Employment and Living Standards Milestones 1933 to 1939">
+                        <button class="tl-node-btn active" data-tl="0" role="tab" aria-selected="true">
+                            <span class="tl-yr">May 1933</span>
+                            <span class="tl-lbl">DAF &amp; Public Works</span>
+                        </button>
+                        <button class="tl-node-btn" data-tl="1" role="tab" aria-selected="false">
+                            <span class="tl-yr">Sep 1933</span>
+                            <span class="tl-lbl">First Autobahn Groundbreaking</span>
+                        </button>
+                        <button class="tl-node-btn" data-tl="2" role="tab" aria-selected="false">
+                            <span class="tl-yr">Mar–Jun 1935</span>
+                            <span class="tl-lbl">Conscription &amp; Compulsory RAD</span>
+                        </button>
+                        <button class="tl-node-btn" data-tl="3" role="tab" aria-selected="false">
+                            <span class="tl-yr">Sep 1936</span>
+                            <span class="tl-lbl">Göring's Four-Year Plan</span>
+                        </button>
+                        <button class="tl-node-btn" data-tl="4" role="tab" aria-selected="false">
+                            <span class="tl-yr">1938</span>
+                            <span class="tl-lbl">KdF Peak &amp; Volkswagen</span>
+                        </button>
+                        <button class="tl-node-btn" data-tl="5" role="tab" aria-selected="false">
+                            <span class="tl-yr">Jan 1939</span>
+                            <span class="tl-lbl">0.3m Official Unemployment</span>
+                        </button>
+                    </div>
+
+                    <div class="tl-detail-grid" id="tl-detail-grid">
+                        <!-- Populated via JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="editorial-footer">
+        <div class="container footer-flex">
+            <div>
+                <div style="font-family:var(--font-serif);font-weight:900;font-size:1.1rem;color:#FAF7F2;">
+                    Key Topic 4.3: Employment and Living Standards in Nazi Germany, 1933–1939 &bull; Interactive Broadsheet
+                </div>
+                <div style="font-size:0.8rem;color:#B8AFA0;margin-top:0.2rem;">
+                    Aligned with Pearson Edexcel GCSE History Paper 31 (Weimar &amp; Nazi Germany, 1918–39) &bull; Grade 8/9 Analytical Synthesis
+                </div>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.72rem;color:var(--accent-gold);">
+                RAD &bull; AUTOBAHNS &bull; REARMAMENT &bull; DAF &bull; KdF &bull; SdA
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* ======================================================================
+           1. PART I: 4-TAB POLICIES TO REDUCE UNEMPLOYMENT EXPLORER
+           ====================================================================== */
+        const empPolicies = [
+            {
+                eyebrow: "Policy 01 • National Labour Service (Reichsarbeitsdienst / RAD)",
+                title: "Temporary Voluntary Work Turned Compulsory 6-Month Service (June 1935)",
+                bullets: [
+                    "<strong>From Voluntary to Compulsory (June 1935):</strong> Initially expanded from Weimar voluntary schemes in 1933, the <strong>Reich Labour Service Law of June 1935</strong> made 6 months' service compulsory for all young men aged 18–25 before military conscription.",
+                    "<strong>Public &amp; Agricultural Work:</strong> RAD men drained marshes, cleared forests, built coastal dykes, dug drainage ditches, and constructed rural roads using spades and wheelbarrows rather than machinery to maximise employment.",
+                    "<strong>Camp Life &amp; Tiny Pocket Money:</strong> Men lived in military-style camps, wore uniforms, drilled with spades like rifles, and received meagre pocket money (around 25 pfennigs a day) plus food and lodging."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Explain that the RAD both cut registered unemployment figures immediately and conditioned young men for military discipline—even though many resented the hard manual labour and low pay.",
+                quote: "“Spade and rifle belong together; in the Labour Service every young German learns comradeship and hard physical toil.”",
+                cite: "— Konstantin Hierl, Leader of the Reich Labour Service (RAD) (1935)"
+            },
+            {
+                eyebrow: "Policy 02 • Public Works & Autobahns",
+                title: "Dr Hjalmar Schacht's New Plan (1934) & 3,500 km of Motorways",
+                bullets: [
+                    "<strong>State-Funded Construction:</strong> Under Economics Minister Dr Hjalmar Schacht's New Plan (1934), the government pumped billions of Reichsmarks into building schools, hospitals, housing, and the 1936 Berlin Olympic Stadium.",
+                    "<strong>The Autobahn Programme:</strong> Hitler personally broke ground on the first Autobahn in September 1933. Of 7,000 km planned, around <strong>3,500 km were built by 1939</strong>—employing up to <strong>125,000 men directly</strong> at its peak, plus tens of thousands in steel, cement, quarrying, and bridge-building.",
+                    "<strong>Propaganda &amp; Strategic Value:</strong> Although motorways actually employed fewer men than rearmament, photographs of Hitler shovelling earth gave the Nazis a huge propaganda triumph."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Avoid exaggerating Autobahn jobs—by 1936 direct Autobahn employment was falling while rearmament became the true engine of full employment.",
+                quote: "“Give me four years' time, and German unemployment will be conquered through great works of peace and reconstruction.”",
+                cite: "— Adolf Hitler, Proclamation to the German Nation (1 February 1933)"
+            },
+            {
+                eyebrow: "Policy 03 • Rearmament & Conscription (Wehrwirtschaft)",
+                title: "26 Billion RM Military Spending & 1.4 Million Men in Armed Forces",
+                bullets: [
+                    "<strong>Hitler's Top Economic Priority:</strong> From 1933—and especially under Hermann Göring's <strong>Four-Year Plan (1936)</strong>—Germany's economy was geared toward war readiness (<em>Wehrwirtschaft</em>). Military expenditure surged from <strong>1.9 billion RM (1933) to 26 billion RM (1938)</strong>.",
+                    "<strong>Reintroduction of Conscription (March 1935):</strong> Defying the Treaty of Versailles, Hitler reintroduced compulsory military service—expanding the armed forces from 100,000 in 1933 to <strong>1.4 million by 1939</strong> and removing over a million young men from the job market.",
+                    "<strong>Heavy Industry Boom:</strong> Millions more found jobs in aircraft, tank, artillery, munitions, shipbuilding, and synthetic fuel/rubber factories."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Rearmament was the single biggest reason unemployment fell so dramatically after 1935, turning mass joblessness into a severe labour shortage by 1938–39.",
+                quote: "“Within four years the German army must be operational, and within four years the German economy must be fit for war.”",
+                cite: "— Adolf Hitler, Secret Memorandum on the Four-Year Plan (August 1936)"
+            },
+            {
+                eyebrow: "Policy 04 • 'Invisible Unemployment' (Statistical Manipulation)",
+                title: "How Nazi Statistics Hid ~1.5 Million Jobless Germans by 1939",
+                bullets: [
+                    "<strong>Women Removed from Figures:</strong> Married women sacked from civil service/professions and women taking Marriage Loans (1933–37) were not counted as unemployed.",
+                    "<strong>Jews &amp; Political Prisoners Excluded:</strong> Jews dismissed from jobs and stripped of citizenship under the 1935 Nuremberg Laws vanished from unemployment registers, as did tens of thousands of anti-Nazis held in concentration camps.",
+                    "<strong>RAD, Conscripts &amp; Part-Time Workers:</strong> Hundreds of thousands of young men in the RAD and armed forces were removed from jobless totals, while anyone working even a few hours a week was counted as fully employed—hiding roughly <strong>1.5 million 'invisible unemployed'</strong> by 1939."
+                ],
+                stretch: "<strong>Grade 8/9 Evaluation Point:</strong> Even after accounting for ~1.5 million 'invisible unemployed', real job creation was still huge—explaining why most Germans felt the economic recovery was genuine.",
+                quote: "“Official statistics boast of 300,000 unemployed, yet they omit Jews driven from their livelihoods, women pushed out of offices, and men in labour camps.”",
+                cite: "— Exiled Social Democrat (Sopade) Economic Report (1938)"
+            }
+        ];
+
+        function selectEmpPolicy(idx) {
+            const item = empPolicies[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.emp-tab-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const panel = document.getElementById('emp-detail-panel');
+            if (panel) {
+                const bulletsHtml = item.bullets.map(b => `<li>${b}</li>`).join('');
+                panel.innerHTML = `
+                    <div>
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                            ${item.eyebrow}
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;line-height:1.2;margin-bottom:0.6rem;">
+                            ${item.title}
+                        </h3>
+                        <ul class="bullet-list">${bulletsHtml}</ul>
+                    </div>
+                    <div>
+                        <div class="stretch-callout">${item.stretch}</div>
+                        <blockquote class="source-blockquote">
+                            ${item.quote}
+                            <cite>${item.cite}</cite>
+                        </blockquote>
+                    </div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.emp-tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => selectEmpPolicy(Number(btn.getAttribute('data-emp'))));
+        });
+
+        /* ======================================================================
+           2. PART I: INTERACTIVE SVG UNEMPLOYMENT CHART INSPECTOR
+           ====================================================================== */
+        const unempMilestones = [
+            {
+                badge: "January 1933 • Great Depression Peak",
+                title: "Jan 1933: 6.1 Million Registered Unemployed (Armed Forces: 0.1m)",
+                copy: "When Hitler became Chancellor on 30 January 1933, over <strong>6.1 million Germans</strong> (roughly one in three workers) were registered unemployed, while Versailles restricted the army to 100,000 men.",
+                takeaway: "<strong>GCSE Exam Point:</strong> This crisis baseline explains why Hitler's promise of <em>'Work and Bread'</em> was vital to winning working-class conformity."
+            },
+            {
+                badge: "January 1935 • Public Works & Early Recovery",
+                title: "Jan 1935: Unemployment Cut More Than in Half to 2.9 Million",
+                copy: "By January 1935, registered unemployment fell to <strong>2.9 million</strong> through public works, Autobahns, Marriage Loans removing women from work, and early covert rearmament—just two months before conscription was announced in March 1935.",
+                takeaway: "<strong>GCSE Exam Point:</strong> Shows that recovery began before open conscription, boosted by public works and statistical exclusions."
+            },
+            {
+                badge: "January 1937 • Rearmament & Compulsory RAD",
+                title: "Jan 1937: Unemployment Falls to 1.8 Million (Armed Forces: 0.9m)",
+                copy: "Following the 1935 introduction of compulsory RAD and military conscription—and the launch of Göring's 1936 Four-Year Plan—registered unemployment dropped to <strong>1.8 million</strong> while the armed forces expanded ninefold to <strong>0.9 million</strong>.",
+                takeaway: "<strong>GCSE Exam Point:</strong> Demonstrates the decisive shift from peaceful public works to a military-driven economy."
+            },
+            {
+                badge: "January 1939 • 'Full Employment' vs. Invisible Unemployment",
+                title: "Jan 1939: 0.3m Official Unemployed vs. ~1.5m 'Invisible Unemployed'",
+                copy: "By January 1939, official unemployment stood at just <strong>300,000</strong> (creating acute labour shortages), while the armed forces reached <strong>1.4 million</strong>. However, historians estimate roughly <strong>1.5 million 'invisible unemployed'</strong>—women, Jews, prisoners, and RAD conscripts—were omitted from official counts.",
+                takeaway: "<strong>Grade 8/9 Synthesis:</strong> Contrast the propaganda boast of 'zero unemployment' with the ~1.5m hidden jobless to achieve top-band evaluation."
+            }
+        ];
+
+        function selectUnempMilestone(idx) {
+            const item = unempMilestones[idx];
+            if (!item) return;
+
+            const panel = document.getElementById('unemp-inspector-panel');
+            if (panel) {
+                panel.innerHTML = `
+                    <span class="grade-badge" style="margin-bottom:0.45rem;">${item.badge}</span>
+                    <h4 style="font-family:var(--font-serif);font-size:1.22rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                        ${item.title}
+                    </h4>
+                    <p style="font-size:0.89rem;color:var(--ink-charcoal);line-height:1.56;margin-bottom:0.75rem;">
+                        ${item.copy}
+                    </p>
+                    <div class="stretch-callout">${item.takeaway}</div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.unemp-trigger').forEach(node => {
+            const idx = Number(node.getAttribute('data-un'));
+            node.addEventListener('click', () => selectUnempMilestone(idx));
+            node.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    selectUnempMilestone(idx);
+                }
+            });
+        });
+
+        /* ======================================================================
+           3. PART II: 4-TAB WORKERS' LIVING STANDARDS EXPLORER
+           ====================================================================== */
+        const livingOrgs = [
+            {
+                eyebrow: "Organisation 01 • German Labour Front (Deutsche Arbeitsfront / DAF)",
+                title: "Replacing Banned Trade Unions Under Dr Robert Ley (May 1933)",
+                bullets: [
+                    "<strong>Banning Independent Trade Unions (2 May 1933):</strong> Hitler abolished free trade unions, seized their funds, arrested union leaders, and forced workers into the Nazi-controlled <strong>German Labour Front (DAF)</strong> led by Dr Robert Ley (reaching ~22 million members).",
+                    "<strong>Loss of Bargaining &amp; Strike Rights:</strong> Workers could no longer strike or negotiate pay; government 'Trustees of Labour' set wage rates, keeping hourly pay frozen near 1933 Depression lows while working hours rose from ~43 to ~49+ per week by 1939.",
+                    "<strong>The Work Book (Arbeitsbuch, 1935):</strong> Every worker had to carry an official record book; without employer permission, workers were barred from leaving for higher-paid jobs."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Emphasise that the DAF existed to control workers and boost productivity for the state—not to defend workers' rights against employers.",
+                quote: "“The trade unions have been abolished so that class warfare ends forever and every worker serves the German people.”",
+                cite: "— Dr Robert Ley, Leader of the German Labour Front (May 1933)"
+            },
+            {
+                eyebrow: "Organisation 02 • Strength Through Joy (Kraft durch Freude / KdF)",
+                title: "Subsidised Leisure, Theatre & Holidays to Boost Worker Morale",
+                bullets: [
+                    "<strong>Purpose of KdF:</strong> A sub-organisation of the DAF designed to organise workers' free time—convinced that happy, rested, and grateful workers would be more productive and loyal to Hitler.",
+                    "<strong>Cheap Culture, Sport &amp; Travel:</strong> Offered heavily subsidised theatre, opera, and cinema tickets, evening classes, sports coaching, weekend hikes, and cheap package holidays—with <strong>10.3 million Germans taking KdF holidays in 1938</strong>.",
+                    "<strong>Luxury Cruise Liners &amp; Limits:</strong> Built dedicated cruise ships like the <em>Wilhelm Gustloff</em> and <em>Robert Ley</em> for trips to Norway and Italy, though only a small minority of ordinary workers could afford overseas cruises (most berths went to Nazi officials and wealthier clerks)."
+                ],
+                stretch: "<strong>Grade 8/9 Nuance:</strong> KdF genuinely broadened working-class access to leisure and travel, yet every event was wrapped in Nazi propaganda and surveillance.",
+                quote: "“We want the German worker to enjoy the beauty of our homeland and the finest culture, so he returns refreshed to his workbench.”",
+                cite: "— Strength Through Joy (KdF) Propaganda Brochure (1937)"
+            },
+            {
+                eyebrow: "Organisation 03 • Beauty of Labour (Schönheit der Arbeit / SdA)",
+                title: "Cleaner Factories, Canteens & Gardens—Often Built in Unpaid Spare Time",
+                bullets: [
+                    "<strong>Improving Workplace Conditions:</strong> Another DAF branch, <em>Beauty of Labour (SdA)</em> campaigned to make factories cleaner, brighter, and healthier.",
+                    "<strong>Tangible Workplace Upgrades:</strong> Persuaded employers to install better lighting and ventilation, reduce noise, build hot canteens, washrooms, and changing facilities, and plant trees and gardens around factory grounds.",
+                    "<strong>The Hidden Catch for Workers:</strong> Employers received tax breaks for SdA projects, yet frequently expected workers themselves to clean, paint, and build the new facilities in their <strong>unpaid spare time</strong>—or risk losing their jobs."
+                ],
+                stretch: "<strong>GCSE Exam Tip:</strong> Always pair the genuine factory improvements of SdA with the critical caveat that workers often had to build them unpaid after hours.",
+                quote: "“Factories were repainted and canteens opened, yet the men were told to stay behind after their shifts without pay to lay the paths.”",
+                cite: "— Exiled Social Democrat (Sopade) Report on SdA (1937)"
+            },
+            {
+                eyebrow: "Scheme 04 • The Volkswagen ('People's Car' / KdF-Wagen) Scheme",
+                title: "Millions Paid Weekly Stamps—Yet Not One Civilian Received a Car",
+                bullets: [
+                    "<strong>Hitler's Promise of Affordable Motoring (1938):</strong> Designed by Ferdinand Porsche, the <em>KdF-Wagen</em> (later the Volkswagen Beetle) was marketed at 990 RM so ordinary families could own a car.",
+                    "<strong>The Weekly Savings Stamp Scheme:</strong> Workers paid <strong>5 RM per week</strong> into a savings card; once full, they were promised delivery of a new car. Over 330,000 Germans joined the scheme, contributing millions of Reichsmarks.",
+                    "<strong>War Production Diversion (1939):</strong> When the Second World War broke out in September 1939, the brand-new Fallersleben factory switched immediately to making military vehicles and munitions—<strong>not a single civilian received a car</strong>, and savers' money was never refunded."
+                ],
+                stretch: "<strong>Grade 8/9 Killer Example:</strong> The Volkswagen scheme is the ultimate symbol of Nazi living-standards propaganda: promises of modern consumer prosperity sacrificed to war preparation.",
+                quote: "“Five marks a week you must put aside, if in your own car you wish to ride!”",
+                cite: "— Official KdF-Wagen Savings Poster Slogan (1938)"
+            }
+        ];
+
+        function selectLivingOrg(idx) {
+            const item = livingOrgs[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.liv-tab-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const panel = document.getElementById('liv-detail-panel');
+            if (panel) {
+                const bulletsHtml = item.bullets.map(b => `<li>${b}</li>`).join('');
+                panel.innerHTML = `
+                    <div>
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);margin-bottom:0.25rem;">
+                            ${item.eyebrow}
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;line-height:1.2;margin-bottom:0.6rem;">
+                            ${item.title}
+                        </h3>
+                        <ul class="bullet-list">${bulletsHtml}</ul>
+                    </div>
+                    <div>
+                        <div class="stretch-callout">${item.stretch}</div>
+                        <blockquote class="source-blockquote">
+                            ${item.quote}
+                            <cite>${item.cite}</cite>
+                        </blockquote>
+                    </div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.liv-tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => selectLivingOrg(Number(btn.getAttribute('data-liv'))));
+        });
+
+        /* Filterable Winners vs. Losers / Improvements vs. Limits Matrix */
+        document.querySelectorAll('.filter-btn[data-lfil]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn[data-lfil]').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-lfil');
+                document.querySelectorAll('.living-card').forEach(card => {
+                    const ltype = card.getAttribute('data-ltype');
+                    card.style.display = (filter === 'all' || filter === ltype) ? 'flex' : 'none';
+                });
+                notifyIframeHeight();
+            });
+        });
+
+        /* ======================================================================
+           4. PART III: INTERACTIVE 1933–1939 CHRONOLOGY & EXAM APPLICATION
+           ====================================================================== */
+        const keyTopic43Timeline = [
+            {
+                badge: "May 1933 • Labour Control & Public Works",
+                title: "May 1933: Trade Unions Banned; DAF & Early Public Works Launched",
+                copy: "On 2 May 1933, Hitler abolishes independent trade unions and replaces them with Dr Robert Ley's German Labour Front (DAF), while launching state-funded public works schemes to attack the 6.1 million unemployment crisis.",
+                exam: "Use May 1933 to show how job creation was paired from the outset with the destruction of independent workers' rights."
+            },
+            {
+                badge: "September 1933 • Flagship Infrastructure",
+                title: "Sep 1933: First Autobahn Groundbreaking & KdF Founded (Nov 1933)",
+                copy: "Hitler personally shovels earth to begin the Frankfurt–Darmstadt Autobahn in September 1933, and in November 1933 launches Strength Through Joy (KdF) to win workers' loyalty through subsidised leisure.",
+                exam: "Strong example of how visible public works and KdF propaganda strengthened popular support for the regime."
+            },
+            {
+                badge: "March–June 1935 • Conscription & Compulsory RAD",
+                title: "Mar–Jun 1935: Military Conscription & Compulsory RAD Introduced",
+                copy: "In March 1935 Hitler reintroduces military conscription, and in June 1935 makes 6 months in the National Labour Service (RAD) compulsory for all men aged 18–25—accelerating the drop in registered unemployment.",
+                exam: "Crucial turning point showing how state compulsion and rearmament rapidly absorbed young unemployed men."
+            },
+            {
+                badge: "September 1936 • War Economy Acceleration",
+                title: "Sep 1936: Hermann Göring's Four-Year Plan ('Guns Before Butter')",
+                copy: "Göring's Four-Year Plan directs raw materials and labour into heavy industry, synthetic fuel, and armaments—driving military spending toward 26 billion RM by 1938 while squeezing consumer goods.",
+                exam: "Essential Grade 8/9 evidence for why real consumer living standards stagnated despite full employment."
+            },
+            {
+                badge: "1938 • Peak Leisure Propaganda & Car Savings",
+                title: "1938: 10.3m KdF Holidaymakers & Volkswagen Savings Scheme",
+                copy: "In 1938, KdF holidays reach a peak of 10.3 million participants and over 330,000 workers begin paying 5 RM a week for a KdF-Wagen—yet wartime conversion in 1939 means no civilian ever receives a car.",
+                exam: "Demonstrates both the scale of KdF leisure opportunities and the unfulfilled consumer promises of the Nazi regime."
+            },
+            {
+                badge: "January 1939 • Statistical 'Full Employment'",
+                title: "Jan 1939: Official Unemployment Hits 0.3m (~1.5m Invisible Unemployed)",
+                copy: "By January 1939, registered unemployment stands at just 300,000 alongside a 1.4-million-strong armed forces and severe factory labour shortages—while roughly 1.5 million 'invisible unemployed' remain excluded from official statistics.",
+                exam: "Best conclusion for any Paper 31 essay: Nazi policies conquered mass unemployment and restored basic security, yet relied on rearmament, statistical manipulation, and the loss of workers' freedoms."
+            }
+        ];
+
+        function renderTopic43Timeline(idx) {
+            const item = keyTopic43Timeline[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.tl-node-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const grid = document.getElementById('tl-detail-grid');
+            if (grid) {
+                grid.innerHTML = `
+                    <div>
+                        <span class="grade-badge" style="margin-bottom:0.45rem;">${item.badge}</span>
+                        <h3 style="font-family:var(--font-serif);font-size:1.36rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                            ${item.title}
+                        </h3>
+                        <p style="font-size:0.92rem;color:var(--ink-charcoal);line-height:1.58;">
+                            ${item.copy}
+                        </p>
+                    </div>
+                    <aside class="gcse-exam-box">
+                        <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-green);margin-bottom:0.35rem;">
+                            Edexcel Paper 31 &bull; Grade 8/9 Exam Application
+                        </div>
+                        <p style="font-size:0.88rem;color:var(--ink-charcoal);line-height:1.52;">
+                            ${item.exam}
+                        </p>
+                    </aside>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.tl-node-btn').forEach(btn => {
+            btn.addEventListener('click', () => renderTopic43Timeline(Number(btn.getAttribute('data-tl'))));
+        });
+
+        /* ======================================================================
+           5. GOOGLE SITES IFRAME HEIGHT SAFEGUARD (ResizeObserver + postMessage)
+           ====================================================================== */
+        function notifyIframeHeight() {
+            try {
+                if (window.parent && window.parent !== window) {
+                    const height = Math.ceil(document.documentElement.scrollHeight);
+                    window.parent.postMessage({ type: 'setHeight', height: height }, '*');
+                }
+            } catch (e) {
+                // Silently ignore cross-origin parent restrictions
+            }
+        }
+
+        if (typeof ResizeObserver !== 'undefined') {
+            const observer = new ResizeObserver(() => notifyIframeHeight());
+            if (document.body) {
+                observer.observe(document.body);
+            }
+        }
+        window.addEventListener('load', notifyIframeHeight);
+
+        // Initialize Default Interactive States
+        selectEmpPolicy(0);
+        selectUnempMilestone(0);
+        selectLivingOrg(0);
+        renderTopic43Timeline(0);
+    </script>
+</body>
+</html>

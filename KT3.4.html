@@ -1,0 +1,1676 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opposition, Resistance and Conformity in Nazi Germany, 1933–1939: Support, the Churches &amp; Youth Subcultures</title>
+    <!-- Google Fonts: Playfair Display, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           1. ARCHIVAL 1920s BROADSHEET + BAUHAUS TOKENS & GOOGLE SITES SAFE FLOW
+           ========================================================================== */
+        :root {
+            --bg-paper: #F4EFE6;
+            --bg-parchment-deep: #E8E0D2;
+            --bg-card: #FAF7F2;
+            --ink: #181715;
+            --ink-charcoal: #2D2A26;
+            --ink-muted: #57524A;
+            --ink-faint: #847B6F;
+            --rule-light: #CFC4B0;
+            --rule-heavy: #181715;
+
+            --accent-crimson: #9E2A2B;
+            --accent-crimson-soft: rgba(158, 42, 43, 0.11);
+            --accent-gold: #C88A2E;
+            --accent-gold-soft: rgba(200, 138, 46, 0.16);
+            --accent-blue: #1D4E6E;
+            --accent-blue-soft: rgba(29, 78, 110, 0.12);
+            --accent-green: #2E5A44;
+            --accent-green-soft: rgba(46, 90, 68, 0.12);
+
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+
+            --shadow-card: 0 4px 16px rgba(24, 23, 21, 0.06), 0 1px 3px rgba(24, 23, 21, 0.08);
+            --shadow-elevated: 0 12px 26px rgba(24, 23, 21, 0.14);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 14px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            height: auto;
+            min-height: 0;
+        }
+
+        body {
+            background-color: var(--bg-paper);
+            color: var(--ink);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.62;
+            -webkit-font-smoothing: antialiased;
+            background-image: radial-gradient(rgba(24, 23, 21, 0.045) 1px, transparent 0);
+            background-size: 24px 24px;
+            display: flow-root;
+        }
+
+        /* Prevent Grid & Flex blowout inside constrained Google Sites iframes */
+        .hero-metrics-grid > *,
+        .society-tabs-grid > *,
+        .society-detail-grid > *,
+        .spectrum-bar-grid > *,
+        .church-tabs-grid > *,
+        .church-detail-grid > *,
+        .church-eval-grid > *,
+        .youth-compare-grid > *,
+        .youth-matrix-grid > *,
+        .dual-pill-row > *,
+        .tl-nodes-grid > *,
+        .tl-detail-grid > * {
+            min-width: 0;
+        }
+
+        /* Top Weimar/Nazi Tricolor & Bauhaus Accent Bar */
+        .masthead-ribbon {
+            display: flex;
+            width: 100%;
+            height: 9px;
+        }
+        .masthead-ribbon span:nth-child(1) { flex: 2; background: #181715; }
+        .masthead-ribbon span:nth-child(2) { flex: 2; background: #9E2A2B; }
+        .masthead-ribbon span:nth-child(3) { flex: 2; background: #C88A2E; }
+        .masthead-ribbon span:nth-child(4) { flex: 1; background: #1D4E6E; }
+
+        .container {
+            width: 100%;
+            max-width: 1150px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+            min-width: 0;
+        }
+
+        .section-block {
+            margin-top: 3.4rem;
+            position: relative;
+            clear: both;
+        }
+
+        .section-header {
+            border-top: 3px solid var(--ink);
+            border-bottom: 1.5px solid var(--rule-light);
+            padding: 1.2rem 0;
+            margin-bottom: 1.75rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 1rem;
+        }
+
+        .bauhaus-shapes {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 0.45rem;
+        }
+        .bauhaus-shapes .sq { width: 10px; height: 10px; background: var(--accent-crimson); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .ci { width: 10px; height: 10px; border-radius: 50%; background: var(--accent-blue); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .tr {
+            width: 0; height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-bottom: 10px solid var(--accent-gold);
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .kicker {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            margin-left: 4px;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(1.68rem, 3vw, 2.32rem);
+            font-weight: 900;
+            line-height: 1.13;
+            letter-spacing: -0.02em;
+            overflow-wrap: break-word;
+        }
+
+        .section-subtitle {
+            font-family: var(--font-serif);
+            font-style: italic;
+            color: var(--ink-muted);
+            font-size: 1.03rem;
+            margin-top: 0.35rem;
+            max-width: 78ch;
+        }
+
+        .panel-shell {
+            background: var(--bg-card);
+            border: 2px solid var(--ink);
+            border-radius: var(--radius-lg);
+            padding: 1.6rem;
+            box-shadow: var(--shadow-card);
+            height: auto;
+        }
+
+        .grade-badge {
+            display: inline-block;
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.22rem 0.55rem;
+            border-radius: 4px;
+            background: var(--accent-gold-soft);
+            color: #7D510E;
+            border: 1px solid rgba(200, 138, 46, 0.45);
+        }
+
+        .stretch-callout {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-gold);
+            border-radius: 0 8px 8px 0;
+            padding: 0.9rem 1.05rem;
+            font-size: 0.86rem;
+            color: var(--ink-charcoal);
+            line-height: 1.52;
+        }
+
+        .spec-boundary-banner {
+            background: var(--bg-parchment-deep);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-crimson);
+            border-radius: 0 8px 8px 0;
+            padding: 0.9rem 1.1rem;
+            margin-top: 1.25rem;
+            font-size: 0.87rem;
+            color: var(--ink);
+            line-height: 1.52;
+        }
+
+        .source-blockquote {
+            margin-top: 0.75rem;
+            background: var(--bg-parchment-deep);
+            border-left: 4px solid var(--accent-crimson);
+            padding: 0.75rem 0.95rem;
+            border-radius: 0 6px 6px 0;
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 0.9rem;
+            color: var(--ink);
+        }
+
+        .source-blockquote cite {
+            display: block;
+            font-family: var(--font-mono);
+            font-style: normal;
+            font-size: 0.67rem;
+            font-weight: 700;
+            color: var(--ink-muted);
+            margin-top: 0.35rem;
+        }
+
+        .bullet-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .bullet-list li {
+            font-size: 0.89rem;
+            color: var(--ink-charcoal);
+            padding-left: 1.15rem;
+            position: relative;
+            line-height: 1.5;
+        }
+
+        .bullet-list li::before {
+            content: "▪";
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: var(--accent-crimson);
+            font-weight: 900;
+        }
+
+        /* ==========================================================================
+           2. BROADSHEET MASTHEAD & KEY METRICS STRIP
+           ========================================================================== */
+        .hero-masthead {
+            background: var(--bg-card);
+            border-bottom: 3px solid var(--ink);
+            padding: 1.9rem 0 2.6rem;
+            margin-bottom: 2.3rem;
+            display: flow-root;
+        }
+
+        .archival-dateline {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.6rem 1.2rem;
+            padding-bottom: 0.8rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--rule-light);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--ink-muted);
+        }
+
+        .hero-headline {
+            font-family: var(--font-serif);
+            font-size: clamp(2.05rem, 4.1vw, 3.45rem);
+            font-weight: 900;
+            line-height: 1.07;
+            letter-spacing: -0.025em;
+            margin: 0.4rem 0 0.9rem;
+            overflow-wrap: break-word;
+        }
+
+        .hero-headline .hl-crimson { color: var(--accent-crimson); }
+        .hero-headline .hl-gold { color: var(--accent-gold); font-style: italic; }
+
+        .hero-lead {
+            font-size: 1.02rem;
+            color: var(--ink-charcoal);
+            max-width: 82ch;
+            margin-bottom: 1.65rem;
+        }
+
+        .hero-metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.45rem;
+        }
+
+        .metric-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            box-shadow: var(--shadow-card);
+        }
+
+        .metric-card.gold { border-top-color: var(--accent-gold); }
+        .metric-card.blue { border-top-color: var(--accent-blue); }
+        .metric-card.green { border-top-color: var(--accent-green); }
+
+        .metric-tag {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+            letter-spacing: 0.05em;
+        }
+
+        .metric-val {
+            font-family: var(--font-serif);
+            font-size: 1.44rem;
+            font-weight: 900;
+            color: var(--ink);
+            line-height: 1.15;
+            margin: 0.22rem 0;
+        }
+
+        .metric-desc {
+            font-size: 0.81rem;
+            color: var(--ink-muted);
+            line-height: 1.4;
+        }
+
+        .jump-pills-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1.35rem;
+        }
+
+        .jump-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background: var(--bg-parchment-deep);
+            color: var(--ink);
+            border: 1.5px solid var(--ink);
+            border-radius: 999px;
+            padding: 0.45rem 0.9rem;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .jump-pill:hover {
+            background: var(--ink);
+            color: var(--bg-card);
+            transform: translateY(-1px);
+        }
+
+        /* ==========================================================================
+           3. PART I: THE EXTENT OF SUPPORT & CONFORMITY ACROSS GERMAN SOCIETY
+           ========================================================================== */
+        .society-tabs-grid {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 0.55rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .soc-tab-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 4px solid var(--accent-blue);
+            border-radius: 8px;
+            padding: 0.72rem 0.6rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .soc-tab-btn:nth-child(2) { border-top-color: var(--accent-gold); }
+        .soc-tab-btn:nth-child(3) { border-top-color: var(--accent-crimson); }
+        .soc-tab-btn:nth-child(4) { border-top-color: var(--accent-green); }
+        .soc-tab-btn:nth-child(5) { border-top-color: var(--accent-gold); }
+        .soc-tab-btn:nth-child(6) { border-top-color: var(--accent-blue); }
+
+        .soc-tab-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .soc-tab-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+        }
+
+        .soc-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.61rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .soc-tab-btn.active .soc-kicker {
+            color: var(--accent-gold);
+        }
+
+        .soc-title {
+            font-family: var(--font-serif);
+            font-size: 0.93rem;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .society-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.28fr) minmax(0, 0.97fr);
+            gap: 1.35rem;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-blue);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+            margin-bottom: 1.65rem;
+            align-items: start;
+        }
+
+        /* Peukert / Kershaw Spectrum of Conformity & Resistance */
+        .spectrum-wrapper {
+            border-top: 2px solid var(--ink);
+            padding-top: 1.4rem;
+        }
+
+        .spectrum-bar-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.85rem;
+            margin-top: 0.95rem;
+        }
+
+        .spec-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-green);
+            border-radius: 8px;
+            padding: 0.95rem;
+        }
+
+        .spec-card:nth-child(2) { border-top-color: var(--accent-blue); }
+        .spec-card:nth-child(3) { border-top-color: var(--accent-gold); }
+        .spec-card:nth-child(4) { border-top-color: var(--accent-crimson); }
+
+        /* ==========================================================================
+           4. PART II: OPPOSITION FROM THE CHURCHES (NIEMÖLLER & CATHOLIC/PROTESTANT)
+           ========================================================================== */
+        .church-tabs-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.7rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .ch-tab-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: 8px;
+            padding: 0.85rem 0.75rem;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .ch-tab-btn:nth-child(2) { border-top-color: var(--accent-blue); }
+        .ch-tab-btn:nth-child(3) { border-top-color: var(--accent-gold); }
+        .ch-tab-btn:nth-child(4) { border-top-color: var(--accent-green); }
+
+        .ch-tab-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .ch-tab-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+        }
+
+        .ch-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.64rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .ch-tab-btn.active .ch-kicker {
+            color: var(--accent-gold);
+        }
+
+        .ch-title {
+            font-family: var(--font-serif);
+            font-size: 1rem;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .church-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-left: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+            margin-bottom: 1.65rem;
+            align-items: start;
+        }
+
+        .church-eval-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.15rem;
+        }
+
+        .eval-box {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 5px solid var(--accent-green);
+            border-radius: var(--radius-md);
+            padding: 1.1rem;
+        }
+
+        .eval-box.limits {
+            border-top-color: var(--accent-gold);
+        }
+
+        /* ==========================================================================
+           5. PART III: OPPOSITION FROM THE YOUNG (EDELWEISS PIRATES & SWING YOUTH)
+           ========================================================================== */
+        .youth-compare-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.25rem;
+            margin-bottom: 1.65rem;
+        }
+
+        .youth-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-top: 6px solid var(--accent-green);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: var(--shadow-card);
+        }
+
+        .youth-card.swing {
+            border-top-color: var(--accent-blue);
+        }
+
+        .youth-art-banner {
+            background: var(--bg-parchment-deep);
+            border-bottom: 1.5px solid var(--ink);
+            padding: 0.65rem;
+        }
+
+        .youth-art-banner svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            border: 1px solid var(--ink);
+            border-radius: 4px;
+        }
+
+        .youth-card-body {
+            padding: 1.2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+            flex: 1;
+        }
+
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin: 0.85rem 0 1.2rem;
+        }
+
+        .filter-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--rule-light);
+            border-radius: 999px;
+            padding: 0.44rem 0.9rem;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 700;
+            cursor: pointer;
+            color: var(--ink);
+            transition: all 0.2s ease;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--ink);
+        }
+
+        .filter-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+            border-color: var(--ink);
+        }
+
+        .youth-matrix-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1rem;
+        }
+
+        .youth-comp-card {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-md);
+            padding: 1.05rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+        .dual-pill-row {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.6rem;
+        }
+
+        .pirate-box {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-green);
+            border-radius: 0 6px 6px 0;
+            padding: 0.65rem 0.75rem;
+            font-size: 0.83rem;
+        }
+
+        .swing-box {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-blue);
+            border-radius: 0 6px 6px 0;
+            padding: 0.65rem 0.75rem;
+            font-size: 0.83rem;
+        }
+
+        /* ==========================================================================
+           6. PART IV: INTERACTIVE 1933–1939 CHRONOLOGY & EXAM APPLICATION
+           ========================================================================== */
+        .tl-nodes-grid {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 0.6rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .tl-node-btn {
+            background: var(--bg-paper);
+            border: 1.5px solid var(--rule-light);
+            border-radius: var(--radius-md);
+            padding: 0.72rem 0.55rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .tl-node-btn:hover {
+            border-color: var(--ink);
+        }
+
+        .tl-node-btn.active {
+            background: var(--ink);
+            color: var(--bg-card);
+            border-color: var(--ink);
+            box-shadow: 0 4px 12px rgba(24, 23, 21, 0.2);
+        }
+
+        .tl-yr {
+            font-family: var(--font-mono);
+            font-size: 0.79rem;
+            font-weight: 800;
+            color: var(--accent-crimson);
+            display: block;
+        }
+
+        .tl-node-btn.active .tl-yr {
+            color: var(--accent-gold);
+        }
+
+        .tl-lbl {
+            font-size: 0.74rem;
+            font-weight: 600;
+            line-height: 1.24;
+            margin-top: 0.22rem;
+            display: block;
+        }
+
+        .tl-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            background: var(--bg-paper);
+            border: 1.5px solid var(--ink);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+        }
+
+        .gcse-exam-box {
+            background: var(--bg-card);
+            border: 1.5px solid var(--accent-green);
+            border-left: 6px solid var(--accent-green);
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.15rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* ==========================================================================
+           7. FOOTER & RESPONSIVE BREAKPOINTS (<=1024px & <=640px)
+           ========================================================================== */
+        .editorial-footer {
+            background: var(--ink);
+            color: var(--bg-parchment-deep);
+            border-top: 5px solid var(--accent-crimson);
+            margin-top: 3.8rem;
+            padding: 2rem 0;
+        }
+
+        .footer-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-metrics-grid,
+            .spectrum-bar-grid,
+            .church-tabs-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .society-tabs-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+            .society-detail-grid,
+            .church-detail-grid,
+            .church-eval-grid,
+            .youth-compare-grid,
+            .youth-matrix-grid,
+            .tl-detail-grid {
+                grid-template-columns: 1fr;
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-metrics-grid,
+            .spectrum-bar-grid,
+            .church-tabs-grid,
+            .dual-pill-row {
+                grid-template-columns: 1fr;
+            }
+            .society-tabs-grid,
+            .tl-nodes-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Weimar/Nazi Tricolor & Bauhaus Accent Bar -->
+    <div class="masthead-ribbon" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- ======================================================================
+         1. BROADSHEET MASTHEAD & KEY METRICS STRIP
+         ====================================================================== -->
+    <header class="hero-masthead" id="top">
+        <div class="container">
+            <div class="archival-dateline">
+                <span>ARCHIVAL DOSSIER // 1933–1939 &bull; KEY TOPIC 3.4: OPPOSITION, RESISTANCE &amp; CONFORMITY</span>
+                <span>EDEXCEL GCSE HISTORY PAPER 31 &bull; WEIMAR &amp; NAZI GERMANY, 1918–39</span>
+                <span>CONFESSING CHURCH &bull; EDELWEISS PIRATES &bull; SWING YOUTH</span>
+            </div>
+
+            <div class="bauhaus-shapes" aria-hidden="true">
+                <span class="sq"></span>
+                <span class="ci"></span>
+                <span class="tr"></span>
+                <span class="kicker">Key Topic 3.4 &bull; Consensus, Private Grumbling &amp; Non-Conformity</span>
+            </div>
+
+            <h1 class="hero-headline">
+                Opposition, <span class="hl-crimson">Resistance</span> and <span class="hl-gold">Conformity</span> in Nazi Germany, 1933–1939
+            </h1>
+
+            <p class="hero-lead">
+                Between 1933 and 1939, there was remarkably little organised political resistance capable of overthrowing Adolf Hitler. Millions of Germans actively supported or outwardly conformed to the regime because of economic recovery, national pride, propaganda, and fear of the SS-Gestapo police state. Yet beneath the surface of <em>Volksgemeinschaft</em> ("people's community"), principled dissent survived—most visibly within the <strong>Christian Churches</strong> under leaders like <strong>Pastor Martin Niemöller</strong>, and among non-conformist young people such as the <strong>Edelweiss Pirates</strong> and the <strong>Swing Youth</strong>.
+            </p>
+
+            <!-- Headline Key Metrics Strip -->
+            <div class="hero-metrics-grid" aria-label="Headline Support, Church and Youth Opposition Metrics">
+                <div class="metric-card green">
+                    <div class="metric-tag">Social Consensus &bull; 1933–39</div>
+                    <div class="metric-val">High Conformity</div>
+                    <div class="metric-desc">Driven by falling unemployment (6m to 0.3m), Versailles reversals, and the "Hitler Myth".</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-tag">1934 &bull; Protestant Split</div>
+                    <div class="metric-val">~6,000 Pastors</div>
+                    <div class="metric-desc">Joined Niemöller's Confessing Church vs. ~2,000 pro-Nazi "German Christians".</div>
+                </div>
+                <div class="metric-card blue">
+                    <div class="metric-tag">By 1939 &bull; Youth Control</div>
+                    <div class="metric-val">88% in Hitler Youth</div>
+                    <div class="metric-desc">Over 7.3 million enrolled—yet thousands rebelled via Edelweiss Pirates &amp; Swing Youth.</div>
+                </div>
+                <div class="metric-card gold">
+                    <div class="metric-tag">Paper 31 Scope &bull; 1933–39</div>
+                    <div class="metric-val">Pre-War Focus</div>
+                    <div class="metric-desc">Covers pre-war dissent; wartime groups like the White Rose (1942–43) fall outside specification.</div>
+                </div>
+            </div>
+
+            <!-- Specification Scope Callout -->
+            <div class="spec-boundary-banner" role="note">
+                <strong>Edexcel GCSE Paper 31 Specification Boundary (1933–1939):</strong> This module covers opposition, resistance, and conformity in Nazi Germany up to <strong>1939</strong>—focusing on the extent of social support, Church opposition (such as Pastor Martin Niemöller), and youth subcultures (the <strong>Edelweiss Pirates</strong> and <strong>Swing Youth</strong>). Note that the <strong>White Rose group's</strong> leaflet campaign took place during the Second World War in <strong>1942–43</strong> and falls outside the 1918–39 specification.
+            </div>
+
+            <!-- Quick-Jump Navigation Bar -->
+            <nav class="jump-pills-row" aria-label="Jump to Infographic Sections">
+                <a href="#part-1" class="jump-pill">Part I &bull; Extent of Support &amp; Conformity Across Society</a>
+                <a href="#part-2" class="jump-pill">Part II &bull; Opposition from the Churches (Pastor Niemöller)</a>
+                <a href="#part-3" class="jump-pill">Part III &bull; Opposition from the Young (Pirates &amp; Swing Youth)</a>
+                <a href="#part-4" class="jump-pill">Part IV &bull; 1933–39 Chronology &amp; Exam Check</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ==================================================================
+             2. PART I: THE EXTENT OF SUPPORT & CONFORMITY ACROSS SOCIETY
+             ================================================================== -->
+        <section id="part-1" class="section-block" aria-labelledby="part1-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part I &bull; Social Consensus, Self-Interest &amp; Everyday Grumbling</span>
+                    </div>
+                    <h2 id="part1-heading" class="section-title">Part I: The Extent of Support &amp; Conformity Across German Society</h2>
+                    <p class="section-subtitle">Click each of the six social groups below to compare why Germans supported or conformed to Nazi rule—and where private grumbling (<em>Meckern</em>) persisted.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- 6-Group Social Conformity Selector -->
+                <div class="society-tabs-grid" role="tablist" aria-label="Six Sections of German Society 1933 to 1939">
+                    <button class="soc-tab-btn active" data-soc="0" role="tab" aria-selected="true">
+                        <span class="soc-kicker">Group 01 &bull; Labour</span>
+                        <span class="soc-title">Industrial Workers</span>
+                    </button>
+                    <button class="soc-tab-btn" data-soc="1" role="tab" aria-selected="false">
+                        <span class="soc-kicker">Group 02 &bull; Core Base</span>
+                        <span class="soc-title">Mittelstand &amp; Artisans</span>
+                    </button>
+                    <button class="soc-tab-btn" data-soc="2" role="tab" aria-selected="false">
+                        <span class="soc-kicker">Group 03 &bull; Industry</span>
+                        <span class="soc-title">Big Business Elites</span>
+                    </button>
+                    <button class="soc-tab-btn" data-soc="3" role="tab" aria-selected="false">
+                        <span class="soc-kicker">Group 04 &bull; Rural</span>
+                        <span class="soc-title">Farmers &amp; Peasants</span>
+                    </button>
+                    <button class="soc-tab-btn" data-soc="4" role="tab" aria-selected="false">
+                        <span class="soc-kicker">Group 05 &bull; Family</span>
+                        <span class="soc-title">Women &amp; Mothers</span>
+                    </button>
+                    <button class="soc-tab-btn" data-soc="5" role="tab" aria-selected="false">
+                        <span class="soc-kicker">Group 06 &bull; State</span>
+                        <span class="soc-title">Army &amp; Conservatives</span>
+                    </button>
+                </div>
+
+                <!-- Dynamic Social Group Detail Panel -->
+                <div class="society-detail-grid" id="society-detail-panel">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Grade 8/9 Historiography: The Spectrum of Conformity & Resistance -->
+                <div class="spectrum-wrapper">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;">
+                        <div>
+                            <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);">
+                                Grade 8/9 Historiography &bull; Ian Kershaw &amp; Detlev Peukert
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;">
+                                Why Was There So Little Organised Political Resistance (1933–1939)?
+                            </h3>
+                        </div>
+                        <span class="grade-badge">Spectrum of Behaviour</span>
+                    </div>
+
+                    <div class="spectrum-bar-grid">
+                        <div class="spec-card">
+                            <div style="font-family:var(--font-mono);font-size:0.66rem;font-weight:800;text-transform:uppercase;color:var(--accent-green);margin-bottom:0.25rem;">
+                                1. Enthusiastic Support
+                            </div>
+                            <p style="font-size:0.83rem;color:var(--ink-charcoal);line-height:1.45;">
+                                Millions genuinely admired Hitler (<strong>Ian Kershaw's "Hitler Myth"</strong>) for ending Depression unemployment, crushing Communism, and tearing up the Treaty of Versailles (Saar 1935, Rhineland 1936, Anschluss 1938).
+                            </p>
+                        </div>
+
+                        <div class="spec-card">
+                            <div style="font-family:var(--font-mono);font-size:0.66rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);margin-bottom:0.25rem;">
+                                2. Outward Conformity
+                            </div>
+                            <p style="font-size:0.83rem;color:var(--ink-charcoal);line-height:1.45;">
+                                Many Germans gave the <em>Heil Hitler</em> salute, hung swastika flags, and joined Nazi associations (DAF, NSV) simply to keep their jobs, win promotions, or protect their families from suspicion.
+                            </p>
+                        </div>
+
+                        <div class="spec-card">
+                            <div style="font-family:var(--font-mono);font-size:0.66rem;font-weight:800;text-transform:uppercase;color:#8A5A00;margin-bottom:0.25rem;">
+                                3. Private Grumbling (Meckern)
+                            </div>
+                            <p style="font-size:0.83rem;color:var(--ink-charcoal);line-height:1.45;">
+                                Exiled SPD (<em>Sopade</em>) reports show widespread private complaints about low wages, butter shortages, corruption of local Nazi bosses (<em>"little Hitlers"</em>), and anti-Nazi jokes—without attempting to overthrow Hitler.
+                            </p>
+                        </div>
+
+                        <div class="spec-card">
+                            <div style="font-family:var(--font-mono);font-size:0.66rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                                4. Active &amp; Cultural Dissent
+                            </div>
+                            <p style="font-size:0.83rem;color:var(--ink-charcoal);line-height:1.45;">
+                                Because KPD and SPD networks were smashed in 1933 (and divided by mutual hostility), sustained pre-war dissent came mainly from <strong>Church leaders</strong> defending faith and <strong>youth subcultures</strong> rejecting regimentation.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             3. PART II: OPPOSITION FROM THE CHURCHES (PASTOR NIEMÖLLER & BEYOND)
+             ================================================================== -->
+        <section id="part-2" class="section-block" aria-labelledby="part2-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="ci"></span>
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="kicker">Part II &bull; Moral Dissent Against Nazification of Religion</span>
+                    </div>
+                    <h2 id="part2-heading" class="section-title">Part II: Opposition from the Churches — Pastor Niemöller &amp; Religious Resistance</h2>
+                    <p class="section-subtitle">Select each focus area below to examine Pastor Martin Niemöller's Confessing Church, Protestant martyrs, Catholic opposition, and the historical limits of Church resistance.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- 4-Tab Church Opposition Explorer -->
+                <div class="church-tabs-grid" role="tablist" aria-label="Church Opposition Case Studies">
+                    <button class="ch-tab-btn active" data-ch="0" role="tab" aria-selected="true">
+                        <span class="ch-kicker">Key Individual &bull; 1933–45</span>
+                        <span class="ch-title">Pastor Martin Niemöller &amp; Confessing Church</span>
+                    </button>
+                    <button class="ch-tab-btn" data-ch="1" role="tab" aria-selected="false">
+                        <span class="ch-kicker">Protestant Dissent &bull; 1934–39</span>
+                        <span class="ch-title">Barmen Declaration, Bonhoeffer &amp; Schneider</span>
+                    </button>
+                    <button class="ch-tab-btn" data-ch="2" role="tab" aria-selected="false">
+                        <span class="ch-kicker">Catholic Opposition &bull; 1936–39</span>
+                        <span class="ch-title">Pope Pius XI, Crucifix Protests &amp; Galen</span>
+                    </button>
+                    <button class="ch-tab-btn" data-ch="3" role="tab" aria-selected="false">
+                        <span class="ch-kicker">Grade 8/9 Evaluation</span>
+                        <span class="ch-title">How Effective Was Church Opposition?</span>
+                    </button>
+                </div>
+
+                <!-- Dynamic Church Opposition Detail Grid -->
+                <div class="church-detail-grid" id="church-detail-panel">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Strengths vs. Limitations Evaluation Grid -->
+                <div class="church-eval-grid">
+                    <article class="eval-box">
+                        <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-green);margin-bottom:0.25rem;">
+                            Significance &bull; Why Church Opposition Mattered
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.12rem;font-weight:900;margin-bottom:0.45rem;">
+                            The Only Legal Institution Not Fully Co-ordinated
+                        </h3>
+                        <ul class="bullet-list">
+                            <li><strong>Surviving Alternative Loyalty:</strong> Unlike political parties and trade unions, the Churches survived as mass organisations whose members owed primary loyalty to God rather than the <em>Führer</em>.</li>
+                            <li><strong>Public Moral Protest:</strong> Over 6,000 pastors joined Niemöller's Confessing Church, and Catholic protests in Oldenburg (1936) forced the Nazis to restore crucifixes in schools.</li>
+                            <li><strong>Heavy Personal Sacrifice:</strong> Over 800 Confessing Church pastors and ~400 Catholic priests were imprisoned in concentration camps (including Dachau's Priest Barracks).</li>
+                        </ul>
+                    </article>
+
+                    <article class="eval-box limits">
+                        <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:#8A5A00;margin-bottom:0.25rem;">
+                            Limitations &bull; Grade 8/9 Nuance
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.12rem;font-weight:900;margin-bottom:0.45rem;">
+                            Defensive Protection of Church Autonomy, Not Overthrow
+                        </h3>
+                        <ul class="bullet-list">
+                            <li><strong>Narrow Focus:</strong> Most churchmen protested only when Nazi policies threatened church governance, Christian doctrine, or church schools—not to overthrow the Nazi dictatorship itself.</li>
+                            <li><strong>Silence on Persecution of Jews (1933–39):</strong> Apart from rare individuals like Dietrich Bonhoeffer and Heinrich Grüber, the Churches largely failed to speak out against the Nuremberg Laws or <em>Kristallnacht</em>.</li>
+                            <li><strong>Patriotic Support:</strong> Many pastors and bishops welcomed Hitler's anti-Communism, rearmament, and foreign policy successes.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             4. PART III: OPPOSITION FROM THE YOUNG (EDELWEISS PIRATES & SWING YOUTH)
+             ================================================================== -->
+        <section id="part-3" class="section-block" aria-labelledby="part3-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="tr"></span>
+                        <span class="sq"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part III &bull; Rejecting the Hitler Youth &amp; Nazi Conformity</span>
+                    </div>
+                    <h2 id="part3-heading" class="section-title">Part III: Opposition from the Young — The Edelweiss Pirates &amp; Swing Youth</h2>
+                    <p class="section-subtitle">Despite compulsory Hitler Youth membership laws (1936 &amp; 1939), thousands of teenagers rebelled against Nazi military drill, uniforms, and cultural censorship.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <!-- Side-by-Side Youth Subcultures Cards with Custom Broadsheet SVG Emblems -->
+                <div class="youth-compare-grid">
+                    <!-- Edelweiss Pirates Card -->
+                    <article class="youth-card">
+                        <div class="youth-art-banner">
+                            <svg viewBox="0 0 380 155" width="100%" height="auto" role="img" aria-label="Archival emblem illustration of the Edelweiss Pirates badge and Rhineland hiking resistance">
+                                <rect width="380" height="155" fill="#181715"/>
+                                <rect x="12" y="12" width="356" height="131" fill="none" stroke="#2E5A44" stroke-width="2.5"/>
+                                <!-- Stylised Edelweiss Flower Badge -->
+                                <circle cx="76" cy="77" r="42" fill="#2E5A44" stroke="#FAF7F2" stroke-width="2"/>
+                                <polygon points="76,44 83,68 107,68 88,82 95,105 76,91 57,105 64,82 45,68 69,68" fill="#FAF7F2"/>
+                                <circle cx="76" cy="77" r="9" fill="#C88A2E"/>
+                                <text x="242" y="42" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#C88A2E">WORKING-CLASS YOUTH &bull; RHINELAND</text>
+                                <text x="242" y="68" text-anchor="middle" font-family="Playfair Display, serif" font-size="18" font-weight="900" fill="#FAF7F2">Edelweiss Pirates</text>
+                                <text x="242" y="90" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" fill="#E8E0D2">Cologne, Essen &amp; Düsseldorf</text>
+                                <text x="242" y="108" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="#CFC4B0">Hiking &bull; Parody Songs &bull; Anti-HJ Clashes</text>
+                                <text x="242" y="128" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="700" fill="#9E2A2B">"ETERNAL WAR ON THE HITLER YOUTH"</text>
+                            </svg>
+                        </div>
+                        <div class="youth-card-body">
+                            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;">
+                                <span style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-green);">
+                                    Working-Class Subculture &bull; Late 1930s
+                                </span>
+                                <span class="grade-badge">Physical &amp; Cultural Rebellion</span>
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.24rem;font-weight:900;">
+                                The Edelweiss Pirates (Edelweisspiraten)
+                            </h3>
+                            <ul class="bullet-list">
+                                <li><strong>Who They Were:</strong> Loosely organised groups of working-class boys and girls aged 14–17 in industrial cities of western Germany (Cologne, Essen, Düsseldorf, Duisburg) who resented the rigid military drill and dull regimentation of the Hitler Youth (HJ).</li>
+                                <li><strong>Distinctive Identity:</strong> Wore checked shirts, dark short trousers, white socks, and a metal <strong>edelweiss flower badge</strong> (or skull-and-crossbones pin) on their lapels.</li>
+                                <li><strong>Activities &amp; Defiance:</strong> Went on weekend hiking and camping trips into the countryside without Nazi supervision; sang banned Youth Movement songs and parodies mocking Nazi leaders; painted anti-Nazi slogans on walls; and physically ambushed Hitler Youth patrols (<em>Streifendienst</em>).</li>
+                            </ul>
+                            <blockquote class="source-blockquote">
+                                “Hitler's power may lay us low, and keep us locked in chains / But we will smash the chains one day, we'll be free again.”
+                                <cite>— Song of the Edelweiss Pirates (Late 1930s)</cite>
+                            </blockquote>
+                        </div>
+                    </article>
+
+                    <!-- Swing Youth Card -->
+                    <article class="youth-card swing">
+                        <div class="youth-art-banner">
+                            <svg viewBox="0 0 380 155" width="100%" height="auto" role="img" aria-label="Archival emblem illustration of the Swing Youth gramophone record and banned jazz culture">
+                                <rect width="380" height="155" fill="#1D4E6E"/>
+                                <rect x="12" y="12" width="356" height="131" fill="none" stroke="#C88A2E" stroke-width="2.5"/>
+                                <!-- Stylised Vinyl Gramophone Record -->
+                                <circle cx="76" cy="77" r="42" fill="#181715" stroke="#FAF7F2" stroke-width="2"/>
+                                <circle cx="76" cy="77" r="28" fill="none" stroke="#57524A" stroke-width="1.2"/>
+                                <circle cx="76" cy="77" r="14" fill="#9E2A2B"/>
+                                <circle cx="76" cy="77" r="3.5" fill="#FAF7F2"/>
+                                <text x="242" y="42" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" font-weight="800" fill="#C88A2E">MIDDLE-CLASS YOUTH &bull; HAMBURG / BERLIN</text>
+                                <text x="242" y="68" text-anchor="middle" font-family="Playfair Display, serif" font-size="18" font-weight="900" fill="#FAF7F2">Swing Youth</text>
+                                <text x="242" y="90" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" fill="#E8E0D2">Swingjugend (1937–1939)</text>
+                                <text x="242" y="108" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="#DCE8F0">Banned US Jazz &bull; Jitterbug &bull; English Style</text>
+                                <text x="242" y="128" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="700" fill="#FAF7F2">"SWING HEIL!" MOCKING NAZI SALUTES</text>
+                            </svg>
+                        </div>
+                        <div class="youth-card-body">
+                            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;">
+                                <span style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);">
+                                    Middle &amp; Upper-Class Subculture &bull; Late 1930s
+                                </span>
+                                <span class="grade-badge">Apolitical Cultural Non-Conformity</span>
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.24rem;font-weight:900;">
+                                The Swing Youth (Swingjugend)
+                            </h3>
+                            <ul class="bullet-list">
+                                <li><strong>Who They Were:</strong> Wealthier middle- and upper-class teenagers in major port and cultural cities—especially <strong>Hamburg, Berlin, Frankfurt, and Kiel</strong>—whose families could afford gramophones, imported records, and fashionable clothes.</li>
+                                <li><strong>Distinctive Identity:</strong> Rejected Nazi uniforms and clean-cut ideals: boys grew long hair and wore baggy English-style tweed jackets and carried rolled umbrellas; girls wore make-up, short skirts, and painted fingernails.</li>
+                                <li><strong>Activities &amp; Defiance:</strong> Gathered in private homes and underground cafés to listen to banned American and British swing/jazz records (Benny Goodman, Duke Ellington), danced the jitterbug, greeted each other with a mocking <em>"Swing Heil!"</em>, and welcomed Jewish teenagers into their circles.</li>
+                            </ul>
+                            <blockquote class="source-blockquote">
+                                “They are completely indifferent to the ideals of National Socialism... dancing wildly to Negro and Jewish jazz music and imitating English fashion.”
+                                <cite>— Gestapo Report on Hamburg Swing Youth (1938)</cite>
+                            </blockquote>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Filterable Direct Comparison Matrix: Edelweiss Pirates vs. Swing Youth -->
+                <div style="border-top:2px solid var(--ink);padding-top:1.35rem;">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;">
+                        <div>
+                            <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);">
+                                Direct Exam Comparison &bull; Edexcel Paper 31
+                            </div>
+                            <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;">
+                                Comparing the Edelweiss Pirates &amp; the Swing Youth
+                            </h3>
+                        </div>
+                        <span class="grade-badge">Class, Methods &amp; Nazi Response</span>
+                    </div>
+
+                    <div class="filter-bar" role="group" aria-label="Filter Youth Opposition Comparison Dimensions">
+                        <button class="filter-btn active" data-yfil="all">All 4 Dimensions</button>
+                        <button class="filter-btn" data-yfil="class">Social Class &amp; Location</button>
+                        <button class="filter-btn" data-yfil="style">Dress &amp; Lifestyle</button>
+                        <button class="filter-btn" data-yfil="methods">Forms of Defiance</button>
+                        <button class="filter-btn" data-yfil="response">Nazi Response &amp; Limits</button>
+                    </div>
+
+                    <div class="youth-matrix-grid">
+                        <!-- Dimension 1 -->
+                        <article class="youth-comp-card" data-ytype="class">
+                            <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-green);">
+                                Dimension 01 &bull; Social Background
+                            </div>
+                            <h4 style="font-family:var(--font-serif);font-size:1.06rem;font-weight:900;">Social Class &amp; Geography</h4>
+                            <div class="dual-pill-row">
+                                <div class="pirate-box">
+                                    <strong style="color:var(--accent-green);display:block;font-size:0.73rem;text-transform:uppercase;">Edelweiss Pirates</strong>
+                                    Working-class youth (aged 14–17) in industrial Rhineland and Ruhr cities (Cologne, Essen, Düsseldorf).
+                                </div>
+                                <div class="swing-box">
+                                    <strong style="color:var(--accent-blue);display:block;font-size:0.73rem;text-transform:uppercase;">Swing Youth</strong>
+                                    Affluent middle- and upper-class youth in cosmopolitan cities like Hamburg, Berlin, and Frankfurt.
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Dimension 2 -->
+                        <article class="youth-comp-card" data-ytype="style">
+                            <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);">
+                                Dimension 02 &bull; Cultural Identity
+                            </div>
+                            <h4 style="font-family:var(--font-serif);font-size:1.06rem;font-weight:900;">Dress, Music &amp; Leisure</h4>
+                            <div class="dual-pill-row">
+                                <div class="pirate-box">
+                                    <strong style="color:var(--accent-green);display:block;font-size:0.73rem;text-transform:uppercase;">Edelweiss Pirates</strong>
+                                    Checked shirts, white socks, edelweiss badges; hiking, camping, and singing banned folk/parody songs.
+                                </div>
+                                <div class="swing-box">
+                                    <strong style="color:var(--accent-blue);display:block;font-size:0.73rem;text-transform:uppercase;">Swing Youth</strong>
+                                    Long hair, British coats, make-up; dancing the jitterbug to banned American swing &amp; jazz records.
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Dimension 3 -->
+                        <article class="youth-comp-card" data-ytype="methods">
+                            <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-gold);">
+                                Dimension 03 &bull; Nature of Opposition
+                            </div>
+                            <h4 style="font-family:var(--font-serif);font-size:1.06rem;font-weight:900;">How They Challenged the Regime</h4>
+                            <div class="dual-pill-row">
+                                <div class="pirate-box">
+                                    <strong style="color:var(--accent-green);display:block;font-size:0.73rem;text-transform:uppercase;">Edelweiss Pirates</strong>
+                                    More confrontational: skipped HJ meetings, graffitied anti-Nazi slogans, and beat up Hitler Youth patrols.
+                                </div>
+                                <div class="swing-box">
+                                    <strong style="color:var(--accent-blue);display:block;font-size:0.73rem;text-transform:uppercase;">Swing Youth</strong>
+                                    Apolitical cultural rebellion: mocked Nazi conformity with <em>"Swing Heil!"</em> and mixed freely with Jewish youth.
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Dimension 4 -->
+                        <article class="youth-comp-card" data-ytype="response">
+                            <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);">
+                                Dimension 04 &bull; Impact &amp; Crackdown
+                            </div>
+                            <h4 style="font-family:var(--font-serif);font-size:1.06rem;font-weight:900;">Nazi Reaction &amp; Historical Limits</h4>
+                            <div class="dual-pill-row">
+                                <div class="pirate-box">
+                                    <strong style="color:var(--accent-green);display:block;font-size:0.73rem;text-transform:uppercase;">Edelweiss Pirates</strong>
+                                    Arrested by Gestapo, heads shaved publicly, or sent to youth labour camps—yet lacked national leadership to threaten Hitler.
+                                </div>
+                                <div class="swing-box">
+                                    <strong style="color:var(--accent-blue);display:block;font-size:0.73rem;text-transform:uppercase;">Swing Youth</strong>
+                                    Himmler ordered raids on swing clubs (1938–40), arresting leaders; they sought personal freedom rather than revolution.
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             5. PART IV: INTERACTIVE 1933–1939 CHRONOLOGY & EXAM APPLICATION
+             ================================================================== -->
+        <section id="part-4" class="section-block" aria-labelledby="part4-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part IV &bull; Chronological Synthesis &amp; Edexcel Paper 31 Revision</span>
+                    </div>
+                    <h2 id="part4-heading" class="section-title">Part IV: Chronology (1933–1939) &amp; Grade 8/9 Exam Application</h2>
+                    <p class="section-subtitle">Click each of the six chronological milestones below to review exact dates, key figures, and top-band exam advice.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <div class="tl-nodes-grid" role="tablist" aria-label="Opposition, Resistance and Conformity Milestones 1933 to 1939">
+                    <button class="tl-node-btn active" data-tl="0" role="tab" aria-selected="true">
+                        <span class="tl-yr">Sep 1933</span>
+                        <span class="tl-lbl">Pastors' Emergency League</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="1" role="tab" aria-selected="false">
+                        <span class="tl-yr">May 1934</span>
+                        <span class="tl-lbl">Confessing Church Formed</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="2" role="tab" aria-selected="false">
+                        <span class="tl-yr">1935–1936</span>
+                        <span class="tl-lbl">Hitler Myth &amp; HJ Law</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="3" role="tab" aria-selected="false">
+                        <span class="tl-yr">1936–1937</span>
+                        <span class="tl-lbl">Catholic Protests &amp; Encyclical</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="4" role="tab" aria-selected="false">
+                        <span class="tl-yr">July 1937</span>
+                        <span class="tl-lbl">Niemöller Arrested</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="5" role="tab" aria-selected="false">
+                        <span class="tl-yr">1937–1939</span>
+                        <span class="tl-lbl">Pirates &amp; Swing Youth</span>
+                    </button>
+                </div>
+
+                <div class="tl-detail-grid" id="tl-detail-grid">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="editorial-footer">
+        <div class="container footer-flex">
+            <div>
+                <div style="font-family:var(--font-serif);font-weight:900;font-size:1.1rem;color:#FAF7F2;">
+                    Opposition, Resistance and Conformity in Nazi Germany, 1933–1939 &bull; Interactive Broadsheet
+                </div>
+                <div style="font-size:0.8rem;color:#B8AFA0;margin-top:0.2rem;">
+                    Aligned with Edexcel GCSE History Paper 31 (Key Topic 3.4) &bull; Grade 8/9 Analytical Synthesis
+                </div>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.72rem;color:var(--accent-gold);">
+                CONFORMITY &bull; PASTOR NIEMÖLLER &bull; EDELWEISS PIRATES &bull; SWING YOUTH
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* ======================================================================
+           1. PART I: 6-GROUP SOCIAL CONFORMITY & SUPPORT EXPLORER
+           ====================================================================== */
+        const socialGroups = [
+            {
+                eyebrow: "Group 01 • Industrial Workers",
+                title: "Industrial Workers: Jobs & KdF Perks vs. Low Wages & Banned Unions",
+                bullets: [
+                    "<strong>Reasons for Support &amp; Conformity:</strong> Millions of unemployed workers welcomed the creation of jobs through autobahn construction and rearmament. The Nazi leisure organisation <strong>Strength Through Joy (KdF)</strong> offered subsidised theatre tickets, sports, and holidays.",
+                    "<strong>Reasons for Discontent:</strong> Independent trade unions were banned in May 1933, strikes were illegal, working hours rose from 43 to 49+ hours per week, and real wage rates stayed frozen at 1933 levels.",
+                    "<strong>Form of Behaviour:</strong> Outward conformity mixed with private grumbling (<em>Meckern</em>), absenteeism, and occasional go-slows—because former KPD/SPD leaders were imprisoned in concentration camps."
+                ],
+                stretch: "<strong>Grade 8/9 Nuance:</strong> Workers were the largest group to vote against the Nazis in 1932, yet after 1933 full employment plus Gestapo terror prevented any mass strikes.",
+                quote: "“The workers grumble loudly in the factories about rising food prices and long hours, yet none dare organise a strike for fear of Dachau.”",
+                cite: "— Exiled Social Democrat (Sopade) Report on German Factories (1936)"
+            },
+            {
+                eyebrow: "Group 02 • The Mittelstand (Lower Middle Class)",
+                title: "Small Shopkeepers, Artisans & White-Collar Clerks: Loyal Core Base",
+                bullets: [
+                    "<strong>Reasons for Strong Support:</strong> Having formed Hitler's strongest electoral base before 1933, small businessmen and artisans applauded the crushing of Communism and early laws restricting Jewish-owned department stores and professional competitors.",
+                    "<strong>Mixed Economic Reality:</strong> Although rearmament favoured giant corporations over small workshops, white-collar clerks and civil servants enjoyed secure jobs, rising status, and pride in Germany's national revival.",
+                    "<strong>Form of Behaviour:</strong> High levels of active support—providing many local Nazi <em>Blockleiter</em> (Block Wardens), SA/SS recruits, and enthusiastic rally crowds."
+                ],
+                stretch: "<strong>Grade 8/9 Synthesis:</strong> Even when small shopkeepers complained about price controls or shortages, they blamed local Nazi officials rather than Hitler himself.",
+                quote: "“If only the Führer knew what his local party bosses were doing!”",
+                cite: "— Common German Catchphrase Illustrating the 'Hitler Myth' (1930s)"
+            },
+            {
+                eyebrow: "Group 03 • Big Business & Industrialists",
+                title: "Major Corporations (Krupp, IG Farben, Siemens): Profit & Protection",
+                bullets: [
+                    "<strong>Reasons for Strong Support:</strong> Industrialists were grateful that Hitler destroyed trade unions, suppressed wages, and eliminated the Communist threat—and especially welcomed the June 1934 Night of the Long Knives, which crushed Ernst Röhm's anti-capitalist SA.",
+                    "<strong>Rearmament & Four-Year Plan Profits:</strong> Huge state contracts for tanks, aircraft, chemicals, and synthetic fuel (under Göring's 1936 Four-Year Plan) sent corporate profits soaring.",
+                    "<strong>Form of Behaviour:</strong> Close collaboration with the regime, even as state controls over raw materials and production quotas tightened after 1936."
+                ],
+                stretch: "<strong>Grade 8/9 Connection:</strong> Big business willingly traded political independence for guaranteed profits, labour discipline, and 'Aryanisation' of Jewish firms.",
+                quote: "“German industry owes the Führer immense gratitude for restoring order, eliminating strikes, and launching the reconstruction of our armed forces.”",
+                cite: "— Address to the Reich Association of German Industry (1935)"
+            },
+            {
+                eyebrow: "Group 04 • Farmers & Rural Communities",
+                title: "Farmers & Peasants: 'Blood and Soil' Praise vs. State Quotas",
+                bullets: [
+                    "<strong>Reasons for Support:</strong> Nazi ideology glorified peasants as the racial backbone of Germany (<em>Blut und Boden</em>). Richard Darré's <strong>Reich Entailed Farm Law (1933)</strong> protected family farms from bank foreclosure, and food prices rose by 20% between 1933 and 1937.",
+                    "<strong>Reasons for Grumbling:</strong> The <strong>Reich Food Estate</strong> strictly controlled what farmers could grow, prices they could charge, and labour shortages as young workers left farms for higher-paid factory jobs.",
+                    "<strong>Form of Behaviour:</strong> Strong outward loyalty and support for Hitler, tempered by rural resentment against bureaucratic Nazi farm inspectors and anti-Church measures in Catholic villages."
+                ],
+                stretch: "<strong>Grade 8/9 Insight:</strong> Farmers were among Hitler's earliest supporters, yet state regulation meant agricultural output struggled to meet self-sufficiency (<em>autarky</em>) targets.",
+                quote: "“We are praised as the nobility of Blood and Soil, yet an inspector tells us how many eggs our hens must lay.”",
+                cite: "— Bavarian Farmer's Complaint Recorded in Sopade Reports (1937)"
+            },
+            {
+                eyebrow: "Group 05 • Women & Families",
+                title: "Women & Mothers: Honoured Homemakers vs. Lost Career Freedoms",
+                bullets: [
+                    "<strong>Reasons for Support &amp; Conformity:</strong> Many traditional and rural women welcomed Nazi praise of motherhood (<em>Kinder, Küche, Kirche</em>), interest-free <strong>Marriage Loans</strong>, child allowances, and the <strong>Mother's Cross</strong> medal (awarded on 12 August, Hitler's mother's birthday).",
+                    "<strong>Reasons for Dissatisfaction:</strong> Professional women—doctors, civil servants, teachers, and lawyers—were dismissed from state posts in 1933–34, university places for women were capped at 10%, and cosmetics/modern fashion were frowned upon.",
+                    "<strong>Form of Behaviour:</strong> Millions joined the <em>NS-Frauenschaft</em> (Nazi Women's League) or <em>Deutsches Frauenwerk</em>; active female political resistance before 1939 remained rare."
+                ],
+                stretch: "<strong>Grade 8/9 Contradiction:</strong> By 1937–39, rearmament labour shortages forced the Nazis to reverse course and actively recruit women back into factories—growing female employment from 11.6m (1933) to 14.6m (1939).",
+                quote: "“Every child a mother brings into the world is a battle waged for the existence of her people.”",
+                cite: "— Adolf Hitler Addressing the National Socialist Women's Organisation (1934)"
+            },
+            {
+                eyebrow: "Group 06 • Army Officers & Traditional Conservatives",
+                title: "The Armed Forces & Civil Service: Rearmament Triumphs vs. Growing Unease",
+                bullets: [
+                    "<strong>Reasons for Support:</strong> Generals, judges, and diplomats celebrated Hitler's destruction of Weimar democracy, the June 1934 purge of Röhm's SA, the return of conscription (1935), remilitarisation of the Rhineland (1936), and the Anschluss with Austria (1938).",
+                    "<strong>Personal Oath of Allegiance:</strong> From August 1934, every soldier swore unconditional personal obedience to Adolf Hitler.",
+                    "<strong>Early Dissenters (1938):</strong> When Hitler revealed plans for aggressive European war, Army Chief of Staff <strong>General Ludwig Beck</strong> resigned in August 1938 and secretly discussed arresting Hitler if Britain and France stood firm over Czechoslovakia—though the Munich Agreement (Sept 1938) ruined their plot."
+                ],
+                stretch: "<strong>Grade 8/9 Turning Point:</strong> Hitler's bloodless foreign triumphs up to March 1939 made him appear invincible, silencing conservative and military doubters until the Second World War.",
+                quote: "“The Munich Agreement took the wind right out of the sails of the military opposition; Hitler seemed an infallible genius.”",
+                cite: "— Post-War Memoir of German Resistance Circle"
+            }
+        ];
+
+        function selectSocialGroup(idx) {
+            const item = socialGroups[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.soc-tab-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const panel = document.getElementById('society-detail-panel');
+            if (panel) {
+                const bulletsHtml = item.bullets.map(b => `<li>${b}</li>`).join('');
+                panel.innerHTML = `
+                    <div>
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);margin-bottom:0.25rem;">
+                            ${item.eyebrow}
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;line-height:1.2;margin-bottom:0.6rem;">
+                            ${item.title}
+                        </h3>
+                        <ul class="bullet-list">${bulletsHtml}</ul>
+                    </div>
+                    <div>
+                        <div class="stretch-callout">${item.stretch}</div>
+                        <blockquote class="source-blockquote">
+                            ${item.quote}
+                            <cite>${item.cite}</cite>
+                        </blockquote>
+                    </div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.soc-tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => selectSocialGroup(Number(btn.getAttribute('data-soc'))));
+        });
+
+        /* ======================================================================
+           2. PART II: CHURCH OPPOSITION EXPLORER (NIEMÖLLER & BEYOND)
+           ====================================================================== */
+        const churchCases = [
+            {
+                eyebrow: "Key Individual • Pastor Martin Niemöller (1892–1984)",
+                title: "From WWI U-Boat Commander to Leader of the Confessing Church",
+                bullets: [
+                    "<strong>Initial Nationalist Background:</strong> A decorated WWI submarine commander and conservative nationalist, Niemöller initially welcomed Hitler's 1933 appointment as a bulwark against Communism.",
+                    "<strong>Pastors' Emergency League (September 1933):</strong> Niemöller quickly turned against the regime when Hitler tried to Nazify the Protestant Church under Reich Bishop Ludwig Müller and enforce the 'Aryan Paragraph' barring converted Jews from the clergy.",
+                    "<strong>Founding the Confessing Church (May 1934):</strong> Niemöller helped establish the rival <strong>Confessing Church (<em>Bekennende Kirche</em>)</strong>—attracting around <strong>6,000 pastors</strong> (compared to ~2,000 pro-Nazi 'German Christians').",
+                    "<strong>Arrest &amp; Imprisonment (1937–1945):</strong> Repeatedly arrested by the Gestapo for preaching against state interference, Niemöller was tried in 1938 and immediately locked up in <strong>Sachsenhausen and Dachau</strong> concentration camps as 'Hitler's personal prisoner' until 1945."
+                ],
+                stretch: "<strong>Grade 8/9 Biographical Insight:</strong> Niemöller's famous post-war confession (<em>'First they came for the Communists...'</em>) reflected his regret that he and the Churches had initially protested only against attacks on Christianity rather than against Nazi persecution of left-wingers and Jews.",
+                quote: "“We must obey God rather than men! Not you, Herr Hitler, but God is my Führer.”",
+                cite: "— Pastor Martin Niemöller, Sermon at Berlin-Dahlem (1937)"
+            },
+            {
+                eyebrow: "Protestant Resistance • Barmen Declaration, Bonhoeffer & Schneider",
+                title: "Theological Defiance & Individual Protestant Martyrs",
+                bullets: [
+                    "<strong>The Barmen Declaration (May 1934):</strong> Drafted by theologian Karl Barth and adopted by the Confessing Church synod, it rejected the totalitarian claim of the Nazi state over the Church and declared Jesus Christ the sole head of the Church.",
+                    "<strong>Dietrich Bonhoeffer:</strong> A Confessing Church pastor and theologian who went further than most churchmen—condemning Nazi anti-Semitism as early as April 1933, running an underground seminary at Finkenwalde (closed by the Gestapo in 1937), and later joining the anti-Hitler resistance (executed in April 1945).",
+                    "<strong>Pastor Paul Schneider:</strong> Known as the 'Preacher of Buchenwald', he openly condemned Nazi ideology from his pulpit and continued preaching hope to fellow prisoners from his punishment cell in Buchenwald until he was murdered by camp guards in July 1939."
+                ],
+                stretch: "<strong>Grade 8/9 Comparison:</strong> While the Confessing Church successfully prevented Ludwig Müller's Reich Church from taking over all German Protestants, over 800 of its pastors were arrested by the Gestapo.",
+                quote: "“Only he who cries out for the Jews may also sing Gregorian chants.”",
+                cite: "— Pastor Dietrich Bonhoeffer to Confessing Church Students (1935)"
+            },
+            {
+                eyebrow: "Catholic Opposition • Papal Encyclical, Crucifix Protests & von Galen",
+                title: "Defending Catholic Schools, Crucifixes & Moral Teaching",
+                bullets: [
+                    "<strong>Pope Pius XI's 'Mit brennender Sorge' (March 1937):</strong> After Hitler repeatedly violated the 1933 Concordat by banning Catholic youth leagues and closing Catholic schools, Pope Pius XI issued the encyclical <em>'With Burning Anxiety'</em>—smuggled into Germany and read aloud in every Catholic parish on Palm Sunday 1937.",
+                    "<strong>Grassroots Crucifix Protests (1936):</strong> When the Nazi government of Oldenburg ordered crucifixes removed from state schools in November 1936, thousands of Catholic parents and farmers protested publicly—forcing the regime to back down and restore the crosses.",
+                    "<strong>Bishop Clemens von Galen:</strong> Bishop of Münster who publicly condemned Nazi racial theories in the 1930s and later delivered fearless 1941 sermons exposing and halting the Nazi T4 'euthanasia' murders of disabled citizens."
+                ],
+                stretch: "<strong>Grade 8/9 Analytical Point:</strong> Around 400 German Catholic priests were imprisoned in Dachau, demonstrating that Catholicism remained a resilient subculture that Hitler could harass but never fully assimilate.",
+                quote: "“Whoever exalts race, or the people, or the State... above their standard value and divinises them to an idolatrous level, distorts and perverts an order of the world planned and created by God.”",
+                cite: "— Pope Pius XI, Encyclical 'Mit brennender Sorge' (14 March 1937)"
+            },
+            {
+                eyebrow: "Grade 8/9 Historiography • Assessing Church Opposition",
+                title: "Principled Moral Dissent vs. Institutional Self-Defence",
+                bullets: [
+                    "<strong>What Church Opposition Achieved:</strong> It forced Hitler to abandon plans for a unified Nazi Reich Church, preserved an independent Christian worldview for millions of Germans, and proved that public protest could occasionally force Nazi retreats (e.g. the 1936 Oldenburg crucifix crisis).",
+                    "<strong>Why It Did Not Threaten Nazi Rule:</strong> Neither the Protestant nor Catholic leadership called for civil disobedience against the state, tax strikes, or the overthrow of Hitler.",
+                    "<strong>Compromise &amp; Co-existence:</strong> Most church leaders sought peaceful co-existence—praying for Hitler on his birthday, celebrating the return of the Saar (1935) and Rhineland (1936), and protesting only when Nazi policies crossed directly onto church territory."
+                ],
+                stretch: "<strong>Top-Band Exam Conclusion:</strong> Use historian Ian Kershaw's distinction: Church opposition constituted principled <em>moral dissent</em> rather than political resistance aimed at regime change.",
+                quote: "“The Churches fought a stubborn defensive battle for their own survival and autonomy, but stopped short of challenging the political legitimacy of the Third Reich.”",
+                cite: "— Historical Consensus on Church-State Relations, 1933–1939"
+            }
+        ];
+
+        function selectChurchCase(idx) {
+            const item = churchCases[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.ch-tab-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const panel = document.getElementById('church-detail-panel');
+            if (panel) {
+                const bulletsHtml = item.bullets.map(b => `<li>${b}</li>`).join('');
+                panel.innerHTML = `
+                    <div>
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                            ${item.eyebrow}
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.28rem;font-weight:900;line-height:1.2;margin-bottom:0.6rem;">
+                            ${item.title}
+                        </h3>
+                        <ul class="bullet-list">${bulletsHtml}</ul>
+                    </div>
+                    <div>
+                        <div class="stretch-callout">${item.stretch}</div>
+                        <blockquote class="source-blockquote">
+                            ${item.quote}
+                            <cite>${item.cite}</cite>
+                        </blockquote>
+                    </div>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.ch-tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => selectChurchCase(Number(btn.getAttribute('data-ch'))));
+        });
+
+        /* ======================================================================
+           3. PART III: YOUTH OPPOSITION COMPARISON FILTER
+           ====================================================================== */
+        document.querySelectorAll('.filter-btn[data-yfil]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn[data-yfil]').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-yfil');
+                document.querySelectorAll('.youth-comp-card').forEach(card => {
+                    const ytype = card.getAttribute('data-ytype');
+                    card.style.display = (filter === 'all' || filter === ytype) ? 'flex' : 'none';
+                });
+                notifyIframeHeight();
+            });
+        });
+
+        /* ======================================================================
+           4. PART IV: INTERACTIVE 1933–1939 CHRONOLOGY & EXAM APPLICATION
+           ====================================================================== */
+        const oppositionTimeline = [
+            {
+                badge: "September 1933 • Protestant Pushback",
+                title: "Sep 1933: Pastor Martin Niemöller Forms Pastors' Emergency League",
+                copy: "In response to Nazi attempts to impose the 'Aryan Paragraph' on Protestant clergy and merge churches under Reich Bishop Ludwig Müller, Pastor Martin Niemöller establishes the Pastors' Emergency League—rapidly attracting thousands of pastors.",
+                exam: "Shows how quickly Church opposition emerged in 1933 when Nazi racial policy interfered directly with Christian doctrine and church governance."
+            },
+            {
+                badge: "May 1934 • Barmen Declaration & Confessing Church",
+                title: "May 1934: Confessing Church Founded (~6,000 Pastors)",
+                copy: "Protestant critics adopt the Barmen Declaration and form the Confessing Church (Bekennende Kirche), rejecting state control over religion and outnumbering the ~2,000 pro-Nazi 'German Christians' by three to one.",
+                exam: "Essential evidence that the Nazis failed to achieve total Gleichschaltung ('co-ordination') over Germany's Protestant churches."
+            },
+            {
+                badge: "1935 – December 1936 • Popularity & Compulsory Youth",
+                title: "1935–36: Foreign Policy Triumphs & First Hitler Youth Law",
+                copy: "Hitler's return of the Saar (1935), reintroduction of conscription (1935), and remilitarisation of the Rhineland (March 1936) boost the 'Hitler Myth' to peak popularity—while the December 1936 Hitler Youth Law begins making HJ membership compulsory.",
+                exam: "Explains the paradox of the late 1930s: as Hitler's popularity soared, growing compulsion in the Hitler Youth provoked teenage non-conformity."
+            },
+            {
+                badge: "Nov 1936 & Mar 1937 • Catholic Defiance",
+                title: "1936–37: Oldenburg Crucifix Protests & Pope's 'Mit brennender Sorge'",
+                copy: "Catholic parents force Nazis to restore crucifixes to Oldenburg schools in November 1936; in March 1937, Pope Pius XI's encyclical 'Mit brennender Sorge' is read from Catholic pulpits across Germany condemning Nazi treaty violations and racism.",
+                exam: "Demonstrates both grassroots popular protest and international Papal condemnation—leading the regime to intensify arrests of priests."
+            },
+            {
+                badge: "1 July 1937 • Imprisonment of Niemöller",
+                title: "July 1937: Gestapo Arrests Pastor Martin Niemöller",
+                copy: "After repeated warnings and arrests, the Gestapo detains Martin Niemöller on 1 July 1937. Following a trial in early 1938, Hitler orders Niemöller imprisoned indefinitely in Sachsenhausen and Dachau concentration camps until 1945.",
+                exam: "Illustrates the limits of Church protection: when a prominent pastor publicly defied Hitler, the SS-Gestapo police state bypassed the courts via protective custody."
+            },
+            {
+                badge: "1937 – March 1939 • Youth Subcultures",
+                title: "1937–39: Rise of Edelweiss Pirates & Swing Youth (Second HJ Law)",
+                copy: "As the March 1939 Second Hitler Youth Law enforces strict compulsory attendance for all 10–18-year-olds, working-class Edelweiss Pirates in the Rhineland and middle-class Swing Youth in Hamburg reject Nazi uniforms, drills, and cultural bans.",
+                exam: "Top Grade 8/9 evaluation point: youth non-conformity proved Nazi indoctrination was incomplete, though pre-war Pirates and Swing Youth posed a cultural nuisance rather than a political threat to Hitler's power (unlike the wartime White Rose group of 1942–43, which falls outside the 1918–39 specification)."
+            }
+        ];
+
+        function renderOppositionTimeline(idx) {
+            const item = oppositionTimeline[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.tl-node-btn').forEach((btn, i) => {
+                const active = i === idx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const grid = document.getElementById('tl-detail-grid');
+            if (grid) {
+                grid.innerHTML = `
+                    <div>
+                        <span class="grade-badge" style="margin-bottom:0.45rem;">${item.badge}</span>
+                        <h3 style="font-family:var(--font-serif);font-size:1.36rem;font-weight:900;line-height:1.2;margin-bottom:0.5rem;">
+                            ${item.title}
+                        </h3>
+                        <p style="font-size:0.92rem;color:var(--ink-charcoal);line-height:1.58;">
+                            ${item.copy}
+                        </p>
+                    </div>
+                    <aside class="gcse-exam-box">
+                        <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-green);margin-bottom:0.35rem;">
+                            Edexcel Paper 31 &bull; Grade 8/9 Exam Application
+                        </div>
+                        <p style="font-size:0.88rem;color:var(--ink-charcoal);line-height:1.52;">
+                            ${item.exam}
+                        </p>
+                    </aside>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.tl-node-btn').forEach(btn => {
+            btn.addEventListener('click', () => renderOppositionTimeline(Number(btn.getAttribute('data-tl'))));
+        });
+
+        /* ======================================================================
+           5. GOOGLE SITES IFRAME HEIGHT SAFEGUARD (ResizeObserver + postMessage)
+           ====================================================================== */
+        function notifyIframeHeight() {
+            try {
+                if (window.parent && window.parent !== window) {
+                    const height = Math.ceil(document.documentElement.scrollHeight);
+                    window.parent.postMessage({ type: 'setHeight', height: height }, '*');
+                }
+            } catch (e) {
+                // Silently ignore cross-origin parent restrictions
+            }
+        }
+
+        if (typeof ResizeObserver !== 'undefined') {
+            const observer = new ResizeObserver(() => notifyIframeHeight());
+            if (document.body) {
+                observer.observe(document.body);
+            }
+        }
+        window.addEventListener('load', notifyIframeHeight);
+
+        // Initialize Default Interactive States
+        selectSocialGroup(0);
+        selectChurchCase(0);
+        renderOppositionTimeline(0);
+    </script>
+</body>
+</html>

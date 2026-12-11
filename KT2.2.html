@@ -1,0 +1,1982 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Munich Putsch and the Nazi Party, 1923–1928: Crisis, Trial &amp; Reorganisation</title>
+    <!-- Google Fonts: Playfair Display, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           1. ARCHIVAL 1920s BROADSHEET + BAUHAUS TOKENS & GOOGLE SITES SAFE FLOW
+           ========================================================================== */
+        :root {
+            --bg-parchment: #F4EFE6;
+            --bg-parchment-deep: #EAE2D3;
+            --bg-card: #FAF7F2;
+            --ink-black: #181715;
+            --ink-charcoal: #2D2A26;
+            --ink-muted: #554F46;
+            --ink-faint: #847B6F;
+            --rule-light: #CFC4B0;
+            --rule-heavy: #181715;
+
+            --accent-crimson: #9E2A2B;
+            --accent-crimson-soft: rgba(158, 42, 43, 0.11);
+            --accent-gold: #C88A2E;
+            --accent-gold-soft: rgba(200, 138, 46, 0.15);
+            --accent-blue: #1F5B70;
+            --accent-blue-soft: rgba(31, 91, 112, 0.11);
+            --accent-forest: #246144;
+            --accent-forest-soft: rgba(36, 97, 68, 0.12);
+
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+
+            --shadow-card: 0 4px 16px rgba(24, 23, 21, 0.06), 0 1px 3px rgba(24, 23, 21, 0.08);
+            --shadow-elevated: 0 12px 26px rgba(24, 23, 21, 0.14);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 14px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            height: auto;
+            min-height: 0;
+        }
+
+        body {
+            background-color: var(--bg-parchment);
+            color: var(--ink-black);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.62;
+            -webkit-font-smoothing: antialiased;
+            background-image: radial-gradient(rgba(24, 23, 21, 0.045) 1px, transparent 0);
+            background-size: 24px 24px;
+            display: flow-root;
+        }
+
+        /* Prevent Grid & Flex blowout inside constrained Google Sites iframes */
+        .hero-metrics-grid > *,
+        .trigger-cards-grid > *,
+        .putsch-split-grid > *,
+        .conseq-grid > *,
+        .ideology-split-grid > *,
+        .wings-compare-grid > *,
+        .lean-split-grid > *,
+        .reorg-grid > *,
+        .tl-nodes-grid > *,
+        .tl-detail-grid > * {
+            min-width: 0;
+        }
+
+        /* Top Weimar Tricolor & Bauhaus Accent Bar */
+        .masthead-ribbon {
+            display: flex;
+            width: 100%;
+            height: 9px;
+        }
+        .masthead-ribbon span:nth-child(1) { flex: 2; background: #181715; }
+        .masthead-ribbon span:nth-child(2) { flex: 2; background: #9E2A2B; }
+        .masthead-ribbon span:nth-child(3) { flex: 2; background: #C88A2E; }
+        .masthead-ribbon span:nth-child(4) { flex: 1; background: #1F5B70; }
+
+        .container {
+            width: 100%;
+            max-width: 1150px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+            min-width: 0;
+        }
+
+        .section-block {
+            margin-top: 3.4rem;
+            position: relative;
+            clear: both;
+        }
+
+        .section-header {
+            border-top: 3px solid var(--ink-black);
+            border-bottom: 1.5px solid var(--rule-light);
+            padding: 1.2rem 0;
+            margin-bottom: 1.75rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 1rem;
+        }
+
+        .bauhaus-shapes {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 0.45rem;
+        }
+        .bauhaus-shapes .sq { width: 10px; height: 10px; background: var(--accent-crimson); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .ci { width: 10px; height: 10px; border-radius: 50%; background: var(--accent-blue); display: inline-block; flex-shrink: 0; }
+        .bauhaus-shapes .tr {
+            width: 0; height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-bottom: 10px solid var(--accent-gold);
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .kicker {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            margin-left: 4px;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(1.68rem, 3vw, 2.32rem);
+            font-weight: 900;
+            line-height: 1.13;
+            letter-spacing: -0.02em;
+            overflow-wrap: break-word;
+        }
+
+        .section-subtitle {
+            font-family: var(--font-serif);
+            font-style: italic;
+            color: var(--ink-muted);
+            font-size: 1.03rem;
+            margin-top: 0.35rem;
+            max-width: 76ch;
+        }
+
+        .panel-shell {
+            background: var(--bg-card);
+            border: 2px solid var(--ink-black);
+            border-radius: var(--radius-lg);
+            padding: 1.6rem;
+            box-shadow: var(--shadow-card);
+            height: auto;
+        }
+
+        /* ==========================================================================
+           2. SECTION 1: BROADSHEET MASTHEAD & KEY METRICS STRIP
+           ========================================================================== */
+        .hero-masthead {
+            background: var(--bg-card);
+            border-bottom: 3px solid var(--ink-black);
+            padding: 1.9rem 0 2.6rem;
+            margin-bottom: 2.3rem;
+            display: flow-root;
+        }
+
+        .archival-dateline {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.6rem 1.2rem;
+            padding-bottom: 0.8rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--rule-light);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--ink-muted);
+        }
+
+        .hero-headline {
+            font-family: var(--font-serif);
+            font-size: clamp(2.05rem, 4.1vw, 3.45rem);
+            font-weight: 900;
+            line-height: 1.07;
+            letter-spacing: -0.025em;
+            margin: 0.4rem 0 0.9rem;
+            overflow-wrap: break-word;
+        }
+
+        .hero-headline .hl-crimson { color: var(--accent-crimson); }
+        .hero-headline .hl-gold { color: var(--accent-gold); font-style: italic; }
+
+        .hero-lead {
+            font-size: 1.02rem;
+            color: var(--ink-charcoal);
+            max-width: 80ch;
+            margin-bottom: 1.65rem;
+        }
+
+        .hero-metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.65rem;
+        }
+
+        .metric-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1rem 1.1rem;
+            box-shadow: var(--shadow-card);
+        }
+
+        .metric-card.gold { border-top-color: var(--accent-gold); }
+        .metric-card.blue { border-top-color: var(--accent-blue); }
+        .metric-card.forest { border-top-color: var(--accent-forest); }
+
+        .metric-tag {
+            font-family: var(--font-mono);
+            font-size: 0.67rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+            letter-spacing: 0.05em;
+        }
+
+        .metric-val {
+            font-family: var(--font-serif);
+            font-size: 1.48rem;
+            font-weight: 900;
+            color: var(--ink-black);
+            line-height: 1.15;
+            margin: 0.22rem 0;
+        }
+
+        .metric-desc {
+            font-size: 0.81rem;
+            color: var(--ink-muted);
+            line-height: 1.4;
+        }
+
+        .jump-pills-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .jump-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background: var(--bg-parchment-deep);
+            color: var(--ink-black);
+            border: 1.5px solid var(--ink-black);
+            border-radius: 999px;
+            padding: 0.45rem 0.9rem;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .jump-pill:hover {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            transform: translateY(-1px);
+        }
+
+        /* ==========================================================================
+           3. PART I: IMMEDIATE CONTEXT OF THE 1923 CRISES
+           ========================================================================== */
+        .trigger-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.9rem;
+            margin-bottom: 1.4rem;
+        }
+
+        .trigger-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1rem;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .trigger-card:nth-child(2) { border-top-color: var(--accent-gold); }
+        .trigger-card:nth-child(3) { border-top-color: var(--accent-blue); }
+        .trigger-card:nth-child(4) { border-top-color: var(--accent-forest); }
+
+        .trigger-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-elevated);
+        }
+
+        .trigger-card.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+        }
+
+        .trigger-date {
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            margin-bottom: 0.25rem;
+        }
+
+        .trigger-card.active .trigger-date {
+            color: var(--accent-gold);
+        }
+
+        .trigger-title {
+            font-family: var(--font-serif);
+            font-size: 1.08rem;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 0.45rem;
+        }
+
+        .trigger-snippet {
+            font-size: 0.83rem;
+            color: var(--ink-muted);
+            line-height: 1.42;
+        }
+
+        .trigger-card.active .trigger-snippet {
+            color: #DCD4C6;
+        }
+
+        .trigger-detail-panel {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-left: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.35rem;
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+            gap: 1.35rem;
+            align-items: center;
+        }
+
+        .source-quote-box {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-gold);
+            border-radius: 0 8px 8px 0;
+            padding: 0.95rem 1.1rem;
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 0.94rem;
+            color: var(--ink-black);
+        }
+
+        .source-quote-box cite {
+            display: block;
+            font-family: var(--font-mono);
+            font-style: normal;
+            font-size: 0.69rem;
+            font-weight: 700;
+            color: var(--ink-muted);
+            margin-top: 0.4rem;
+        }
+
+        /* ==========================================================================
+           4. PART II: KEY EVENTS OF THE MUNICH PUTSCH (4-STAGE STEPPER + SVG MAP)
+           ========================================================================== */
+        .putsch-split-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.15fr);
+            gap: 1.5rem;
+            align-items: start;
+        }
+
+        .stage-stepper-bar {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.4rem;
+            margin-bottom: 1.15rem;
+        }
+
+        .stage-pill-btn {
+            background: var(--bg-parchment-deep);
+            border: 1.5px solid var(--rule-light);
+            border-radius: 7px;
+            padding: 0.55rem 0.45rem;
+            font-family: var(--font-mono);
+            font-size: 0.69rem;
+            font-weight: 800;
+            text-align: center;
+            cursor: pointer;
+            color: var(--ink-muted);
+            transition: all 0.2s ease;
+        }
+
+        .stage-pill-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            border-color: var(--ink-black);
+        }
+
+        .stage-content-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 5px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+        }
+
+        .stage-nav-controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.75rem;
+            margin-top: 1.1rem;
+            padding-top: 0.85rem;
+            border-top: 1px dashed var(--rule-light);
+        }
+
+        .step-nav-btn {
+            background: var(--bg-card);
+            border: 1.5px solid var(--ink-black);
+            border-radius: 6px;
+            padding: 0.45rem 0.9rem;
+            font-family: var(--font-mono);
+            font-size: 0.73rem;
+            font-weight: 700;
+            cursor: pointer;
+            color: var(--ink-black);
+            transition: all 0.2s ease;
+        }
+
+        .step-nav-btn:hover:not(:disabled) {
+            background: var(--ink-black);
+            color: var(--bg-card);
+        }
+
+        .step-nav-btn:disabled {
+            opacity: 0.42;
+            cursor: not-allowed;
+        }
+
+        .map-stage-box {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.1rem;
+        }
+
+        .map-header-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.4rem;
+            margin-bottom: 0.6rem;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+        }
+
+        .svg-map-wrap {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-radius: 8px;
+            padding: 0.35rem;
+            width: 100%;
+        }
+
+        .svg-map-wrap svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .map-hotspot {
+            cursor: pointer;
+        }
+
+        /* ==========================================================================
+           5. PART III: VARIED CONSEQUENCES OF THE MUNICH PUTSCH
+           ========================================================================== */
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.4rem;
+        }
+
+        .filter-btn {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--rule-light);
+            border-radius: 999px;
+            padding: 0.5rem 1rem;
+            font-family: var(--font-mono);
+            font-size: 0.73rem;
+            font-weight: 700;
+            cursor: pointer;
+            color: var(--ink-black);
+            transition: all 0.2s ease;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--ink-black);
+        }
+
+        .filter-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            border-color: var(--ink-black);
+        }
+
+        .conseq-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.1rem;
+        }
+
+        .conseq-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 6px solid var(--accent-crimson);
+            border-radius: var(--radius-md);
+            padding: 1.15rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: var(--shadow-card);
+        }
+
+        .conseq-card.long-term {
+            border-top-color: var(--accent-forest);
+        }
+
+        .conseq-badge {
+            display: inline-block;
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            padding: 0.2rem 0.55rem;
+            border-radius: 4px;
+            background: var(--accent-crimson-soft);
+            color: var(--accent-crimson);
+            margin-bottom: 0.45rem;
+        }
+
+        .conseq-card.long-term .conseq-badge {
+            background: var(--accent-forest-soft);
+            color: var(--accent-forest);
+        }
+
+        .conseq-title {
+            font-family: var(--font-serif);
+            font-size: 1.16rem;
+            font-weight: 900;
+            line-height: 1.22;
+            margin-bottom: 0.5rem;
+        }
+
+        .conseq-body {
+            font-size: 0.88rem;
+            color: var(--ink-charcoal);
+            line-height: 1.52;
+            margin-bottom: 0.75rem;
+        }
+
+        .conseq-impact {
+            background: var(--bg-card);
+            border-top: 1.5px dashed var(--rule-light);
+            padding-top: 0.6rem;
+            font-size: 0.82rem;
+            color: var(--ink-muted);
+            margin-top: auto;
+        }
+
+        /* ==========================================================================
+           6. PART IV: MEIN KAMPF (1925) & THE BAMBERG CONFERENCE (14 FEB 1926)
+           ========================================================================== */
+        .ideology-split-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+            gap: 1.5rem;
+            align-items: start;
+        }
+
+        .mk-accordion-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        .mk-item {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .mk-trigger {
+            width: 100%;
+            border: none;
+            background: transparent;
+            padding: 0.85rem 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.75rem;
+            text-align: left;
+            cursor: pointer;
+            font-family: var(--font-serif);
+            font-size: 1.06rem;
+            font-weight: 900;
+            color: var(--ink-black);
+        }
+
+        .mk-trigger:hover {
+            background: rgba(255, 255, 255, 0.5);
+        }
+
+        .mk-icon {
+            font-family: var(--font-mono);
+            font-size: 1rem;
+            font-weight: 800;
+            color: var(--accent-crimson);
+            flex-shrink: 0;
+        }
+
+        .mk-panel {
+            display: none;
+            padding: 0 1rem 0.95rem;
+            border-top: 1px dashed var(--rule-light);
+            font-size: 0.88rem;
+            color: var(--ink-charcoal);
+            line-height: 1.55;
+        }
+
+        .mk-item.open .mk-panel {
+            display: block;
+            padding-top: 0.75rem;
+        }
+
+        .bamberg-box {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-top: 6px solid var(--accent-gold);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+        }
+
+        .wings-compare-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.85rem;
+            margin: 0.9rem 0;
+        }
+
+        .wing-card {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-top: 4px solid var(--accent-blue);
+            border-radius: 7px;
+            padding: 0.85rem;
+        }
+
+        .wing-card.south {
+            border-top-color: var(--accent-crimson);
+        }
+
+        .wing-tag {
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-blue);
+            margin-bottom: 0.2rem;
+        }
+
+        .wing-card.south .wing-tag {
+            color: var(--accent-crimson);
+        }
+
+        .bamberg-outcome {
+            background: var(--bg-card);
+            border: 1.5px solid var(--ink-black);
+            border-left: 5px solid var(--accent-forest);
+            border-radius: 0 8px 8px 0;
+            padding: 0.9rem 1rem;
+            font-size: 0.87rem;
+            color: var(--ink-charcoal);
+        }
+
+        /* ==========================================================================
+           7. PART V: ECONOMIC RECOVERY & NSDAP REORGANISATION (1924–1928)
+           ========================================================================== */
+        .lean-split-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+            gap: 1.5rem;
+            align-items: start;
+        }
+
+        .reorg-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.85rem;
+            margin-top: 0.85rem;
+        }
+
+        .reorg-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-left: 4px solid var(--accent-blue);
+            border-radius: 8px;
+            padding: 0.9rem;
+        }
+
+        .reorg-card:nth-child(2) { border-left-color: var(--accent-gold); }
+        .reorg-card:nth-child(3) { border-left-color: var(--accent-crimson); }
+        .reorg-card:nth-child(4) { border-left-color: var(--accent-forest); }
+
+        .reorg-num {
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent-crimson);
+            margin-bottom: 0.2rem;
+        }
+
+        .reorg-title {
+            font-family: var(--font-serif);
+            font-size: 1.03rem;
+            font-weight: 900;
+            margin-bottom: 0.35rem;
+        }
+
+        .election-chart-card {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.15rem;
+        }
+
+        .chart-svg-wrap {
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-radius: 8px;
+            padding: 0.4rem;
+            width: 100%;
+        }
+
+        .chart-svg-wrap svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .elec-bar-group {
+            cursor: pointer;
+        }
+
+        .elec-note-box {
+            margin-top: 0.85rem;
+            background: var(--bg-card);
+            border: 1px solid var(--rule-light);
+            border-left: 4px solid var(--accent-blue);
+            border-radius: 0 7px 7px 0;
+            padding: 0.8rem 0.95rem;
+            font-size: 0.86rem;
+            color: var(--ink-charcoal);
+            line-height: 1.5;
+        }
+
+        /* ==========================================================================
+           8. PART VI: INTERACTIVE 1923–1928 CHRONOLOGY & GCSE EXAM BAR
+           ========================================================================== */
+        .tl-nodes-grid {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 0.6rem;
+            margin-bottom: 1.4rem;
+        }
+
+        .tl-node-btn {
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--rule-light);
+            border-radius: var(--radius-md);
+            padding: 0.72rem 0.55rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .tl-node-btn:hover {
+            border-color: var(--ink-black);
+        }
+
+        .tl-node-btn.active {
+            background: var(--ink-black);
+            color: var(--bg-card);
+            border-color: var(--ink-black);
+            box-shadow: 0 4px 12px rgba(24, 23, 21, 0.2);
+        }
+
+        .tl-yr {
+            font-family: var(--font-mono);
+            font-size: 0.82rem;
+            font-weight: 800;
+            color: var(--accent-crimson);
+            display: block;
+        }
+
+        .tl-node-btn.active .tl-yr {
+            color: var(--accent-gold);
+        }
+
+        .tl-lbl {
+            font-size: 0.74rem;
+            font-weight: 600;
+            line-height: 1.24;
+            margin-top: 0.22rem;
+            display: block;
+        }
+
+        .tl-detail-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+            gap: 1.4rem;
+            background: var(--bg-parchment);
+            border: 1.5px solid var(--ink-black);
+            border-radius: var(--radius-md);
+            padding: 1.3rem;
+        }
+
+        .tl-badge {
+            display: inline-block;
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            padding: 0.2rem 0.55rem;
+            border-radius: 4px;
+            background: var(--accent-crimson-soft);
+            color: var(--accent-crimson);
+            margin-bottom: 0.45rem;
+        }
+
+        .tl-heading {
+            font-family: var(--font-serif);
+            font-size: 1.38rem;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 0.5rem;
+        }
+
+        .tl-copy {
+            font-size: 0.93rem;
+            color: var(--ink-charcoal);
+            line-height: 1.58;
+        }
+
+        .gcse-exam-box {
+            background: var(--bg-card);
+            border: 1.5px solid var(--accent-forest);
+            border-left: 6px solid var(--accent-forest);
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.15rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* ==========================================================================
+           9. FOOTER & RESPONSIVE BREAKPOINTS (<1024px & <640px)
+           ========================================================================== */
+        .editorial-footer {
+            background: var(--ink-black);
+            color: var(--bg-parchment-deep);
+            border-top: 5px solid var(--accent-crimson);
+            margin-top: 3.8rem;
+            padding: 2rem 0;
+        }
+
+        .footer-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-metrics-grid,
+            .trigger-cards-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .trigger-detail-panel,
+            .putsch-split-grid,
+            .ideology-split-grid,
+            .lean-split-grid,
+            .tl-detail-grid {
+                grid-template-columns: 1fr;
+            }
+            .conseq-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .tl-nodes-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-metrics-grid,
+            .trigger-cards-grid,
+            .conseq-grid,
+            .wings-compare-grid,
+            .reorg-grid {
+                grid-template-columns: 1fr;
+            }
+            .stage-stepper-bar,
+            .tl-nodes-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Weimar Tricolor & Bauhaus Ribbon -->
+    <div class="masthead-ribbon" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- ======================================================================
+         1. BROADSHEET MASTHEAD & KEY METRICS STRIP
+         ====================================================================== -->
+    <header class="hero-masthead" id="top">
+        <div class="container">
+            <div class="archival-dateline">
+                <span>WEIMAR ARCHIVE &bull; EDITION VI &bull; MUNICH PUTSCH &amp; LEAN YEARS (1923–1928)</span>
+                <span>EDEXCEL GCSE HISTORY PAPER 31 &bull; WEIMAR &amp; NAZI GERMANY</span>
+                <span>MUNICH &bull; LANDSBERG &bull; BAMBERG</span>
+            </div>
+
+            <div class="bauhaus-shapes" aria-hidden="true">
+                <span class="sq"></span>
+                <span class="ci"></span>
+                <span class="tr"></span>
+                <span class="kicker">Key Topic 2.2 • From Armed Coup to the "Legal Path" &bull; 1923–1928</span>
+            </div>
+
+            <h1 class="hero-headline">
+                The <span class="hl-crimson">Munich Putsch</span> and the Nazi Party, 1923–1928:<br>
+                Crisis, Trial &amp; <span class="hl-gold">Reorganisation</span>
+            </h1>
+
+            <p class="hero-lead">
+                In November 1923, convinced that hyperinflation and the Ruhr crisis had pushed the Weimar Republic to the brink of collapse, Adolf Hitler attempted an armed takeover in Munich. Although the Putsch ended in bloody failure and imprisonment, Hitler turned his treason trial into a national propaganda triumph—dictating <strong><em>Mein Kampf</em></strong> in Landsberg Prison, rebranding the NSDAP toward winning democratic elections, and reorganising the party during the 1924–1928 "Lean Years".
+            </p>
+
+            <!-- Headline Key Metrics Strip -->
+            <div class="hero-metrics-grid" aria-label="Headline Putsch and Lean Years Metrics">
+                <div class="metric-card">
+                    <div class="metric-tag">Beer Hall Putsch</div>
+                    <div class="metric-val">8–9 Nov 1923</div>
+                    <div class="metric-desc">2,000 Nazis march on Munich; gunfire at Residenzstrasse kills 16 Nazis and 4 police officers.</div>
+                </div>
+                <div class="metric-card gold">
+                    <div class="metric-tag">Landsberg Imprisonment</div>
+                    <div class="metric-val">9 Months</div>
+                    <div class="metric-desc">5-year sentence reduced; Hitler dictates <em>Mein Kampf</em> and shifts to winning power legally.</div>
+                </div>
+                <div class="metric-card blue">
+                    <div class="metric-tag">Bamberg Conference</div>
+                    <div class="metric-val">14 Feb 1926</div>
+                    <div class="metric-desc">Hitler crushes the northern socialist wing (Strasser) and cements absolute <em>Führerprinzip</em> authority.</div>
+                </div>
+                <div class="metric-card forest">
+                    <div class="metric-tag">May 1928 Reichstag Vote</div>
+                    <div class="metric-val">12 Seats / 2.6%</div>
+                    <div class="metric-desc">Down from 32 seats in May 1924 as Dawes Plan economic recovery weakens extremist support.</div>
+                </div>
+            </div>
+
+            <!-- Quick Navigation Bar -->
+            <nav class="jump-pills-row" aria-label="Jump to Infographic Sections">
+                <a href="#part-1" class="jump-pill">Part I &bull; 1923 Crises</a>
+                <a href="#part-2" class="jump-pill">Part II &bull; Putsch Events &amp; Map</a>
+                <a href="#part-3" class="jump-pill">Part III &bull; Consequences</a>
+                <a href="#part-4" class="jump-pill">Part IV &bull; Mein Kampf &amp; Bamberg</a>
+                <a href="#part-5" class="jump-pill">Part V &bull; Lean Years (1924–28)</a>
+                <a href="#part-6" class="jump-pill">Part VI &bull; Timeline &amp; Exam</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ==================================================================
+             2. PART I: THE IMMEDIATE CONTEXT OF THE 1923 CRISES
+             ================================================================== -->
+        <section id="part-1" class="section-block" aria-labelledby="part1-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part I &bull; Causes of the November 1923 Uprising</span>
+                    </div>
+                    <h2 id="part1-heading" class="section-title">Part I: Why Did Hitler Launch the Munich Putsch in November 1923?</h2>
+                    <p class="section-subtitle">Click each of the four 1923 crisis triggers below to inspect how economic collapse, political resentment, and restless SA stormtroopers convinced Hitler to strike.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <div class="trigger-cards-grid" role="tablist" aria-label="1923 Crisis Triggers">
+                    <div class="trigger-card active" data-trig="0" role="tab" tabindex="0" aria-selected="true">
+                        <div>
+                            <div class="trigger-date">Jan – Nov 1923</div>
+                            <h3 class="trigger-title">Ruhr Occupation &amp; Hyperinflation</h3>
+                            <p class="trigger-snippet">French/Belgian troops occupy the Ruhr; printing money destroys the German mark.</p>
+                        </div>
+                    </div>
+
+                    <div class="trigger-card" data-trig="1" role="tab" tabindex="0" aria-selected="false">
+                        <div>
+                            <div class="trigger-date">26 September 1923</div>
+                            <h3 class="trigger-title">Stresemann Ends Passive Resistance</h3>
+                            <p class="trigger-snippet">Calling off the Ruhr strike is seen by nationalists as a second "stab in the back".</p>
+                        </div>
+                    </div>
+
+                    <div class="trigger-card" data-trig="2" role="tab" tabindex="0" aria-selected="false">
+                        <div>
+                            <div class="trigger-date">October 1922 Precedent</div>
+                            <h3 class="trigger-title">Mussolini's "March on Rome"</h3>
+                            <p class="trigger-snippet">Italian fascists seize power via a dramatic march—inspiring Hitler to copy the tactic.</p>
+                        </div>
+                    </div>
+
+                    <div class="trigger-card" data-trig="3" role="tab" tabindex="0" aria-selected="false">
+                        <div>
+                            <div class="trigger-date">Autumn 1923 &bull; Bavaria</div>
+                            <h3 class="trigger-title">Bavarian Separatism &amp; SA Restlessness</h3>
+                            <p class="trigger-snippet">15,000 impatient SA men demand action while Bavarian leaders Kahr, Lossow &amp; Seisser hesitate.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="trigger-detail-panel" id="trigger-detail-panel">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             3. PART II: KEY EVENTS OF THE MUNICH PUTSCH (8–9 NOVEMBER 1923)
+             ================================================================== -->
+        <section id="part-2" class="section-block" aria-labelledby="part2-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="ci"></span>
+                        <span class="sq"></span>
+                        <span class="tr"></span>
+                        <span class="kicker">Part II &bull; Interactive 4-Stage Walkthrough &amp; Tactical Map</span>
+                    </div>
+                    <h2 id="part2-heading" class="section-title">Part II: Key Events of the Munich Putsch (8–9 November 1923)</h2>
+                    <p class="section-subtitle">Step through the four stages of the Putsch using the buttons or by clicking the numbered locations directly on the central Munich tactical schematic.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <div class="putsch-split-grid">
+                    <!-- Left: 4-Stage Interactive Stepper -->
+                    <div>
+                        <div class="stage-stepper-bar" role="tablist" aria-label="Four Stages of the Munich Putsch">
+                            <button class="stage-pill-btn active" data-stage="0" role="tab" aria-selected="true">1. Beer Hall</button>
+                            <button class="stage-pill-btn" data-stage="1" role="tab" aria-selected="false">2. Overnight</button>
+                            <button class="stage-pill-btn" data-stage="2" role="tab" aria-selected="false">3. The March</button>
+                            <button class="stage-pill-btn" data-stage="3" role="tab" aria-selected="false">4. Arrest</button>
+                        </div>
+
+                        <div class="stage-content-card" id="stage-content-card">
+                            <!-- Populated via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Right: Custom Inline SVG Tactical Schematic of Central Munich -->
+                    <div class="map-stage-box">
+                        <div class="map-header-row">
+                            <span>Central Munich Tactical Schematic (8–9 Nov 1923)</span>
+                            <span style="color:var(--accent-crimson);">Click Nodes 1–4</span>
+                        </div>
+
+                        <div class="svg-map-wrap">
+                            <svg id="munich-map-svg" viewBox="0 0 540 330" width="100%" height="auto" role="img" aria-label="Tactical schematic map of Munich during the November 1923 Beer Hall Putsch">
+                                <!-- Parchment Map Ground -->
+                                <rect width="540" height="330" fill="#FAF7F2"/>
+
+                                <!-- City Block Grid Lines -->
+                                <line x1="20" y1="80" x2="360" y2="80" stroke="#E5DEC9" stroke-width="6"/>
+                                <line x1="20" y1="165" x2="360" y2="165" stroke="#E5DEC9" stroke-width="8"/>
+                                <line x1="20" y1="245" x2="360" y2="245" stroke="#E5DEC9" stroke-width="6"/>
+                                <line x1="125" y1="20" x2="125" y2="310" stroke="#E5DEC9" stroke-width="8"/>
+                                <line x1="240" y1="20" x2="240" y2="310" stroke="#E5DEC9" stroke-width="7"/>
+
+                                <!-- River Isar -->
+                                <path d="M385 0 C372 95, 398 215, 378 330 L414 330 C432 215, 408 95, 420 0 Z" fill="#1F5B70" fill-opacity="0.28" stroke="#1F5B70" stroke-width="1.5"/>
+                                <text x="400" y="34" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800" fill="#1F5B70">RIVER</text>
+                                <text x="400" y="46" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800" fill="#1F5B70">ISAR</text>
+
+                                <!-- Ludwigsbrücke Bridge -->
+                                <rect x="372" y="212" width="54" height="16" rx="2" fill="#C88A2E" stroke="#181715" stroke-width="1.4"/>
+                                <text x="399" y="242" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="700" fill="#181715">Ludwigsbrücke</text>
+
+                                <!-- March Route Dashed Red Path: Bürgerbräukeller -> Bridge -> Marienplatz -> Residenzstrasse -->
+                                <path d="M475 232 L399 220 L240 220 L125 165 L125 82" fill="none" stroke="#9E2A2B" stroke-width="3.5" stroke-dasharray="7 5"/>
+                                <polygon points="125,74 119,86 131,86" fill="#9E2A2B"/>
+                                <text x="275" y="211" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#9E2A2B">9 NOV MARCH (2,000 NAZIS)</text>
+
+                                <!-- Police Barricade at Residenzstrasse / Odeonsplatz -->
+                                <line x1="103" y1="68" x2="147" y2="68" stroke="#181715" stroke-width="4.5"/>
+                                <text x="160" y="62" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">100 Armed Police</text>
+                                <text x="160" y="73" font-family="JetBrains Mono, monospace" font-size="8" fill="#9E2A2B">Gunfire: 16 Nazis, 4 Police killed</text>
+
+                                <!-- Flight Arrow toward Uffing -->
+                                <path d="M105 90 Q52 135 45 258" fill="none" stroke="#554F46" stroke-width="2" stroke-dasharray="4 3"/>
+                                <polygon points="45,266 40,255 50,255" fill="#554F46"/>
+
+                                <!-- NODE 1: Bürgerbräukeller Beer Hall (East of Isar) -->
+                                <g class="map-hotspot" data-map-stage="0" tabindex="0" role="button" aria-label="Stage 1: Bürgerbräukeller Beer Hall">
+                                    <circle id="map-ring-0" cx="478" cy="232" r="22" fill="#9E2A2B" fill-opacity="0.18" stroke="#9E2A2B" stroke-width="2"/>
+                                    <circle cx="478" cy="232" r="13" fill="#9E2A2B" stroke="#181715" stroke-width="1.8"/>
+                                    <text x="478" y="236" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800" fill="#FAF7F2">1</text>
+                                    <text x="478" y="266" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">Bürgerbräukeller</text>
+                                    <text x="478" y="277" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#554F46">8 Nov, 8:30 PM</text>
+                                </g>
+
+                                <!-- NODE 2: Bavarian War Ministry (Röhm surrounded overnight) -->
+                                <g class="map-hotspot" data-map-stage="1" tabindex="0" role="button" aria-label="Stage 2: Bavarian War Ministry">
+                                    <circle id="map-ring-1" cx="240" cy="122" r="22" fill="transparent" stroke="transparent" stroke-width="2"/>
+                                    <circle cx="240" cy="122" r="13" fill="#C88A2E" stroke="#181715" stroke-width="1.8"/>
+                                    <text x="240" y="126" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800" fill="#181715">2</text>
+                                    <text x="240" y="148" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">War Ministry</text>
+                                    <text x="240" y="158" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#554F46">Röhm Trapped</text>
+                                </g>
+
+                                <!-- NODE 3: Residenzstrasse / Odeonsplatz Clash -->
+                                <g class="map-hotspot" data-map-stage="2" tabindex="0" role="button" aria-label="Stage 3: Residenzstrasse and Odeonsplatz">
+                                    <circle id="map-ring-2" cx="125" cy="86" r="22" fill="transparent" stroke="transparent" stroke-width="2"/>
+                                    <circle cx="125" cy="86" r="13" fill="#1F5B70" stroke="#181715" stroke-width="1.8"/>
+                                    <text x="125" y="90" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800" fill="#FAF7F2">3</text>
+                                    <text x="125" y="45" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">Residenzstrasse / Odeonsplatz</text>
+                                </g>
+
+                                <!-- NODE 4: Flight to Uffing & Arrest (11 Nov) -->
+                                <g class="map-hotspot" data-map-stage="3" tabindex="0" role="button" aria-label="Stage 4: Flight to Uffing and Arrest">
+                                    <circle id="map-ring-3" cx="46" cy="282" r="22" fill="transparent" stroke="transparent" stroke-width="2"/>
+                                    <circle cx="46" cy="282" r="13" fill="#181715" stroke="#181715" stroke-width="1.8"/>
+                                    <text x="46" y="286" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800" fill="#C88A2E">4</text>
+                                    <text x="88" y="280" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="800" fill="#181715">Uffing (South)</text>
+                                    <text x="88" y="291" font-family="JetBrains Mono, monospace" font-size="8" fill="#554F46">Arrested 11 Nov</text>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             4. PART III: VARIED CONSEQUENCES OF THE MUNICH PUTSCH
+             ================================================================== -->
+        <section id="part-3" class="section-block" aria-labelledby="part3-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="tr"></span>
+                        <span class="sq"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part III &bull; Short-Term Defeat vs. Long-Term Advantage</span>
+                    </div>
+                    <h2 id="part3-heading" class="section-title">Part III: Varied Consequences of the Munich Putsch</h2>
+                    <p class="section-subtitle">Although the Putsch was an immediate military failure in November 1923, Hitler converted his arrest and trial into major long-term political gains.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <div class="filter-bar" role="group" aria-label="Filter Putsch Consequences">
+                    <button class="filter-btn active" data-conseq="all">Show All (6)</button>
+                    <button class="filter-btn" data-conseq="short">Short-Term Setbacks (1923–24)</button>
+                    <button class="filter-btn" data-conseq="long">Long-Term Advantages (1924+)</button>
+                </div>
+
+                <div class="conseq-grid" id="conseq-grid">
+                    <!-- Short-Term 1 -->
+                    <article class="conseq-card short-term" data-ctype="short">
+                        <div>
+                            <span class="conseq-badge">Short-Term Setback &bull; Nov 1923</span>
+                            <h3 class="conseq-title">1. NSDAP &amp; SA Officially Banned</h3>
+                            <p class="conseq-body">
+                                Immediately after the Putsch, the Weimar government banned the NSDAP and the SA, seized party headquarters, and shut down the Nazi newspaper <em>Völkischer Beobachter</em>.
+                            </p>
+                        </div>
+                        <div class="conseq-impact">
+                            <strong>Immediate Effect:</strong> Forced the movement underground and caused internal squabbling among leaderless Nazis.
+                        </div>
+                    </article>
+
+                    <!-- Short-Term 2 -->
+                    <article class="conseq-card short-term" data-ctype="short">
+                        <div>
+                            <span class="conseq-badge">Short-Term Setback &bull; Apr 1924</span>
+                            <h3 class="conseq-title">2. Arrest &amp; Conviction for High Treason</h3>
+                            <p class="conseq-body">
+                                Hitler was arrested on 11 November 1923 and found guilty of high treason in April 1924, receiving a five-year prison sentence in Landsberg Fortress.
+                            </p>
+                        </div>
+                        <div class="conseq-impact">
+                            <strong>Immediate Effect:</strong> Removed Hitler from active street politics and public rallies during 1924.
+                        </div>
+                    </article>
+
+                    <!-- Short-Term 3 -->
+                    <article class="conseq-card short-term" data-ctype="short">
+                        <div>
+                            <span class="conseq-badge">Short-Term Setback &bull; Nov 1923</span>
+                            <h3 class="conseq-title">3. Humiliation &amp; Loss of Bavarian Allies</h3>
+                            <p class="conseq-body">
+                                With 16 Nazis killed and the army staying loyal to Berlin, conservative Bavarian leaders (von Kahr and General von Lossow) distanced themselves from Hitler's recklessness.
+                            </p>
+                        </div>
+                        <div class="conseq-impact">
+                            <strong>Immediate Effect:</strong> Proved that an armed coup could not succeed without the support of the German army (<em>Reichswehr</em>).
+                        </div>
+                    </article>
+
+                    <!-- Long-Term 4 -->
+                    <article class="conseq-card long-term" data-ctype="long">
+                        <div>
+                            <span class="conseq-badge">Long-Term Advantage &bull; Feb–Mar 1924</span>
+                            <h3 class="conseq-title">4. National Publicity from the 24-Day Trial</h3>
+                            <p class="conseq-body">
+                                Sympathetic right-wing judges allowed Hitler to turn the 24-day treason trial into a propaganda platform—making fiery patriotic speeches reported in newspapers across Germany.
+                            </p>
+                        </div>
+                        <div class="conseq-impact">
+                            <strong>Long-Term Gain:</strong> Transformed Hitler from a regional Bavarian agitator into a nationally known right-wing figure.
+                        </div>
+                    </article>
+
+                    <!-- Long-Term 5 -->
+                    <article class="conseq-card long-term" data-ctype="long">
+                        <div>
+                            <span class="conseq-badge">Long-Term Advantage &bull; Dec 1924</span>
+                            <h3 class="conseq-title">5. Lenient Sentence &amp; Writing <em>Mein Kampf</em></h3>
+                            <p class="conseq-body">
+                                Instead of the death penalty or life imprisonment, Hitler served just <strong>nine months</strong> in comfortable Landsberg conditions—receiving visitors and dictating <em>Mein Kampf</em> to Rudolf Hess.
+                            </p>
+                        </div>
+                        <div class="conseq-impact">
+                            <strong>Long-Term Gain:</strong> Gave Hitler uninterrupted time to clarify his racial ideology and political blueprint.
+                        </div>
+                    </article>
+
+                    <!-- Long-Term 6 -->
+                    <article class="conseq-card long-term" data-ctype="long">
+                        <div>
+                            <span class="conseq-badge">Long-Term Advantage &bull; Strategy Shift</span>
+                            <h3 class="conseq-title">6. Shift to the "Legal Path" (Winning Elections)</h3>
+                            <p class="conseq-body">
+                                Realising armed revolt against the army was futile, Hitler decided the NSDAP must win power legally through democratic elections—and then destroy Weimar democracy from within.
+                            </p>
+                        </div>
+                        <div class="conseq-impact">
+                            <strong>Long-Term Gain:</strong> Led directly to the nationwide party reorganisation that enabled Nazi electoral breakthroughs after 1929.
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             5. PART IV: MEIN KAMPF (1925) & THE BAMBERG CONFERENCE (14 FEB 1926)
+             ================================================================== -->
+        <section id="part-4" class="section-block" aria-labelledby="part4-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="sq"></span>
+                        <span class="ci"></span>
+                        <span class="tr"></span>
+                        <span class="kicker">Part IV &bull; Ideological Blueprint &amp; Party Unity</span>
+                    </div>
+                    <h2 id="part4-heading" class="section-title">Part IV: <em>Mein Kampf</em> (1925) &amp; The Bamberg Conference (14 February 1926)</h2>
+                    <p class="section-subtitle">Explore the core ideological doctrines Hitler set out in <em>Mein Kampf</em> and how he crushed internal socialist opposition at Bamberg in February 1926.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <div class="ideology-split-grid">
+                    <!-- Left Pillar: Mein Kampf Expandable Accordion -->
+                    <div>
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                            Dictated in Landsberg (1924) &bull; Published July 1925
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.32rem;font-weight:900;margin-bottom:0.75rem;">
+                            Core Ideas of <em>Mein Kampf</em> ("My Struggle")
+                        </h3>
+
+                        <div class="mk-accordion-stack">
+                            <div class="mk-item open">
+                                <button class="mk-trigger" aria-expanded="true">
+                                    <span>1. Racial Hierarchy &amp; Virulent Anti-Semitism</span>
+                                    <span class="mk-icon">&minus;</span>
+                                </button>
+                                <div class="mk-panel">
+                                    Hitler divided humanity into a racial hierarchy with the German "Aryan" race at the top as creators of culture, and <strong>Jews at the bottom as racial enemies</strong>. He falsely blamed Jews for Germany's 1918 defeat, the Versailles Treaty, Communism, and economic crises—claiming Aryans had to keep their blood pure and destroy Jewish influence.
+                                </div>
+                            </div>
+
+                            <div class="mk-item">
+                                <button class="mk-trigger" aria-expanded="false">
+                                    <span>2. <em>Lebensraum</em> (Living Space) &amp; Abolishing Versailles</span>
+                                    <span class="mk-icon">+</span>
+                                </button>
+                                <div class="mk-panel">
+                                    Hitler demanded tearing up the 1919 Treaty of Versailles, uniting all German-speaking peoples into a Greater Germany, and conquering vast new territory—<strong><em>Lebensraum</em> ("living space")</strong>—in Eastern Europe and Soviet Russia to provide land and food for Germany's growing population.
+                                </div>
+                            </div>
+
+                            <div class="mk-item">
+                                <button class="mk-trigger" aria-expanded="false">
+                                    <span>3. The <em>Führerprinzip</em> &amp; Hatred of Democracy</span>
+                                    <span class="mk-icon">+</span>
+                                </button>
+                                <div class="mk-panel">
+                                    <em>Mein Kampf</em> condemned Weimar parliamentary democracy as weak, corrupt, and indecisive. In its place, Hitler promoted the <strong><em>Führerprinzip</em> ("Leader Principle")</strong>: a single all-powerful leader holding absolute authority, owed total obedience from below.
+                                </div>
+                            </div>
+
+                            <div class="mk-item">
+                                <button class="mk-trigger" aria-expanded="false">
+                                    <span>4. Traditional Roles for Women &amp; Family</span>
+                                    <span class="mk-icon">+</span>
+                                </button>
+                                <div class="mk-panel">
+                                    Rejecting the emancipated Weimar "New Woman", Hitler argued women should leave politics and competitive careers to focus on marriage, homemaking, and raising healthy Aryan children for the future of the German nation.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Pillar: The Bamberg Conference (14 February 1926) -->
+                    <div class="bamberg-box">
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);margin-bottom:0.25rem;">
+                            14 February 1926 &bull; Resolving the North–South Split
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.32rem;font-weight:900;margin-bottom:0.45rem;">
+                            Significance of the Bamberg Conference
+                        </h3>
+                        <p style="font-size:0.89rem;color:var(--ink-charcoal);">
+                            While Hitler was in prison, the NSDAP split into two rival wings. In February 1926, Hitler summoned party leaders to Bamberg in southern Bavaria to reassert total control.
+                        </p>
+
+                        <div class="wings-compare-grid">
+                            <div class="wing-card">
+                                <div class="wing-tag">Northern Wing (Urban Industrial)</div>
+                                <div style="font-family:var(--font-serif);font-weight:900;font-size:1.02rem;margin-bottom:0.3rem;">
+                                    Gregor Strasser &amp; Joseph Goebbels
+                                </div>
+                                <p style="font-size:0.82rem;color:var(--ink-charcoal);line-height:1.45;">
+                                    Based in northern industrial cities; emphasised the "Socialist" parts of the 25 Points—demanding wealth redistribution, nationalising big business, and attacking capitalists.
+                                </p>
+                            </div>
+
+                            <div class="wing-card south">
+                                <div class="wing-tag">Southern Wing (Bavaria)</div>
+                                <div style="font-family:var(--font-serif);font-weight:900;font-size:1.02rem;margin-bottom:0.3rem;">
+                                    Adolf Hitler &amp; Munich Leadership
+                                </div>
+                                <p style="font-size:0.82rem;color:var(--ink-charcoal);line-height:1.45;">
+                                    Focused on extreme nationalism, anti-Semitism, and anti-Communism; feared anti-capitalist policies would alienate wealthy industrialists whose money the party needed.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="bamberg-outcome">
+                            <strong>Three Decisive Outcomes of Bamberg:</strong>
+                            <ul style="margin-top:0.35rem;padding-left:1.15rem;display:flex;flex-direction:column;gap:0.3rem;">
+                                <li><strong>Socialist Policies Dropped:</strong> Hitler denounced Strasser's socialist ideas as "communistic", keeping the 25 Points unchangeable in name while prioritising nationalism and race.</li>
+                                <li><strong>Goebbels Won Over:</strong> Hitler charmed and promoted <strong>Joseph Goebbels</strong> (making him Gauleiter of Berlin in late 1926), isolating Strasser.</li>
+                                <li><strong>Unchallenged Authority:</strong> Confirmed Hitler's absolute supremacy and the <em>Führerprinzip</em> across the entire party.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             6. PART V: ECONOMIC RECOVERY & NSDAP REORGANISATION (1924–1928)
+             ================================================================== -->
+        <section id="part-5" class="section-block" aria-labelledby="part5-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="ci"></span>
+                        <span class="tr"></span>
+                        <span class="sq"></span>
+                        <span class="kicker">Part V &bull; The "Lean Years" (1924–1928)</span>
+                    </div>
+                    <h2 id="part5-heading" class="section-title">Part V: Economic Recovery, Declining Votes &amp; NSDAP Reorganisation (1924–1928)</h2>
+                    <p class="section-subtitle">How Stresemann's economic recovery starved the Nazis of votes—and how Hitler built a nationwide political machine ready for future crisis.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <div class="lean-split-grid">
+                    <!-- Left Card: 4 Organisational Reforms -->
+                    <div>
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-blue);margin-bottom:0.25rem;">
+                            Relaunched February 1925 &bull; Building a Mass Machine
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.32rem;font-weight:900;margin-bottom:0.45rem;">
+                            Four Key Organisational Reforms (1925–1928)
+                        </h3>
+                        <p style="font-size:0.9rem;color:var(--ink-charcoal);">
+                            After persuading the Bavarian government to lift the ban on the NSDAP in February 1925, Hitler and party treasurer Franz Schwarz restructured the party from a Munich clique into a disciplined national organisation (growing to ~100,000 members by 1928):
+                        </p>
+
+                        <div class="reorg-grid">
+                            <div class="reorg-card">
+                                <div class="reorg-num">Reform 01 &bull; Regional Control</div>
+                                <h4 class="reorg-title">34 Regional <em>Gaue</em> &amp; <em>Gauleiter</em></h4>
+                                <p style="font-size:0.83rem;color:var(--ink-charcoal);line-height:1.45;">
+                                    Germany was divided into 34 regional districts (<em>Gaue</em>), each run by a loyal local leader (<em>Gauleiter</em>) appointed by Hitler to run local propaganda and rallies.
+                                </p>
+                            </div>
+
+                            <div class="reorg-card">
+                                <div class="reorg-num">Reform 02 &bull; Youth &amp; Society</div>
+                                <h4 class="reorg-title">Auxiliary Organisations</h4>
+                                <p style="font-size:0.83rem;color:var(--ink-charcoal);line-height:1.45;">
+                                    Created targeted groups—including the <strong>Hitler Youth (1926)</strong>, Nazi Students' League, Teachers' League, and Women's Order—to draw families into Nazi life.
+                                </p>
+                            </div>
+
+                            <div class="reorg-card">
+                                <div class="reorg-num">Reform 03 &bull; Security</div>
+                                <h4 class="reorg-title">Creation of the Elite SS (1925)</h4>
+                                <p style="font-size:0.83rem;color:var(--ink-charcoal);line-height:1.45;">
+                                    Distrusting the unruly 400,000-strong SA, Hitler formed the <em>Schutzstaffel</em> (SS)—a smaller, black-shirted elite guard sworn to personal loyalty to Hitler.
+                                </p>
+                            </div>
+
+                            <div class="reorg-card">
+                                <div class="reorg-num">Reform 04 &bull; Voter Targeting</div>
+                                <h4 class="reorg-title">Pivoting to Rural Farmers</h4>
+                                <p style="font-size:0.83rem;color:var(--ink-charcoal);line-height:1.45;">
+                                    When urban workers stayed loyal to the SPD/KPD during 1924–28, the NSDAP targeted struggling rural farmers and small-town <em>Mittelstand</em> voters hurt by falling food prices.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Card: Interactive Reichstag SVG Bar Chart -->
+                    <div class="election-chart-card">
+                        <div class="map-header-row">
+                            <span>NSDAP Reichstag Election Results (1924–1928)</span>
+                            <span style="color:var(--accent-blue);">Click any bar</span>
+                        </div>
+
+                        <div class="chart-svg-wrap">
+                            <svg id="election-svg" viewBox="0 0 500 295" width="100%" height="auto" role="img" aria-label="Bar chart showing NSDAP Reichstag seats and vote share declining from May 1924 to May 1928">
+                                <!-- Horizontal Gridlines -->
+                                <line x1="56" y1="36" x2="475" y2="36" stroke="#CFC4B0" stroke-dasharray="4 4"/>
+                                <line x1="56" y1="90" x2="475" y2="90" stroke="#CFC4B0" stroke-dasharray="4 4"/>
+                                <line x1="56" y1="144" x2="475" y2="144" stroke="#CFC4B0" stroke-dasharray="4 4"/>
+                                <line x1="56" y1="198" x2="475" y2="198" stroke="#CFC4B0" stroke-dasharray="4 4"/>
+                                <line x1="56" y1="252" x2="475" y2="252" stroke="#181715" stroke-width="2"/>
+                                <line x1="56" y1="28" x2="56" y2="252" stroke="#181715" stroke-width="2"/>
+
+                                <!-- Y-Axis Labels (Seats: 0 to 40) -->
+                                <text x="48" y="40" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#554F46">40</text>
+                                <text x="48" y="94" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#554F46">30</text>
+                                <text x="48" y="148" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#554F46">20</text>
+                                <text x="48" y="202" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#554F46">10</text>
+                                <text x="48" y="255" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#554F46">0</text>
+
+                                <!-- Bar 1: May 1924 (32 seats / 6.5%) -->
+                                <g class="elec-bar-group" data-elec="may1924" tabindex="0" role="button" aria-label="May 1924 Election: 32 seats, 6.5 percent">
+                                    <rect x="86" y="34" width="102" height="218" rx="6" fill="transparent"/>
+                                    <rect x="104" y="79" width="66" height="173" rx="4" fill="#9E2A2B" stroke="#181715" stroke-width="1.6"/>
+                                    <text x="137" y="68" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="800" fill="#9E2A2B">32 Seats (6.5%)</text>
+                                    <text x="137" y="270" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="800" fill="#181715">May 1924</text>
+                                    <text x="137" y="283" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#554F46">Post-Putsch Trial</text>
+                                </g>
+
+                                <!-- Bar 2: Dec 1924 (14 seats / 3.0%) -->
+                                <g class="elec-bar-group" data-elec="dec1924" tabindex="0" role="button" aria-label="December 1924 Election: 14 seats, 3.0 percent">
+                                    <rect x="218" y="34" width="102" height="218" rx="6" fill="transparent"/>
+                                    <rect x="236" y="176" width="66" height="76" rx="4" fill="#C88A2E" stroke="#181715" stroke-width="1.6"/>
+                                    <text x="269" y="165" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="800" fill="#9A6515">14 Seats (3.0%)</text>
+                                    <text x="269" y="270" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="800" fill="#181715">Dec 1924</text>
+                                    <text x="269" y="283" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#554F46">Dawes Plan Begins</text>
+                                </g>
+
+                                <!-- Bar 3: May 1928 (12 seats / 2.6%) -->
+                                <g class="elec-bar-group" data-elec="may1928" tabindex="0" role="button" aria-label="May 1928 Election: 12 seats, 2.6 percent">
+                                    <rect x="350" y="34" width="102" height="218" rx="6" fill="transparent"/>
+                                    <rect x="368" y="187" width="66" height="65" rx="4" fill="#1F5B70" stroke="#181715" stroke-width="1.6"/>
+                                    <text x="401" y="176" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="800" fill="#1F5B70">12 Seats (2.6%)</text>
+                                    <text x="401" y="270" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="800" fill="#181715">May 1928</text>
+                                    <text x="401" y="283" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#554F46">Golden Years Peak</text>
+                                </g>
+                            </svg>
+                        </div>
+
+                        <div class="elec-note-box" id="election-note-box">
+                            <strong>Why Did Votes Fall from 32 Seats (May 1924) to 12 Seats (May 1928)?</strong> Under Gustav Stresemann, the Rentenmark ended hyperinflation, American Dawes Plan loans revived industry, real wages rose, and Germany joined the League of Nations (1926). When the Weimar Republic seemed stable and prosperous, ordinary Germans had little reason to vote for extremist parties—even though the NSDAP was quietly building a formidable national machine.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             7. PART VI: INTERACTIVE 1923–1928 CHRONOLOGY & GCSE EXAM BAR
+             ================================================================== -->
+        <section id="part-6" class="section-block" aria-labelledby="part6-heading">
+            <div class="section-header">
+                <div>
+                    <div class="bauhaus-shapes" aria-hidden="true">
+                        <span class="tr"></span>
+                        <span class="sq"></span>
+                        <span class="ci"></span>
+                        <span class="kicker">Part VI &bull; Chronology &amp; Edexcel Paper 31 Application</span>
+                    </div>
+                    <h2 id="part6-heading" class="section-title">Part VI: Interactive Chronology (1923–1928) &amp; GCSE Exam Application</h2>
+                    <p class="section-subtitle">Select any key date below to review the sequence from the November 1923 Putsch to the May 1928 election, paired with targeted GCSE exam guidance.</p>
+                </div>
+            </div>
+
+            <div class="panel-shell">
+                <div class="tl-nodes-grid" role="tablist" aria-label="Key Dates 1923 to 1928">
+                    <button class="tl-node-btn active" data-tl="0" role="tab" aria-selected="true">
+                        <span class="tl-yr">Nov 1923</span>
+                        <span class="tl-lbl">Munich Putsch &amp; Ban</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="1" role="tab" aria-selected="false">
+                        <span class="tl-yr">Feb–Apr 1924</span>
+                        <span class="tl-lbl">Treason Trial &amp; Sentence</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="2" role="tab" aria-selected="false">
+                        <span class="tl-yr">Dec 1924</span>
+                        <span class="tl-lbl">Release &amp; Mein Kampf</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="3" role="tab" aria-selected="false">
+                        <span class="tl-yr">Feb 1925</span>
+                        <span class="tl-lbl">NSDAP Relaunch &amp; SS</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="4" role="tab" aria-selected="false">
+                        <span class="tl-yr">Feb 1926</span>
+                        <span class="tl-lbl">Bamberg Conference</span>
+                    </button>
+                    <button class="tl-node-btn" data-tl="5" role="tab" aria-selected="false">
+                        <span class="tl-yr">May 1928</span>
+                        <span class="tl-lbl">12 Seats in Reichstag</span>
+                    </button>
+                </div>
+
+                <div class="tl-detail-grid" id="tl-detail-grid">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="editorial-footer">
+        <div class="container footer-flex">
+            <div>
+                <div style="font-family:var(--font-serif);font-weight:900;font-size:1.1rem;color:#FAF7F2;">
+                    The Munich Putsch and the Nazi Party, 1923–1928 &bull; Interactive Study Broadsheet
+                </div>
+                <div style="font-size:0.8rem;color:#B8AFA0;margin-top:0.2rem;">
+                    Aligned with Edexcel GCSE History Paper 31 (Weimar &amp; Nazi Germany, 1918–1939)
+                </div>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.72rem;color:var(--accent-gold);">
+                BÜRGERBRÄUKELLER &bull; MEIN KAMPF &bull; BAMBERG &bull; LEAN YEARS
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* ======================================================================
+           1. PART I: 1923 CRISIS TRIGGERS DATA & INTERACTION
+           ====================================================================== */
+        const crisisTriggers = [
+            {
+                eyebrow: "Trigger 01 • January – November 1923",
+                title: "Ruhr Occupation & Hyperinflation Destroy Faith in Weimar",
+                copy: "When Germany defaulted on reparations, French and Belgian troops invaded the industrial Ruhr in January 1923. The Weimar government called for passive resistance and printed vast amounts of paper money to pay striking workers—triggering catastrophic hyperinflation (a loaf of bread cost 200 billion marks by November 1923). Middle-class savings were wiped out overnight, convincing Hitler that millions of angry Germans were ready to back an uprising.",
+                quote: "“The Weimar Republic is rotting from within; millions of ruined citizens are waiting for a decisive blow to sweep away the November Criminals.”",
+                cite: "— Nazi Rally Handbill, Munich (Autumn 1923)"
+            },
+            {
+                eyebrow: "Trigger 02 • 26 September 1923",
+                title: "Stresemann Ends Passive Resistance — A Second 'Stab in the Back'",
+                copy: "On 26 September 1923, new Chancellor Gustav Stresemann called off passive resistance in the Ruhr and agreed to resume reparations to save the currency. Extreme nationalists and the NSDAP denounced this as cowardly surrender—a second 'stab in the back' (Dolchstoß) comparable to signing the 1919 Treaty of Versailles.",
+                quote: "“Calling off passive resistance in the Ruhr is high treason against the German nation—every patriot must now rise against Berlin.”",
+                cite: "— Völkischer Beobachter Editorial (September 1923)"
+            },
+            {
+                eyebrow: "Trigger 03 • October 1922 Fascist Precedent",
+                title: "Inspiration from Mussolini's 'March on Rome' (1922)",
+                copy: "In October 1922, Italian fascist leader Benito Mussolini marched on Rome with his armed Blackshirts and intimidated King Victor Emmanuel III into appointing him Prime Minister. Hitler saw Mussolini's seizure of power as a direct blueprint: march on Munich, win over the Bavarian army and police, and then launch a 'March on Berlin'.",
+                quote: "“What Mussolini achieved in Rome with his Blackshirts, we will achieve in Munich and Berlin with our Stormtroopers.”",
+                cite: "— Adolf Hitler, Speech at Munich Circus Krone (1923)"
+            },
+            {
+                eyebrow: "Trigger 04 • Autumn 1923 in Bavaria",
+                title: "Bavarian Separatism & 15,000 Impatient SA Stormtroopers",
+                copy: "In September 1923, Bavaria's right-wing state commissioner Gustav von Kahr—backed by Bavarian army commander General von Lossow and police chief Hans von Seisser—declared a state of emergency and defied Berlin. Meanwhile, the NSDAP had grown to 55,000 members with 15,000 armed SA men demanding immediate action. Fearing Kahr was losing his nerve, Hitler decided to force Kahr, Lossow, and Seisser to join his coup at gunpoint.",
+                quote: "“If we do not act now, our SA will fall apart and Kahr will make his peace with Berlin without us.”",
+                cite: "— Adolf Hitler to Hermann Göring & Ernst Röhm (Early November 1923)"
+            }
+        ];
+
+        function selectTrigger(idx) {
+            const item = crisisTriggers[idx];
+            if (!item) return;
+
+            document.querySelectorAll('.trigger-card').forEach((card, i) => {
+                const active = i === idx;
+                card.classList.toggle('active', active);
+                card.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const panel = document.getElementById('trigger-detail-panel');
+            if (panel) {
+                panel.innerHTML = `
+                    <div>
+                        <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                            ${item.eyebrow}
+                        </div>
+                        <h3 style="font-family:var(--font-serif);font-size:1.3rem;font-weight:900;line-height:1.2;margin-bottom:0.55rem;">
+                            ${item.title}
+                        </h3>
+                        <p style="font-size:0.92rem;color:var(--ink-charcoal);line-height:1.58;">
+                            ${item.copy}
+                        </p>
+                    </div>
+                    <blockquote class="source-quote-box">
+                        ${item.quote}
+                        <cite>${item.cite}</cite>
+                    </blockquote>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.trigger-card').forEach(card => {
+            const idx = Number(card.getAttribute('data-trig'));
+            card.addEventListener('click', () => selectTrigger(idx));
+            card.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    selectTrigger(idx);
+                }
+            });
+        });
+
+        /* ======================================================================
+           2. PART II: 4-STAGE PUTSCH STEPPER & TACTICAL MUNICH SVG MAP
+           ====================================================================== */
+        const putschStages = [
+            {
+                eyebrow: "Stage 1 of 4 • 8 November 1923, 8:30 PM",
+                title: "Hijacking the Bürgerbräukeller Beer Hall",
+                body: "Bavarian state leader Gustav von Kahr was addressing 3,000 people at the Bürgerbräukeller beer hall alongside General von Lossow (army) and Hans von Seisser (police). Hitler burst in with 600 armed SA men, jumped onto a table, fired a pistol shot into the ceiling, and declared that the 'National Revolution' had begun. At gunpoint in a side room, Hitler and WWI hero General Erich Ludendorff forced Kahr, Lossow, and Seisser to agree to back the coup.",
+                keyFact: "Key Detail: SA troops under Ernst Röhm also seized the Bavarian War Ministry headquarters, but failed to capture Munich's main army barracks or telegraph offices."
+            },
+            {
+                eyebrow: "Stage 2 of 4 • Overnight, 8–9 November 1923",
+                title: "Confused Overnight Aftermath & Betrayal",
+                body: "During the night, Hitler briefly left the beer hall to deal with SA clashes elsewhere in Munich. In Hitler's absence, General Ludendorff naively accepted Kahr, Lossow, and Seisser's 'word of honour' that they would support the Putsch and allowed them to leave. Immediately upon escaping, the three men withdrew their support, alerted the German army and Bavarian state police, and ordered troops to surround Ernst Röhm inside the War Ministry.",
+                keyFact: "Turning Point: Letting Kahr, Lossow, and Seisser go doomed the Putsch—by dawn, armed police and Reichswehr reinforcements controlled central Munich."
+            },
+            {
+                eyebrow: "Stage 3 of 4 • 9 November 1923, 11:00 AM",
+                title: "The Attempted March into Munich & Gunfire at Odeonsplatz",
+                body: "Refusing to accept defeat, Hitler and Ludendorff led around 2,000 Nazis—joined by Hermann Göring and Julius Streicher—in a march toward central Munich to rescue Röhm and rally public support. As the column entered the narrow Residenzstrasse approaching Odeonsplatz, they were blocked by around 100 armed Bavarian state police. Shots rang out; in a 60-second firefight, <strong>16 Nazis and 4 police officers were killed</strong>, and Göring was badly wounded in the groin.",
+                keyFact: "Key Contrast: Ludendorff marched straight into the police line and was arrested on the spot, whereas Hitler was pulled to the ground—dislocating his shoulder—and fled."
+            },
+            {
+                eyebrow: "Stage 4 of 4 • 9–11 November 1923",
+                title: "Collapse, Flight & Hitler's Arrest at Uffing",
+                body: "Hitler escaped in a waiting car to the countryside home of Ernst Hanfstaengl in Uffing, south of Munich. Two days later, on 11 November 1923, Bavarian police arrived and arrested Hitler while he was hiding in an upstairs attic wardrobe. The NSDAP and SA were banned immediately, and Hitler was charged with high treason.",
+                keyFact: "Outcome: Militarily, the Munich Putsch was a total fiasco—yet Hitler's upcoming treason trial in February 1924 would turn defeat into propaganda victory."
+            }
+        ];
+
+        let currentPutschStage = 0;
+
+        function renderPutschStage(stageIdx) {
+            currentPutschStage = stageIdx;
+            const st = putschStages[stageIdx];
+
+            document.querySelectorAll('.stage-pill-btn').forEach((btn, i) => {
+                const active = i === stageIdx;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            // Highlight active node ring on the Munich tactical SVG map
+            for (let i = 0; i < 4; i++) {
+                const ring = document.getElementById(`map-ring-${i}`);
+                if (ring) {
+                    if (i === stageIdx) {
+                        ring.setAttribute('fill', 'rgba(158, 42, 43, 0.22)');
+                        ring.setAttribute('stroke', '#9E2A2B');
+                    } else {
+                        ring.setAttribute('fill', 'transparent');
+                        ring.setAttribute('stroke', 'transparent');
+                    }
+                }
+            }
+
+            const card = document.getElementById('stage-content-card');
+            if (card) {
+                card.innerHTML = `
+                    <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:800;text-transform:uppercase;color:var(--accent-crimson);margin-bottom:0.25rem;">
+                        ${st.eyebrow}
+                    </div>
+                    <h3 style="font-family:var(--font-serif);font-size:1.3rem;font-weight:900;line-height:1.2;margin-bottom:0.55rem;">
+                        ${st.title}
+                    </h3>
+                    <p style="font-size:0.91rem;color:var(--ink-charcoal);line-height:1.58;margin-bottom:0.75rem;">
+                        ${st.body}
+                    </p>
+                    <div style="background:var(--bg-card);border:1px solid var(--rule-light);border-left:4px solid var(--accent-gold);border-radius:0 6px 6px 0;padding:0.65rem 0.85rem;font-size:0.84rem;color:var(--ink-muted);">
+                        ${st.keyFact}
+                    </div>
+                    <div class="stage-nav-controls">
+                        <button class="step-nav-btn" id="prev-stage-btn" ${stageIdx === 0 ? 'disabled' : ''}>&larr; Previous Stage</button>
+                        <span style="font-family:var(--font-mono);font-size:0.71rem;font-weight:700;color:var(--ink-muted);">Stage ${stageIdx + 1} of 4</span>
+                        <button class="step-nav-btn" id="next-stage-btn" ${stageIdx === 3 ? 'disabled' : ''}>Next Stage &rarr;</button>
+                    </div>
+                `;
+
+                const prevBtn = document.getElementById('prev-stage-btn');
+                const nextBtn = document.getElementById('next-stage-btn');
+                if (prevBtn) prevBtn.addEventListener('click', () => renderPutschStage(Math.max(0, currentPutschStage - 1)));
+                if (nextBtn) nextBtn.addEventListener('click', () => renderPutschStage(Math.min(3, currentPutschStage + 1)));
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.stage-pill-btn').forEach(btn => {
+            btn.addEventListener('click', () => renderPutschStage(Number(btn.getAttribute('data-stage'))));
+        });
+
+        document.querySelectorAll('.map-hotspot').forEach(node => {
+            const idx = Number(node.getAttribute('data-map-stage'));
+            node.addEventListener('click', () => renderPutschStage(idx));
+            node.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    renderPutschStage(idx);
+                }
+            });
+        });
+
+        /* ======================================================================
+           3. PART III: CONSEQUENCES FILTER (SHORT-TERM VS. LONG-TERM)
+           ====================================================================== */
+        document.querySelectorAll('.filter-btn[data-conseq]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn[data-conseq]').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-conseq');
+                document.querySelectorAll('.conseq-card').forEach(card => {
+                    const type = card.getAttribute('data-ctype');
+                    card.style.display = (filter === 'all' || filter === type) ? 'flex' : 'none';
+                });
+                notifyIframeHeight();
+            });
+        });
+
+        /* ======================================================================
+           4. PART IV: MEIN KAMPF ACCORDION
+           ====================================================================== */
+        document.querySelectorAll('.mk-trigger').forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const item = trigger.closest('.mk-item');
+                const isOpen = item.classList.toggle('open');
+                trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                trigger.querySelector('.mk-icon').innerHTML = isOpen ? '&minus;' : '+';
+                notifyIframeHeight();
+            });
+        });
+
+        /* ======================================================================
+           5. PART V: INTERACTIVE REICHSTAG ELECTION BAR CHART
+           ====================================================================== */
+        const electionNotes = {
+            may1924: "<strong>May 1924 Reichstag Election (32 Seats / 6.5%):</strong> Standing as the National Socialist Freedom Movement while Hitler was in Landsberg Prison, the party won 32 seats—benefiting from fresh memories of 1923 hyperinflation and the national publicity of Hitler's treason trial.",
+            dec1924: "<strong>December 1924 Reichstag Election (14 Seats / 3.0%):</strong> Just seven months later, Nazi support was cut by more than half. Gustav Stresemann's new Rentenmark currency and the August 1924 Dawes Plan loans stabilised the economy, reducing anger toward the Weimar Republic.",
+            may1928: "<strong>May 1928 Reichstag Election (12 Seats / 2.6%):</strong> At the height of Weimar's 'Golden Years' (rising real wages, Dawes loans, and Locarno diplomacy), the NSDAP fell to just 12 seats—though they were gaining pockets of support among struggling rural farmers."
+        };
+
+        document.querySelectorAll('.elec-bar-group').forEach(group => {
+            const selectElec = () => {
+                const key = group.getAttribute('data-elec');
+                const box = document.getElementById('election-note-box');
+                if (box && electionNotes[key]) {
+                    box.innerHTML = electionNotes[key];
+                }
+                notifyIframeHeight();
+            };
+            group.addEventListener('click', selectElec);
+            group.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    selectElec();
+                }
+            });
+        });
+
+        /* ======================================================================
+           6. PART VI: INTERACTIVE 1923–1928 CHRONOLOGY & GCSE EXAM BAR
+           ====================================================================== */
+        const chronologyItems = [
+            {
+                badge: "8–11 November 1923 • Munich",
+                title: "Nov 1923: The Munich Putsch Fails & NSDAP Is Banned",
+                copy: "Hitler hijacks the Bürgerbräukeller beer hall on 8 November, but Ludendorff lets Kahr, Lossow, and Seisser escape. On 9 November, 2,000 Nazis march into central Munich and are halted by police gunfire at Residenzstrasse/Odeonsplatz (16 Nazis and 4 police killed). Hitler is arrested at Uffing on 11 November and the NSDAP is banned.",
+                exam: "In 12-mark 'Explain why the Munich Putsch failed' questions, focus on: (1) lack of army/police backing once Kahr and Lossow escaped, (2) poor overnight planning, and (3) decisive police resistance at Residenzstrasse."
+            },
+            {
+                badge: "26 February – 1 April 1924 • Munich People's Court",
+                title: "Feb–Apr 1924: The 24-Day Treason Trial & Lenient Sentence",
+                copy: "Sympathetic nationalist judges let Hitler deliver hours of patriotic speeches attacking the Weimar Republic and the Versailles Treaty, reported on front pages across Germany. Found guilty of high treason on 1 April 1924, Hitler receives the minimum five-year sentence in Landsberg Fortress—with early parole eligibility.",
+                exam: "Ideal evidence for 'How far was the Munich Putsch a failure?'—showing how Hitler turned legal defeat into national fame."
+            },
+            {
+                badge: "20 December 1924 • Landsberg Fortress",
+                title: "Dec 1924: Early Release & Dictating 'Mein Kampf'",
+                copy: "Released after serving just nine months, Hitler emerges with the manuscript of Mein Kampf ('My Struggle', published July 1925), setting out his core beliefs in Aryan racial supremacy, anti-Semitism, Lebensraum, and the Führerprinzip—and determined to win power legally through elections.",
+                exam: "Links Hitler's imprisonment directly to the NSDAP's strategic shift from armed rebellion to winning democratic votes."
+            },
+            {
+                badge: "27 February 1925 • Bürgerbräukeller Relaunch",
+                title: "Feb 1925: Relaunching the NSDAP & Nationwide Reorganisation",
+                copy: "After the ban on the NSDAP is lifted, Hitler relaunches the party and reorganises it into 34 regional Gaue led by Gauleiter, creates the elite SS bodyguard (1925) and Hitler Youth (1926), and builds a nationwide campaigning structure.",
+                exam: "Use this to explain why the 1924–28 'Lean Years' were not wasted: Hitler built the organisational machine that later exploited the 1929 Depression."
+            },
+            {
+                badge: "14 February 1926 • Bamberg Conference",
+                title: "Feb 1926: Bamberg Conference Crushes Northern Socialists",
+                copy: "Hitler summons NSDAP leaders to Bamberg to end the split between Gregor Strasser's northern socialist wing and the southern nationalist wing. Hitler defeats Strasser's anti-capitalist demands, wins over Joseph Goebbels, and confirms his absolute authority under the Führerprinzip.",
+                exam: "Crucial for questions on how Hitler strengthened his control over the Nazi Party between 1924 and 1928."
+            },
+            {
+                badge: "20 May 1928 • Reichstag General Election",
+                title: "May 1928: NSDAP Falls to 12 Seats (2.6%) Amid Prosperity",
+                copy: "Despite nationwide organisation and 100,000 party members, the NSDAP wins only 12 Reichstag seats (2.6% of the vote) in May 1928—because Stresemann's economic recovery, Dawes loans, and rising wages kept most voters loyal to moderate democratic parties.",
+                exam: "Essential concluding evaluation: by 1928, the NSDAP was well-organised and united under Hitler, but remained a fringe party until the 1929 Wall Street Crash."
+            }
+        ];
+
+        function renderChronology(index) {
+            const item = chronologyItems[index];
+            if (!item) return;
+
+            document.querySelectorAll('.tl-node-btn').forEach((btn, i) => {
+                const active = i === index;
+                btn.classList.toggle('active', active);
+                btn.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            const grid = document.getElementById('tl-detail-grid');
+            if (grid) {
+                grid.innerHTML = `
+                    <div>
+                        <span class="tl-badge">${item.badge}</span>
+                        <h3 class="tl-heading">${item.title}</h3>
+                        <p class="tl-copy">${item.copy}</p>
+                    </div>
+                    <aside class="gcse-exam-box">
+                        <div style="font-family:var(--font-mono);font-size:0.68rem;font-weight:800;text-transform:uppercase;color:var(--accent-forest);margin-bottom:0.35rem;">
+                            GCSE Exam Application (Edexcel Paper 31)
+                        </div>
+                        <p style="font-size:0.88rem;color:var(--ink-charcoal);line-height:1.5;">
+                            ${item.exam}
+                        </p>
+                    </aside>
+                `;
+            }
+            notifyIframeHeight();
+        }
+
+        document.querySelectorAll('.tl-node-btn').forEach(btn => {
+            btn.addEventListener('click', () => renderChronology(Number(btn.getAttribute('data-tl'))));
+        });
+
+        /* ======================================================================
+           7. GOOGLE SITES IFRAME HEIGHT SAFEGUARD (ResizeObserver + postMessage)
+           ====================================================================== */
+        function notifyIframeHeight() {
+            try {
+                if (window.parent && window.parent !== window) {
+                    const height = Math.ceil(document.documentElement.scrollHeight);
+                    window.parent.postMessage({ type: 'setHeight', height: height }, '*');
+                }
+            } catch (e) {
+                // Ignore cross-origin parent restrictions
+            }
+        }
+
+        if (typeof ResizeObserver !== 'undefined') {
+            const observer = new ResizeObserver(() => notifyIframeHeight());
+            if (document.body) {
+                observer.observe(document.body);
+            }
+        }
+        window.addEventListener('load', notifyIframeHeight);
+
+        // Initialize Default Interactive States
+        selectTrigger(0);
+        renderPutschStage(0);
+        renderChronology(0);
+    </script>
+</body>
+</html>

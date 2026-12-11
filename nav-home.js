@@ -1,5 +1,5 @@
 (function () {
-    const HOME_URL = "https://sites.google.com/view/YOUR-SITE-NAME/home";
+    const HOME_URL = "index.html";
 
     const style = document.createElement("style");
     style.textContent = `
